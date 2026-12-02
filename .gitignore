@@ -4,6 +4,7 @@ data/
 !validating_spatial_interpolation/data/
 !psf_spatial_interpolation/data/
 !the_road_to_modern_dynamics_3/data/
+!fisher_information_parameter_uncertainty/data/
 geneva_spatial_interpolation/images/
 .DS_Store
 sources/

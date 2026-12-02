@@ -153,6 +153,16 @@ Relativistic numerical models, geodesic integrations, and scientific visualizati
 
 For setup, execution, and unit tests, please refer to the project [README](the_golden_age_of_black_hole_physics/README.md).
 
+### [Fisher Information and Parameter Uncertainty in Nonlinear Models](fisher_information_parameter_uncertainty/)
+Statistical models, dual-parameterization optimization, spectral identifiability diagnostics, and visualization suite for nonlinear regression and subscriber growth forecasting (2020–2026 SEC EDGAR dataset):
+- Initial $n = 8$ logistic fits: illusory goodness of fit ($R^2 = 0.9891$ with stopping iterate $K \approx 47.4\text{ billion}$) and forecast divergence across constrained saturation levels ($K \in \{4, 10, 50\}\text{ million}$)
+- Scaled Jacobian geometry ($\widetilde{J} = JD$, cosine similarity $-0.9987$), dimensionless Fisher information matrix ($\widetilde{\mathcal{I}} = \frac{1}{\sigma^2}\widetilde{J}^\top\widetilde{J}$), spectral condition number ($\kappa \approx 2.6 \times 10^5$), and least-constrained parameter direction ($\mathbf{v}_3$)
+- Sequential extension from $n = 8$ to $n = 24$ quarters: boundary regime ($K \to \infty$ for $n \le 14$), transition to finite optima at $n = 15$, condition-number reduction ($2.6 \times 10^5 \to 6.4 \times 10^2$), and local covariance invariance under diagonal parameter scaling
+- Pairwise nominal 95% Fisher-based confidence ellipses across extending windows showing marginal shrinkage vs. persistent parameter correlations ($\rho_{K,t_0} \approx +0.995$) and early boundary crossings ($K < 0$)
+- Delta-method forecast variance propagation ($\sigma_N^2 \simeq \nabla N^\top C\,\nabla N$), long-term projections through 2030, and out-of-sample stress testing against Q1–Q3 2026 SEC filings
+
+For setup, execution, and unit tests, please refer to the project [README](fisher_information_parameter_uncertainty/README.md).
+
 ---
 
 ## 📄 License
