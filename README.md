@@ -163,6 +163,16 @@ Statistical models, dual-parameterization optimization, spectral identifiability
 
 For setup, execution, and unit tests, please refer to the project [README](fisher_information_parameter_uncertainty/README.md).
 
+### [How Long to Fall to the Sun's Center?](time_to_reach_the_sun_center/)
+Analytical gravitational free-fall models, BS2005-OP standard solar model numerical integration, energy-conservation verification, and scientific visualization suite:
+- Dimensional analysis & nominal IAU 2015 solar scales ($\tau_\odot \simeq 26.55\;\mathrm{min}$, $g_\odot \simeq 274.2\;\mathrm{m\,s^{-2}}$, $v_\odot \simeq 437\;\mathrm{km\,s^{-1}}$)
+- Closed-form & parametric trajectories across constant gravity ($37.54\;\mathrm{min}$), point mass ($29.49\;\mathrm{min}$), and homogeneous sphere ($41.70\;\mathrm{min}$)
+- 1,268-zone BS2005-OP solar interior mass & density profiles ($89\%$ of $M_\odot$ within $0.5\,R_\odot$; central density $\approx 153\;\mathrm{g\,cm^{-3}}$)
+- High-order Runge–Kutta (`DOP853`) radial integration ($t_{\mathrm{solar}} \simeq 30.65\;\mathrm{min}$, $v_{\mathrm{center}} \simeq 1,239\;\mathrm{km\,s^{-1}}$, peak gravity $8.6\,g_\odot$ at $0.166\,R_\odot$)
+- Independent regularized mechanical-energy quadrature cross-check ($\Delta u_0 / u_0 \simeq 6.70 \times 10^{-11}$) & five-scheme interpolation sensitivity analysis (spread $< 0.004\;\mathrm{s}$)
+
+For setup, execution, and unit tests, please refer to the project [README](time_to_reach_the_sun_center/README.md).
+
 ---
 
 ## 📄 License
