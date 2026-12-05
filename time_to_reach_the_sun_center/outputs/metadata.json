@@ -1,0 +1,60 @@
+{
+  "generated_utc": "2026-12-05T09:09:05.236067+00:00",
+  "data_source": {
+    "model_name": "BS2005-OP Standard Solar Model",
+    "reference": "Bahcall, J. N., Serenelli, A. M., & Basu, S. (2005), ApJ, 621, L85-L88",
+    "doi": "https://doi.org/10.1086/428929",
+    "url": "https://www.sns.ias.edu/~jnb/SNdata/Export/BS2005/bs05op.dat",
+    "local_file": "data/bs05op.dat",
+    "sha256": "13b2c7a7ea7b9aacb49a6732ea847cb99f1166d6890ae49a17a4075aef9a3b6a",
+    "n_zones": 1268,
+    "x_min_tabulated": 0.0016,
+    "x_max_tabulated": 0.98338,
+    "m_min_tabulated": 4e-07,
+    "m_max_tabulated": 0.9999897,
+    "footer_rsun_cm": 69598000000.0,
+    "footer_lsun_erg_s": 3.8418e+33
+  },
+  "physical_constants_iau_2015": {
+    "reference": "Prsa, A., et al. (2016), AJ, 152, 41 (IAU 2015 Resolution B3)",
+    "R_sun_m": 695700000.0,
+    "GM_sun_m3_s2": 1.3271244e+20,
+    "g_surface_m_s2": 274.20011165737316,
+    "tau_sun_s": 1592.858465636675,
+    "tau_sun_min": 26.547641093944584,
+    "v_sun_m_s": 436761.9691319684,
+    "v_sun_km_s": 436.7619691319684,
+    "G_codata_m3_kg_s2": 6.6743e-11,
+    "M_sun_iau_kg": 1.988409870698051e+30,
+    "rho_mean_sun_iau_kg_m3": 1409.7798243075258
+  },
+  "native_bs2005_constants": {
+    "R_sun_bs05_m": 695980000.0,
+    "L_sun_bs05_erg_s": 3.8418e+33,
+    "M_sun_bs05_kg": 1.9891e+30,
+    "rho_mean_sun_bs05_kg_m3": 1408.5677118448227,
+    "normalization_note": "Dimensionless profiles x = r/R_sun and m(x) = M(r)/M_sun from BS2005-OP are retained directly and rescaled to physical units using IAU 2015 nominal R_sun and GM_sun."
+  },
+  "numerical_methodology": {
+    "principal_interpolation": "SciPy PchipInterpolator on gamma_i = m_i / x_i^2",
+    "center_boundary_condition": "gamma(0) = 0 (exact zero at solar center)",
+    "surface_boundary_condition": "Mass-preserving PCHIP m(x)/x^2 across untabulated outer 1.662% radius [0.98338, 1.0] to gamma(1) = 1, strictly preserving M(r) <= M_sun",
+    "ode_solver": {
+      "method": "DOP853",
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "max_step": 0.005,
+      "terminal_event": "x(u) = 0 (direction = -1)",
+      "odd_extension": "a(x) = -sgn(x) * gamma(|x|)"
+    },
+    "energy_solver": "SciPy quad on regularized integral x = 1 - z^2 using exact PPoly antiderivatives and cancellation-free surface Taylor expansion"
+  },
+  "software_versions": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0"
+  }
+}
