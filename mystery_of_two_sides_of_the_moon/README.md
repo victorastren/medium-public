@@ -1,6 +1,6 @@
 # Why Are the Two Sides of the Moon So Different?
 
-This directory contains the standalone Python codebase, planetary remote-sensing and gravity datasets, physical heat-budget models, unit tests, and visualization suite supporting the article **Why Are the Two Sides of the Moon So Different? From ancient volcanic activity to the discovery of hidden radioactive heat sources**.
+This directory contains the standalone Python codebase, planetary remote-sensing and gravity datasets, physical heat-budget models, unit tests, and visualization suite supporting the article **Why Are the Two Sides of the Moon So Different? From ancient volcanic activity to new evidence for hidden radioactive heat sources**.
 
 Combining global lunar observations from NASA's Lunar Reconnaissance Orbiter (LROC WAC & LOLA), Gravity Recovery and Interior Laboratory (GRAIL), and Lunar Prospector missions with subsurface thermal data from Apollo 15, Apollo 17, and the March 2025 **Blue Ghost** lunar lander ([Nagihara et al., 2025](https://doi.org/10.3847/PSJ/ae0465); [Nagihara et al., 2026](https://doi.org/10.1126/sciadv.aej4551)), the project reproduces the global geological dichotomy of the Moon, models early lunar magma ocean differentiation and asymmetric volcanism, and quantifies the evidence for hidden subcrustal radioactive heat sources beneath the lunar near side.
 

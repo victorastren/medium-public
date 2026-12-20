@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 data/
+!geneva_spatial_interpolation/data/
 !validating_spatial_interpolation/data/
 !psf_spatial_interpolation/data/
 !the_road_to_modern_dynamics_3/data/

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Master runner script to generate all 6 publication figures for:
-"Why Are the Two Sides of the Moon So Different? From ancient volcanic activity to the discovery of hidden radioactive heat sources"
+"Why Are the Two Sides of the Moon So Different? From ancient volcanic activity to new evidence for hidden radioactive heat sources"
 
 Can be run directly from any directory:
     python3 generate_all_figures.py

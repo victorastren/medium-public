@@ -183,6 +183,17 @@ Planetary remote-sensing synthesis, spherical-harmonic GRAIL crustal modeling, l
 
 For setup, execution, and unit tests, please refer to the project [README](mystery_of_two_sides_of_the_moon/README.md).
 
+### [What Is the Fastest Way to Cross a River?](fastest_way_to_cross_a_river/)
+Analytical, variational, optimal-control, and Newtonian boat-dynamics models validated against October 2010 ADCP velocity measurements on the Rhône at Pyrimont:
+- Still water and uniform longitudinal currents: vector kinematics, triangle-inequality global optimality, and reachability limit ($\beta = U/V = 1$)
+- Nonuniform longitudinal shear profiles (Euler beta family): straight vs. constant-heading crossings, Jensen's inequality proof ($T_{\mathrm{constant}} \le T_{\mathrm{straight}}$), and profile-shape invariance
+- Constrained Euler–Lagrange calculus of variations: optimal heading $\cos\theta(Y) = -q / [1 + q w(Y)]$, Brent root-finding, and bank-assisted navigation beyond $\beta = 1$
+- Two-dimensional optimal control: Pontryagin's maximum principle, Zermelo's navigation equation, analytical incompressible transverse flow ($T/T_0 = (1+\gamma)^{-1/2}$), and localized vortex shooting
+- Empirical evaluation on 224 quality-controlled ADCP transects at sections PY13 and PY17 (6 discharge stages, $117.9\text{–}432.8\;\mathrm{m^3/s}$), PCHIP reconstruction with `E1` linear bank extrapolation, and near-bank sensitivity
+- Newtonian point-mass boat dynamics ($m_{\mathrm{eff}}\dot{\mathbf{v}} = \mathbf{F}_p - k_d\|\mathbf{v}_r\|\mathbf{v}_r$) solved via trapezoidal direct collocation (`N = 180`) with independent `DOP853` continuous ODE verification
+
+For setup, reproduction workflows, and unit tests, please refer to the project [README](fastest_way_to_cross_a_river/README.md).
+
 ---
 
 ## 📄 License

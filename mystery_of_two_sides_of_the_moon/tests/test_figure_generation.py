@@ -3,7 +3,7 @@
 Scientific, spherical-harmonic, geometrical, heat-budget, and figure-rendering
 validation tests for:
 "Why Are the Two Sides of the Moon So Different? From ancient volcanic activity
-to the discovery of hidden radioactive heat sources"
+to new evidence for hidden radioactive heat sources"
 """
 
 from __future__ import annotations

@@ -1,0 +1,130 @@
+[random]
+seed = 42
+
+[dataset]
+archive = "data/raw/2010_Genissiat_data.zip"
+sections = ["PY13", "PY17"]
+sessions = ["S1", "S2", "S2Bis", "S3", "S4"]
+
+[dataset.published_discharges_m3_s]
+S1 = 220.7
+S2 = 331.7
+S2Bis = 432.8
+S3 = 117.9
+S4 = 227.8
+S4Bis = 332.3
+
+[hydraulic_stages]
+# Chronological stationary discharge stages separating hydropeaking step changes
+# embedded within the raw S2 and S4 archive folders (Despax et al. 2022/2023).
+stable_stages = ["S3", "S1", "S4", "S2", "S4Bis", "S2Bis"]
+
+[[hydraulic_stages.windows]]
+stage_id = "S1"
+start_iso = "2010-10-13T08:30:00"
+end_iso = "2010-10-13T11:30:00"
+is_transition = false
+
+[[hydraulic_stages.windows]]
+stage_id = "S2"
+start_iso = "2010-10-13T12:30:00"
+end_iso = "2010-10-13T14:01:00"
+is_transition = false
+
+[[hydraulic_stages.windows]]
+stage_id = "transition_S2_S2Bis"
+start_iso = "2010-10-13T14:01:00"
+end_iso = "2010-10-13T14:35:00"
+is_transition = true
+
+[[hydraulic_stages.windows]]
+stage_id = "S2Bis"
+start_iso = "2010-10-13T14:35:00"
+end_iso = "2010-10-13T17:30:00"
+is_transition = false
+
+[[hydraulic_stages.windows]]
+stage_id = "S3"
+start_iso = "2010-10-14T08:30:00"
+end_iso = "2010-10-14T11:30:00"
+is_transition = false
+
+[[hydraulic_stages.windows]]
+stage_id = "S4"
+start_iso = "2010-10-14T12:30:00"
+end_iso = "2010-10-14T14:29:00"
+is_transition = false
+
+[[hydraulic_stages.windows]]
+stage_id = "transition_S4_S4Bis"
+start_iso = "2010-10-14T14:29:00"
+end_iso = "2010-10-14T14:48:00"
+is_transition = true
+
+[[hydraulic_stages.windows]]
+stage_id = "S4Bis"
+start_iso = "2010-10-14T14:48:00"
+end_iso = "2010-10-14T17:30:00"
+is_transition = false
+
+[coordinates]
+source_epsg = 4326
+target_epsg = 32631
+
+[quality_control]
+main_transect_step = 3
+max_hdop = 5.0
+max_pitch_deg = 15.0
+max_roll_deg = 15.0
+max_longitudinal_offset_m = 15.0
+sensitivity_longitudinal_offsets_m = [3.0, 5.0, 10.0, 15.0]
+sensitivity_hdops = [3.0, 5.0, 8.0]
+sensitivity_pitch_roll_deg = [10.0, 15.0, 20.0]
+sensitivity_min_cells = [1, 2, 3]
+min_valid_depth_cells = 2
+min_valid_ensemble_fraction = 0.5
+min_measured_span_m = 45.0
+max_gps_bank_jump_m = 6.0
+min_snr_db = 1.0
+beam_angle_deg = 25.0
+mad_outlier_sigma = 5.0
+
+[profiles]
+transverse_bin_width_m = 1.0
+sensitivity_bin_widths_m = [0.5, 1.0, 2.0]
+vertical_grid_spacing_m = 0.1
+min_contributing_transects = 5
+min_transect_coverage = 0.5
+
+[vertical]
+upper_depth_min_m = 0.25
+upper_depth_max_m = 0.75
+min_layer_coverage = 0.7
+sensitivity_coverages = [0.5, 0.7, 0.9]
+candidate_intervals_m = [
+    [0.15, 0.40],
+    [0.25, 0.50],
+    [0.25, 0.75],
+    [0.50, 1.00],
+    [1.00, 2.00],
+]
+
+[interpolation]
+method = "pchip"
+
+[uncertainty]
+bootstrap_replicates = 1000
+confidence_level = 0.95
+
+[near_bank]
+power_exponents = [0.25, 0.5, 1.0, 2.0]
+clearances_m = [0.0, 0.5, 1.0, 2.0, 4.0, 6.0]
+minimum_depths_m = [0.2, 0.3, 0.5, 0.75, 1.0]
+
+[navigation_validation]
+boat_speeds_m_s = [1.0, 1.5, 2.0, 2.5]
+
+[section_8_4]
+bootstrap_replicates = 1000
+low_sample_transect_threshold = 10
+axis_rotation_perturbations_deg = [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]

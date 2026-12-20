@@ -1,0 +1,231 @@
+[reference]
+section = "PY13"
+secondary_section = "PY17"
+boat_speed_m_s = 1.5
+synthetic_river_width_m = 80.0
+
+[empirical]
+principal_stages = ["S3", "S1", "S2", "S2Bis"]
+replication_stages = ["S4", "S4Bis"]
+all_stable_stages = ["S3", "S1", "S4", "S2", "S4Bis", "S2Bis"]
+primary_layer_min_depth_m = 0.25
+primary_layer_max_depth_m = 0.75
+primary_reconstructions = [
+    "E0_observed_only",
+    "E1_linear",
+    "E3_smooth_hermite",
+]
+boat_speeds_m_s = [
+    0.75,
+    1.0,
+    1.2,
+    1.35,
+    1.4,
+    1.5,
+    1.6,
+    1.75,
+    2.0,
+    2.5,
+    3.0,
+]
+characteristic_speed_offsets = [-0.02, -0.005, 0.005, 0.02]
+
+[empirical.scenario_map]
+E0_observed_only = "E0_measured_only"
+E1_linear = "E1_linear_bank_zero"
+E3_smooth_hermite = "E3_smooth_hermite"
+
+[analytical]
+beta_min = 0.0
+beta_max = 2.0
+beta_step = 0.02
+exponent_min = 0.1
+exponent_max = 1.9
+exponent_step = 0.05
+regularization_eps = [
+    0.0,
+    1e-4,
+    1e-3,
+    1e-2,
+]
+critical_relative_offsets = [
+    1e-2,
+    1e-3,
+    1e-4,
+    1e-5,
+]
+shape_scales_s = [0.2, 0.35, 0.5, 0.75, 1.0, 1.4]
+asymmetry_etas = [-0.8, -0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6, 0.8]
+
+[accessibility]
+bank_clearances_m = [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+]
+minimum_depths_m = [
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+]
+bank_continuation_exponents = [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+]
+run_fixed_endpoint_accessibility = true
+
+[uncertainty]
+bootstrap_replicates = 1000
+pilot_replicates = 50
+trajectory_replicates = 100
+bootstrap_block_sizes = [1, 2]
+primary_block_size = 2
+random_seed = 42
+arrival_tolerances_m = [
+    1.0,
+    2.0,
+    5.0,
+]
+sensitivity_boat_speeds_m_s = [
+    1.35,
+    1.4,
+    1.6,
+    1.75,
+]
+
+[maneuverability]
+steering_rate_limits_deg_s = [
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    40.0,
+]
+trajectory_sample_counts = [
+    501,
+    1001,
+    2001,
+    4001,
+    8001,
+]
+direct_control_mesh_sizes = [
+    100,
+    200,
+    400,
+]
+run_steering_constrained_control = true
+
+[vortical]
+reference_beta = 0.5
+reference_amplitude = 0.1
+reference_sigma = 0.15
+reference_x_center = 0.0
+reference_y_center = 0.5
+amplitudes = [
+    -0.20,
+    -0.15,
+    -0.12,
+    -0.10,
+    -0.075,
+    -0.05,
+    -0.025,
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.10,
+    0.12,
+    0.15,
+    0.20,
+]
+secondary_amplitudes = [
+    -0.15,
+    -0.10,
+    -0.05,
+    0.05,
+    0.10,
+    0.15,
+]
+length_scales = [0.08, 0.15, 0.25]
+x_centers = [
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+]
+y_centers = [
+    0.25,
+    0.5,
+    0.75,
+]
+background_betas = [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+]
+
+[shooting]
+heading_scan_sizes = [
+    181,
+    721,
+    1441,
+]
+max_dimensionless_time = 40.0
+
+[hjb]
+run_selected_benchmarks = true
+initial_x_min = -2.0
+initial_x_max = 2.0
+grid_spacings = [
+    0.04,
+    0.02,
+    0.01,
+    0.005,
+]
+heading_samples = [
+    32,
+    64,
+    128,
+    256,
+]
+target_radius_grid_units = 1.0
+
+[dynamics]
+terminal_speed_m_s = 1.5
+effective_mass_kg = 100.0
+drag_coeff_kg_m = 10.0
+mass_range_kg = [80.0, 100.0, 140.0, 200.0]
+drag_range_kg_m = [3.0, 6.0, 10.0, 15.0, 20.0]
+direct_control_mesh_size = 120
+
+[numerics]
+quadrature_atol = 1e-11
+quadrature_rtol = 1e-11
+root_tol = 1e-12
+ode_atol = 1e-12
+ode_rtol = 1e-10
+endpoint_tol_dimless = 1e-7
+optimality_gap_tol = 1e-7
+
+[output]
+save_reference_trajectories = true
+save_all_bootstrap_trajectories = false
+save_solver_diagnostics = true
+save_execution_metadata = true
+figure_dpi = 300
+
