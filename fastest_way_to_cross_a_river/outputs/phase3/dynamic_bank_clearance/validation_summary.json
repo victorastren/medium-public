@@ -1,0 +1,28 @@
+{
+  "section_id": "PY13",
+  "hydraulic_stage": "S2Bis",
+  "reconstruction_id": "E3_smooth_hermite",
+  "wetted_width_m": 72.37264250230656,
+  "boat_parameters": {
+    "effective_mass_kg": 100.0,
+    "drag_coeff_kg_m": 10.0,
+    "terminal_speed_m_s": 1.5,
+    "propulsion_force_n": 22.5,
+    "response_time_s": 6.666666666666667
+  },
+  "n_dynamic_total": 18,
+  "n_optimizer_converged": 18,
+  "n_continuously_feasible": 18,
+  "max_endpoint_error_m": 0.09120968015100558,
+  "max_domain_violation_m": 0.011468091135441227,
+  "max_collocation_defect_dimless": 1.0658620513970263e-10,
+  "max_mesh_change_pct": 0.8407407140143514,
+  "max_benchmark_abs_diff_s": 0.00048117269825809217,
+  "decomposition_0_to_4m": {
+    "delta_total_s": 76.28634636151777,
+    "delta_upstream_s": 69.27704915472253,
+    "delta_crossing_s": 7.009297206795232,
+    "upstream_contribution_pct": 90.81185881733217,
+    "crossing_contribution_pct": 9.188141182667824
+  }
+}
