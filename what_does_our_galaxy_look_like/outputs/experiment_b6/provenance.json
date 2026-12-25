@@ -1,0 +1,118 @@
+{
+  "experiment": "B6_gaia_dr4_cepheid_distances",
+  "retrieval": {
+    "retrieved_utc": "2026-12-23T20:17:02.605552+00:00",
+    "tap_endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "release": "Gaia DR4 (gaiadr4)",
+    "vari_cepheid_rows": 19339,
+    "dr3_ids_queried": 3424,
+    "dr3_neighbourhood_candidates": 4015,
+    "dr3_ids_with_any_candidate": 3424,
+    "table_d2_benchmarks_present": [
+      "429385923752386944",
+      "429945884408637696",
+      "430052537038350976",
+      "432163221401882240",
+      "432188922485600384"
+    ],
+    "selected_gaia_source_columns": [
+      "ra",
+      "dec",
+      "ref_epoch",
+      "l",
+      "b",
+      "parallax",
+      "parallax_error",
+      "tentative_parallax_bias",
+      "pmra",
+      "pmdec",
+      "pmra_error",
+      "pmdec_error",
+      "ruwe",
+      "astrometric_gof_al",
+      "astrometric_excess_noise",
+      "astrometric_chi2_al",
+      "phot_g_mean_mag",
+      "phot_bp_mean_mag",
+      "phot_rp_mean_mag",
+      "phot_proc_flag",
+      "unreliable_astrometry",
+      "unreliable_g_photometry",
+      "ipd_frac_multi_peak",
+      "ipd_frac_high_gof",
+      "visibility_periods_used"
+    ],
+    "supplementary_tables_check": {
+      "gaia_2026_table_d2_full_online": false,
+      "gaia_2026_table_d5_full_online": false,
+      "ripepi_2026_table_5_full_online": false,
+      "notes": "Checked arXiv e-prints 2612.03531 and 2612.03559 plus VizieR; only the 5-row sample Table D.2 in gisella.tex is included as of retrieval date."
+    }
+  },
+  "mc_convergence_1k_vs_10k": {
+    "n_compared": 789,
+    "median_abs_delta_pct": 0.22455595755222052,
+    "max_abs_delta_pct": 4.4131265148313,
+    "median_abs_err_diff_kpc": 0.008527115873614655
+  },
+  "primary_comparison": {
+    "sample": "B6_primary (all)",
+    "n": 789,
+    "median_delta_d_kpc": 0.4804729689669074,
+    "median_delta_d_ci_lo": 0.3584831303706739,
+    "median_delta_d_ci_hi": 0.591322204619618,
+    "median_abs_delta_d_kpc": 0.6163328000815662,
+    "median_pct_diff": 10.492582075377946,
+    "median_pct_diff_ci_lo": 8.743632905325354,
+    "median_pct_diff_ci_hi": 11.994247190098033,
+    "robust_sigma_pct": 16.718264363420353,
+    "pct_diff_p16": -3.4126335738822693,
+    "pct_diff_p84": 29.504098454874807,
+    "median_delta_mu_mag": 0.2166656130980446,
+    "frac_within_5pct": 0.2585551330798479,
+    "frac_within_10pct": 0.42458808618504434,
+    "frac_within_20pct": 0.6730038022813688,
+    "median_frac_err_dr4_pct": 7.517677356890726,
+    "median_frac_err_s25_pct": 4.090503125930336
+  },
+  "cal_scatter_only_sensitivity": {
+    "sample": "B6_primary (SOS cal-scatter-only)",
+    "n": 789,
+    "median_delta_d_kpc": 0.48549181789067486,
+    "median_delta_d_ci_lo": 0.35392591984659605,
+    "median_delta_d_ci_hi": 0.5796372557006979,
+    "median_abs_delta_d_kpc": 0.6012918806287555,
+    "median_pct_diff": 10.53584223668666,
+    "median_pct_diff_ci_lo": 8.650540650462977,
+    "median_pct_diff_ci_hi": 11.96752163558319,
+    "robust_sigma_pct": 16.75443631711999,
+    "pct_diff_p16": -3.4616180286783664,
+    "pct_diff_p84": 29.532280490329256,
+    "median_delta_mu_mag": 0.2175156236630203,
+    "frac_within_5pct": 0.2534854245880862,
+    "frac_within_10pct": 0.42839036755386567,
+    "frac_within_20pct": 0.6730038022813688,
+    "median_frac_err_dr4_pct": 6.680700838526173,
+    "median_frac_err_s25_pct": 4.090503125930336
+  },
+  "extinction_correlations_spearman": {
+    "gaia_color_excess_e_bp_rp": 0.6039214584459729,
+    "skowron_aw1": 0.6947781277074454
+  },
+  "spatial_displacements": {
+    "median_delta_r_plane_kpc": 0.6153520658907854,
+    "frac_gt_0_25kpc": 0.6730038022813688,
+    "frac_gt_0_50kpc": 0.550063371356147,
+    "frac_gt_1_00kpc": 0.3637515842839037,
+    "n_moved_beyond_25kpc": 2
+  },
+  "q1_model_distance_check_b3": {
+    "n_q1_matched": 353,
+    "s25_med_r19_pc": 457.8447473942763,
+    "s25_med_x23_pc": 427.2154356849114,
+    "s25_diff_r19_minus_x23_pc": 30.62931170936484,
+    "dr4_med_r19_pc": 508.43277084293726,
+    "dr4_med_x23_pc": 481.45870518273426,
+    "dr4_diff_r19_minus_x23_pc": 26.974065660202996
+  }
+}

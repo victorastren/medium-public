@@ -1,0 +1,24 @@
+model_id,arm_native,equation,native_r_sun_kpc,pitch_deg,ref_point,fitting_interval,source
+L06,Arm 1,R(phi)=8.5*exp((phi-phi0)*tan(psi)),8.5,24.0,"phi0=56.0 deg, R=8.5 kpc","R in [8.6, 25.0] kpc; |l|>15 & |l-180|>15","Levine et al. (2006) Table 1, Eq. (1)"
+L06,Arm 2,R(phi)=8.5*exp((phi-phi0)*tan(psi)),8.5,24.0,"phi0=135.0 deg, R=8.5 kpc","R in [8.6, 25.0] kpc; |l|>15 & |l-180|>15","Levine et al. (2006) Table 1, Eq. (1)"
+L06,Arm 3,R(phi)=8.5*exp((phi-phi0)*tan(psi)),8.5,25.0,"phi0=189.0 deg, R=8.5 kpc","R in [8.6, 25.0] kpc; |l|>15 & |l-180|>15","Levine et al. (2006) Table 1, Eq. (1)"
+L06,Arm 4,R(phi)=8.5*exp((phi-phi0)*tan(psi)),8.5,21.0,"phi0=234.0 deg, R=8.5 kpc","R in [8.6, 25.0] kpc; |l|>15 & |l-180|>15","Levine et al. (2006) Table 1, Eq. (1)"
+HH14_HII,arm-1,ln R = 1.1668 + (0.1198)*th + (0.002557)*th^2 + (0.0)*th^3,8.3,7.03..8.09 (var),th_start=40.0 deg,"theta in [40.0, 250.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_HII,arm-2,ln R = 5.8002 + (-1.8188)*th + (0.2352)*th^2 + (-0.008999)*th^3,8.3,-10.37..12.97 (var),th_start=275.0 deg,"theta in [275.0, 620.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_HII,arm-3,ln R = 4.23 + (-1.1505)*th + (0.1561)*th^2 + (-0.005898)*th^3,8.3,-3.41..12.77 (var),th_start=275.0 deg,"theta in [275.0, 570.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_HII,arm-4,ln R = 0.9744 + (0.1405)*th + (0.003995)*th^2 + (0.0)*th^3,8.3,10.18..11.87 (var),th_start=280.0 deg,"theta in [280.0, 500.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_HII,arm-5,ln R = 0.9887 + (0.1714)*th + (0.004358)*th^2 + (0.0)*th^3,8.3,12.08..13.69 (var),th_start=280.0 deg,"theta in [280.0, 475.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_HII,arm-6,ln R = 3.3846 + (-0.6554)*th + (0.0817)*th^2 + (0.0)*th^3,8.3,8.15..19.65 (var),th_start=280.0 deg,"theta in [280.0, 355.0] deg",Hou & Han (2014) Table 4 (HII_R83)
+HH14_MULTI,arm-1,ln R = 1.132 + (0.1233)*th + (0.003488)*th^2 + (0.0)*th^3,8.3,7.30..8.74 (var),th_start=40.0 deg,"theta in [40.0, 250.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+HH14_MULTI,arm-2,ln R = 5.8243 + (-1.8196)*th + (0.235)*th^2 + (-0.009011)*th^3,8.3,-10.57..12.59 (var),th_start=275.0 deg,"theta in [275.0, 620.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+HH14_MULTI,arm-3,ln R = 4.2767 + (-1.1507)*th + (0.157)*th^2 + (-0.006078)*th^3,8.3,-3.64..11.37 (var),th_start=275.0 deg,"theta in [275.0, 575.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+HH14_MULTI,arm-4,ln R = 1.128 + (0.1282)*th + (0.002617)*th^2 + (0.0)*th^3,8.3,8.74..9.86 (var),th_start=280.0 deg,"theta in [280.0, 500.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+HH14_MULTI,arm-5,ln R = 1.7978 + (-0.04738)*th + (0.01684)*th^2 + (0.0)*th^3,8.3,6.69..13.85 (var),th_start=280.0 deg,"theta in [280.0, 500.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+HH14_MULTI,arm-6,ln R = 2.4225 + (-0.1636)*th + (0.02494)*th^2 + (0.0)*th^3,8.3,4.58..10.70 (var),th_start=280.0 deg,"theta in [280.0, 405.0] deg",Hou & Han (2014) Table 4 (MULTI_R83)
+S24,Perseus,R(phi)=R_kink*exp(-(phi-phi_kink)*tan(psi_side)),8.15,8.8 / 8.8,"phi_kink=30.0 deg, R_kink=9.8 kpc","[(-19.7, -3.8), (1.5, 77.4)] deg",Sun et al. (2024) Table 1 (Model 2b)
+S24,Outer,R(phi)=R_kink*exp(-(phi-phi_kink)*tan(psi_side)),8.15,3.5 / 10.9,"phi_kink=17.8 deg, R_kink=13.4 kpc","[(-26.8, -4.7), (6.2, 150.4)] deg",Sun et al. (2024) Table 1 (Model 2b)
+S24,OSC,R(phi)=R_kink*exp(-(phi-phi_kink)*tan(psi_side)),8.15,12.3 / 12.3,"phi_kink=47.0 deg, R_kink=16.4 kpc","[(-27.3, -8.3), (9.6, 155.8)] deg",Sun et al. (2024) Table 1 (Model 2b)
+D25,Scutum,R(phi')=exp(1.56 - phi'*tan(10.4 deg)),8.277,10.4±1.4,"phi'=0 deg, ln R0=1.56±0.026 (R0=4.759 kpc)","phi' in [-90, 0] deg",Drimmel et al. (2025) Table 2 & Eq. (5)
+D25,Sgr-Car,R(phi')=exp(2.0 - phi'*tan(14.7 deg)),8.277,14.7±1.2,"phi'=0 deg, ln R0=2.0±0.008 (R0=7.389 kpc)","phi' in [-90, 0] deg",Drimmel et al. (2025) Table 2 & Eq. (5)
+D25,Orion,R(phi')=exp(2.25 - phi'*tan(15.8 deg)),8.277,15.8±2.1,"phi'=0 deg, ln R0=2.25±0.028 (R0=9.488 kpc)","phi' in [-90, 0] deg",Drimmel et al. (2025) Table 2 & Eq. (5)
+D25,Perseus,R(phi')=exp(2.47 - phi'*tan(21.5 deg)),8.277,21.5±3.1,"phi'=0 deg, ln R0=2.47±0.04 (R0=11.822 kpc)","phi' in [-90, 0] deg",Drimmel et al. (2025) Table 2 & Eq. (5)

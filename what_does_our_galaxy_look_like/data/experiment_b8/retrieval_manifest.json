@@ -1,0 +1,109 @@
+{
+  "spiralmap_commit": "3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "files": [
+    {
+      "url": "https://arxiv.org/e-print/2609.34208",
+      "path": "data/experiment_b8/raw/lin_2026a/lin_2026a_2609.34208_src.tar.gz",
+      "status": "downloaded",
+      "size": 668227,
+      "sha256": "6678cef446c5dab827a2a4b41fc6333b3ec2ff56730eeedc5c819420f766072e"
+    },
+    {
+      "url": "https://www.aanda.org/articles/aa/pdf/2021/08/aa39751-20.pdf",
+      "path": "data/experiment_b8/raw/castro_ginard_2021/aa39751-20.pdf",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://arxiv.org/pdf/astro-ph/0005241.pdf",
+      "path": "data/experiment_b8/raw/drimmel_2000/drimmel_2000_0005241.pdf",
+      "status": "downloaded",
+      "size": 125195,
+      "sha256": "8aed5f047a51f3c806d7b3fdc2f790415e73b48d7a5479d902cf1651f61becd1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Poggio_cont_2021/overdens_grid_locscale03.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Poggio_cont_2021/overdens_grid_locscale03.npy",
+      "status": "downloaded",
+      "size": 117256,
+      "sha256": "a5e3388f22d0b04f17e1b3130827beed40f71daca2daa99170e4330ae7417c73"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Poggio_cont_2021/xvalues.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Poggio_cont_2021/xvalues.npy",
+      "status": "downloaded",
+      "size": 1096,
+      "sha256": "ba16374934df0614deafca5634090b7b3caee28f7856635981fb744593c57139"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Poggio_cont_2021/yvalues.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Poggio_cont_2021/yvalues.npy",
+      "status": "downloaded",
+      "size": 1096,
+      "sha256": "ba16374934df0614deafca5634090b7b3caee28f7856635981fb744593c57139"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Poggio_cont_2021/Poggio_cont_2021_pproj_contours.pkl",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Poggio_cont_2021/Poggio_cont_2021_pproj_contours.pkl",
+      "status": "downloaded",
+      "size": 66827,
+      "sha256": "c7c49d6f96d74a200deed3a5819228b8216c2736eeb6ce39b43c810a825c6cb4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/GaiaPVP_cont_2022/over_dens_grid_threshold_0_003_dens.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/GaiaPVP_cont_2022/over_dens_grid_threshold_0_003_dens.npy",
+      "status": "downloaded",
+      "size": 117256,
+      "sha256": "65a9b05d54d95dd39422daa829c5eaa9d637a8f59930d6d23d1896ee009426d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/GaiaPVP_cont_2022/xvalues_dens.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/GaiaPVP_cont_2022/xvalues_dens.npy",
+      "status": "downloaded",
+      "size": 1096,
+      "sha256": "ba16374934df0614deafca5634090b7b3caee28f7856635981fb744593c57139"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/GaiaPVP_cont_2022/yvalues_dens.npy",
+      "path": "data/experiment_b8/raw/spiralmap_maps/GaiaPVP_cont_2022/yvalues_dens.npy",
+      "status": "downloaded",
+      "size": 1096,
+      "sha256": "ba16374934df0614deafca5634090b7b3caee28f7856635981fb744593c57139"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/GaiaPVP_cont_2022/GaiaPVP_cont_2022_pproj_contours.pkl",
+      "path": "data/experiment_b8/raw/spiralmap_maps/GaiaPVP_cont_2022/GaiaPVP_cont_2022_pproj_contours.pkl",
+      "status": "downloaded",
+      "size": 81044,
+      "sha256": "12afc0939c3fbb26ef007d938e9bf689dbf0eda3c933fa5fc30a0def8b8c159b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Drimmel_NIR/Drimmel2armspiral.fits",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Drimmel_NIR/Drimmel2armspiral.fits",
+      "status": "downloaded",
+      "size": 14400,
+      "sha256": "8c9da4d3275dc8851b3311911accc3e9cc2595e52b18cb64acc07273f854e5b0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Drimmel_NIR/Readme_spiral_m2_147.txt",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Drimmel_NIR/Readme_spiral_m2_147.txt",
+      "status": "downloaded",
+      "size": 395,
+      "sha256": "876680e15f53f114110651bf1980c945f2ecc27aab2ba02674295e151f8d2d21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/Drimmel_NIR/spiral_m2_147.dat",
+      "path": "data/experiment_b8/raw/spiralmap_maps/Drimmel_NIR/spiral_m2_147.dat",
+      "status": "downloaded",
+      "size": 9898,
+      "sha256": "5040e04c4967d0412a9234a21eb01010e8298ef8d0b043b097438ae5de6888a1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Abhaypru/SpiralMap/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src/SpiralMap/datafiles/spiral.bib",
+      "path": "data/experiment_b8/raw/spiralmap_maps/spiral.bib",
+      "status": "downloaded",
+      "size": 14146,
+      "sha256": "9dfb1a0132ba34a61181848804e813b5307f932f15f92284819ddac26f1f3197"
+    }
+  ]
+}

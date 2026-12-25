@@ -1,0 +1,27 @@
+model_id,arm_label,orig_r_min_kpc,orig_r_max_kpc,spiralmap_present,fig22_present,fig22_theta_min_unw,fig22_theta_max_unw,fig22_r_min_kpc,fig22_r_max_kpc,n_b6_cepheids_in_fig22_theta
+L06,Sagittarius-Carina (nearest: Arm 3),8.6,25.0,False,True,188.5,517.5,1.91,19.77,784
+L06,Local (nearest: Arm 3),8.6,25.0,False,True,180.5,465.5,2.03,19.8,770
+L06,Perseus (nearest: Arm 2),8.6,25.0,False,True,180.5,434.5,3.61,19.81,727
+L06,Arm 1 (absent in Fig. 22),8.6,25.0,False,False,,,,,0
+L06,Arm 4 (absent in Fig. 22),8.6,25.0,False,False,,,,,0
+HH14_HII,Norma,3.5,5.69,True,True,180.5,539.5,2.35,8.21,784
+HH14_HII,Scutum-Centaurus,4.09,9.56,True,True,180.5,539.5,2.83,10.99,784
+HH14_HII,Sagittarius-Carina,5.15,11.32,True,True,180.5,539.5,3.5,14.31,784
+HH14_HII,Perseus,5.79,12.24,True,True,180.5,534.5,4.75,19.82,784
+HH14_HII,Outer,6.89,15.02,True,True,180.5,473.5,5.61,19.81,771
+HH14_HII,Outer+1 / OSC,8.44,11.71,True,True,180.5,420.5,6.86,19.79,686
+HH14_HII,Local,8.1,8.49,False,False,,,,,0
+HH14_MULTI,Norma,3.39,5.68,True,True,180.5,539.5,2.34,7.47,784
+HH14_MULTI,Scutum-Centaurus,4.13,9.34,True,True,180.5,539.5,2.84,9.82,784
+HH14_MULTI,Sagittarius-Carina,5.38,11.0,True,True,180.5,539.5,3.5,13.09,784
+HH14_MULTI,Perseus,6.15,11.54,True,True,180.5,539.5,4.87,18.9,784
+HH14_MULTI,Outer,7.16,14.39,True,True,180.5,488.5,5.88,19.84,777
+HH14_MULTI,Outer+1 / OSC,9.19,12.33,True,True,180.5,428.5,7.23,19.78,712
+HH14_MULTI,Local,8.17,8.6,True,False,,,,,0
+S24,Perseus,8.62,11.21,False,True,180.5,539.5,5.42,19.3,784
+S24,Outer,8.58,14.05,False,True,180.5,475.5,6.67,19.84,771
+S24,Outer+1 / OSC,10.84,21.76,False,True,180.5,419.5,7.88,19.79,684
+D25,Scutum-Centaurus,4.76,6.35,True,True,181.5,539.5,2.94,9.35,784
+D25,Sagittarius-Carina,7.39,11.16,True,True,181.5,539.5,3.2,16.83,784
+D25,Local,9.49,14.8,True,True,181.5,509.5,3.88,19.79,781
+D25,Perseus,11.82,21.95,True,True,181.5,436.5,3.39,19.81,733

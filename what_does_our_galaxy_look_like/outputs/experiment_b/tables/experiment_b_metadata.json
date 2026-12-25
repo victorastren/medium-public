@@ -1,0 +1,60 @@
+{
+  "solar_radius_harmonized_kpc": 8.122,
+  "total_fitted_arm_length_kpc": {
+    "R19_fitted": 68.05170279076421,
+    "X23_maser": 76.19193414914704
+  },
+  "lin2026_extended_arm_length_kpc_reference": {
+    "R19": 222.5,
+    "X23": 172.8
+  },
+  "skowron2025_beyond_25kpc_count": 52,
+  "q1_young_cepheids_q5_comparison": {
+    "n_stars": 421,
+    "both_lt_500pc": 191,
+    "r19_only_lt_500pc": 35,
+    "x23_only_lt_500pc": 35,
+    "neither_lt_500pc": 160,
+    "paired_bootstrap": {
+      "n_stars": 421,
+      "n_boot": 2000,
+      "observed_diff_kpc": -0.01577505903122861,
+      "ci95_low_kpc": -0.06409657658601026,
+      "ci95_high_kpc": 0.04336161202764934
+    }
+  },
+  "mc_paired_q1_q5_4pct": {
+    "frac_err": 0.04,
+    "n_draws": 200,
+    "med_R19_mean_kpc": 0.45160089584736185,
+    "med_R19_std_kpc": 0.013010500198391837,
+    "med_X23_mean_kpc": 0.46380067105574696,
+    "med_X23_std_kpc": 0.011191060675385063,
+    "paired_diff_mean_kpc": -0.01219977520838504,
+    "paired_diff_std_kpc": 0.014165792026290515,
+    "paired_diff_p2p5_kpc": -0.038010014048276544,
+    "paired_diff_p97p5_kpc": 0.015180523196846681
+  },
+  "mc_paired_q1_q5_6pct": {
+    "frac_err": 0.06,
+    "n_draws": 200,
+    "med_R19_mean_kpc": 0.4532714033426246,
+    "med_R19_std_kpc": 0.013308318599295987,
+    "med_X23_mean_kpc": 0.46744921921778415,
+    "med_X23_std_kpc": 0.012118124681380583,
+    "paired_diff_mean_kpc": -0.01417781587515953,
+    "paired_diff_std_kpc": 0.014835756306195599,
+    "paired_diff_p2p5_kpc": -0.04268744781713874,
+    "paired_diff_p97p5_kpc": 0.012164479459697956
+  },
+  "x23_ps_within_1p5kpc_stars": [
+    {
+      "ID": "D19-1169",
+      "GLON": 6.3151,
+      "GLAT": 0.254297,
+      "dist_kpc": 13.282,
+      "Age": 79,
+      "Q": NaN
+    }
+  ]
+}

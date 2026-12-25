@@ -1,0 +1,8 @@
+model_id,in_gaia_group,n_segments_published_full,length_published_full_kpc,n_segments_extended,length_extended_kpc,n_eligible_s25,n_eligible_dr4,n_eligible_joint,frac_joint,n_q1_joint,n_q2_joint,n_q3_joint,n_q4_joint,n_r_lt8_joint,n_r_8_10_joint,n_r_10_15_joint,n_r_15_20_joint
+L06,True,10,166.22,10,166.22,273,325,270,0.3422,84,62,43,81,0,118,137,15
+HH14_HII,True,14,181.89,14,181.89,786,782,782,0.9911,350,70,50,312,421,204,141,16
+HH14_MULTI,True,14,194.15,14,194.15,786,782,782,0.9911,350,70,50,312,421,204,141,16
+R19,False,7,68.05,26,309.21,546,523,515,0.6527,331,69,33,82,297,121,94,3
+X23,False,11,116.95,17,171.75,748,718,717,0.9087,339,69,48,261,404,191,117,5
+S24,True,8,94.49,8,94.49,195,214,189,0.2395,88,68,30,3,0,81,101,7
+D25,True,4,70.79,12,134.66,341,332,331,0.4195,0,0,50,281,179,99,45,8

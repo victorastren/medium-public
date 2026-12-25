@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "SpiralMap"
+version = "0.27"  
+authors = [
+  { name="Prusty & Khanna", email="shourya.khanna@inaf.it" },
+]
+description = "Python Library of Milky Way's Spiral Arms"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+# This MUST be inside the [project] section
+dependencies = [
+    "astropy",
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "tabulate",
+    "update-checker",	
+    "pandas",
+]
+
+[project.optional-dependencies]
+docs = ["sphinx","sphinx_rtd_theme", "sphinxcontrib-bibtex"]
+
+[project.urls]
+Homepage = "https://github.com/Abhaypru/SpiralMap"
+Issues = "https://github.com/Abhaypru/SpiralMap/issues"

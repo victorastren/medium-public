@@ -1,0 +1,15 @@
+registry_key,model_id,is_primary_seven,in_gaia_group,native_r_sun_kpc,n_segments_primary_fit,n_segments_published_full,n_segments_extensions,length_published_full_kpc,length_with_extensions_kpc
+L06,L06,True,True,8.5,7,10,0,166.218,166.218
+HH14_HII,HH14_HII,True,True,8.3,7,14,0,181.887,181.887
+HH14_MULTI,HH14_MULTI,True,True,8.3,7,14,0,194.153,194.153
+R19,R19,True,False,8.15,7,7,19,68.052,309.214
+X23,X23,True,False,8.15,6,11,6,116.948,171.752
+S24,S24,True,True,8.15,6,8,0,94.492,94.492
+D25,D25,True,True,8.277,4,4,8,70.794,134.657
+HH14_HII_R85,HH14_HII,False,False,8.5,7,14,0,191.124,191.124
+HH14_MULTI_R85,HH14_MULTI,False,False,8.5,7,15,0,213.218,213.218
+S24_M1a,S24,False,False,8.15,6,6,0,94.381,94.381
+S24_M1b,S24,False,False,8.15,6,8,0,93.502,93.502
+S24_M2a,S24,False,False,8.15,6,6,0,94.841,94.841
+S24_M2b_CONT,S24,False,False,8.15,0,0,3,0.0,104.347
+LIN26_NEW,LIN26_NEW,False,False,8.15,0,7,0,140.893,140.893

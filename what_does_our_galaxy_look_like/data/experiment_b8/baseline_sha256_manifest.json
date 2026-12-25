@@ -1,0 +1,1192 @@
+{
+  "experiment": "B8_baseline_manifest",
+  "git_head": "8980d8a8d1894feb03b15d33a2587b935615d646",
+  "git_status": " M what_does_our_galaxy_look_like/article.md\n M what_does_our_galaxy_look_like/generate_fig02_stellar_distance_methods.py\n M what_does_our_galaxy_look_like/generate_fig03_dr4_comparison.py\n M what_does_our_galaxy_look_like/generate_fig04_spiral_arm_models.py\n M what_does_our_galaxy_look_like/images/fig02_stellar_distance_methods.png\n M what_does_our_galaxy_look_like/images/fig03_ab_spatial_coverage.png\n M what_does_our_galaxy_look_like/images/fig03_cd_catalog_comparison.png\n M what_does_our_galaxy_look_like/images/fig04_ab_spiral_arm_networks.png\n M what_does_our_galaxy_look_like/images/fig04_cd_spiral_arm_comparison.png\n M what_does_our_galaxy_look_like/images/fig04_ef_gas_spiral_arm_models.png\n M what_does_our_galaxy_look_like/images/fig04_gh_multi_tracer_spiral_arm_models.png\n M what_does_our_galaxy_look_like/raw_drafts/article.htex\n M what_does_our_galaxy_look_like/raw_drafts/article.html\n?? what_does_our_galaxy_look_like/data.zip\n?? what_does_our_galaxy_look_like/generate_fig05_gaia_dr4_tests.py\n?? what_does_our_galaxy_look_like/generate_fig06_far_side_masers.py\n?? what_does_our_galaxy_look_like/images.zip\n?? what_does_our_galaxy_look_like/images/fig05_ab_outer_disk_geometry.png\n?? what_does_our_galaxy_look_like/images/fig05_cd_model_distance_comparison.png\n?? what_does_our_galaxy_look_like/images/fig06_a_far_side_maser_geometry.png\n?? what_does_our_galaxy_look_like/images/fig06_b_junction_coverage.png\n?? what_does_our_galaxy_look_like/images/fig06_far_side_maser_constraints.png\n?? what_does_our_galaxy_look_like/outputs.zip\n?? what_does_our_galaxy_look_like/raw_drafts.zip\n?? what_does_our_galaxy_look_like/scripts.zip\n?? what_does_our_galaxy_look_like/src.zip\n?? what_does_our_galaxy_look_like/tests.zip\n",
+  "n_files": 296,
+  "files": {
+    "README.md": {
+      "sha256": "c1765cd2b07d7020aeb93db6fbfbbbba85da326c624695623a2135804a38a648",
+      "size": 1367
+    },
+    "article.md": {
+      "sha256": "15e8a990147dd9f12acc599e9be18b54d0410db9c9f63ab31a939205e5a26913",
+      "size": 35361
+    },
+    "compile_medium_680px.py": {
+      "sha256": "75c3752ac1dd8b0ce324ec41e8ec7478b1ec4e535c5cb4781c29954d6bc224e0",
+      "size": 8450
+    },
+    "data/catalogs/skowron2025_cepheids.tsv": {
+      "sha256": "3bc8c77433ae5e89c74760cca585375efa7aa55ce7a6106e16ab35a7c765faa9",
+      "size": 936971
+    },
+    "data/catalogs/xu2023_masers.tsv": {
+      "sha256": "52882562e31a69a2ed0be893111e1a9c4a6aff9ccce7a41119ae1d2ae41528e6",
+      "size": 33746
+    },
+    "data/experiment_b7/processed/model_domains.csv": {
+      "sha256": "455df208c48a1e91d3451a74ae245259fa3e7752a5409faeb046503d18c9dfa0",
+      "size": 2352
+    },
+    "data/experiment_b7/processed/model_parameters.csv": {
+      "sha256": "36bf35834c0b82aa0ff1ed9158d683c49ff2ead3875c66bfe9d565befe87108b",
+      "size": 34876
+    },
+    "data/experiment_b7/processed/model_segments_harmonized.csv": {
+      "sha256": "eb560b52d9b33d458c53d7500bd794b2f48a85307ed9fade20874fd87d22bd93",
+      "size": 1958569
+    },
+    "data/experiment_b7/processed/model_segments_native.csv": {
+      "sha256": "2738e9d5730b2c9d43a209be1376f12d21c5b15d4c61928de836561f7252c3e4",
+      "size": 1958542
+    },
+    "data/experiment_b7/processed/model_variants.csv": {
+      "sha256": "6f9f3c8b93084b33ef820d6262c06a47a36b2ea64d107e2ac5c042302d4cfc33",
+      "size": 918
+    },
+    "data/experiment_b7/provenance/input_checksums.json": {
+      "sha256": "83f58171bb7c0f750fd670a5b1908baf3ec9a582d5eb5d5e58f8614f6106fb90",
+      "size": 21311
+    },
+    "data/experiment_b7/provenance/model_sources.yaml": {
+      "sha256": "6546d00a1306b4e9491917ac5673962fbad5de4722759a2f24f92fe8484e2330",
+      "size": 4851
+    },
+    "data/experiment_b7/provenance/retrieval_manifest.json": {
+      "sha256": "9aae2a29db84dcc792ec336bb418db4680fda7605a633abbf4bba31ba28143ea",
+      "size": 3601
+    },
+    "data/experiment_b7/raw/gaia_dr4/gaia_dr4_2612.03531.pdf": {
+      "sha256": "89133d469c1b2d7f1d22a74af778546e133d8c0424c7944ec651e7d456e0a7ed",
+      "size": 20188209
+    },
+    "data/experiment_b7/raw/gaia_dr4/gaia_dr4_2612.03531v1.html": {
+      "sha256": "c6d2efc62ebac095a87a2ff685c6294d39a78753693e7237a243e1154b9e8b2a",
+      "size": 1791339
+    },
+    "data/experiment_b7/raw/gaia_dr4/spiralArmsNew.png": {
+      "sha256": "303d6e9482fb0f6e723a07117c356ae89433d9c57d39b26ef56d8d887e1e7623",
+      "size": 1219892
+    },
+    "data/experiment_b7/raw/hou_han_2014/hou_han_2014_1407.7331.pdf": {
+      "sha256": "e5e478fb7cb16f03d49510990f72fdef1eb719dc03dce4baab64e34ffcc87a7a",
+      "size": 4664038
+    },
+    "data/experiment_b7/raw/hou_han_2014/hou_han_2014_src.tar.gz": {
+      "sha256": "c511f5f1b94cb66adeb1ac2c84ffbac5e5573e1698a639248049429c0fc7f406",
+      "size": 4040601
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/3arm_all_8.5.ps": {
+      "sha256": "3910632f2ff1aae6ce5035b378e8e94a293af688725679b3b81baf1df12a9040",
+      "size": 273896
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/3arm_hii_8.5.ps": {
+      "sha256": "5ff85b71310290453a1fc2d70fc20a124768e38749cf94992d5b961018f9af4e",
+      "size": 240218
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/4arm_all_8.3.ps": {
+      "sha256": "56b2a7dd804ced24aefc7412d601ef27671169ac49531ba4761812b830c15fb9",
+      "size": 282812
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/4arm_all_8.5.ps": {
+      "sha256": "84c3b730de08a5a4ed110157a49650d206a7d8352167b60d2608cc215b04c9bb",
+      "size": 290241
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/4arm_hii_8.3.ps": {
+      "sha256": "9ca5a6a571b0615e17e0e3df63141561684a3a1dd5b7002b38591fdf5442000c",
+      "size": 241878
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/4arm_hii_8.5.eps": {
+      "sha256": "b97d8309c24ad66fc2dfd84e0889b2a07498e28704f72cdbbb0bb97caf79ace3",
+      "size": 1283953
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/4arm_hii_8.5.ps": {
+      "sha256": "383b9dc5ebb9a1f0dcd2895ffcb2a5f849bf4d57ff9ef893f5912e022ae65183",
+      "size": 243821
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/Gal_warp.ps": {
+      "sha256": "4baf0c665e8dde71701f9cc8c0f324b2244871c44027ce13eeda653206ea900b",
+      "size": 328169
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/Rdis_contour_8.5.ps": {
+      "sha256": "192b2932711df8612a0de40d02c2d79c277c7e99eca13e9374b1f3f04be111ec",
+      "size": 1622682
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/Uhist.ps": {
+      "sha256": "746143dd39976572f108c15910a80a60ac67ff70b58faa79cb5c140eefb602bd",
+      "size": 50802
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/aa.bst": {
+      "sha256": "b6f1348445749ce69b733854cf7873853bc322b56cbccbcfbd1fdb411ed054ea",
+      "size": 32584
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/aa.cls": {
+      "sha256": "fbf1cb88390c8a6a37a480154a6e14ea07f2c17a403750593f2c632642935f90",
+      "size": 66438
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/aalongtable.sty": {
+      "sha256": "6ff71ccf2a9ffdd2c011ba771ad918dd24f7ed5fc0841e2d5fc734a6ac83d959",
+      "size": 673
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/bb93_contour_8.5.ps": {
+      "sha256": "74166508ad48d3600c662a4f4fc8495315f83455ff0835b99b81417091aeefe2",
+      "size": 1625255
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_all_8.5.ps": {
+      "sha256": "132cfedca06cdde1c1512d97fa89e86675f11e6f3e404c8fc2dd33b295daa6a0",
+      "size": 124883
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_all_8.5_err.ps": {
+      "sha256": "8abd257322a5944619c6ed1120a3a35e119e65979b5c546438b80ff5eb6b6276",
+      "size": 452818
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_all_HI_8.5.eps": {
+      "sha256": "fab30862a72291693faaca82d10609ab7aed6345e7763fa18d0099a3ba4d7ac1",
+      "size": 1084464
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_bb93_8.5.ps": {
+      "sha256": "3534acb145460c24d325bd175e2565905a3af4c60dbcb1c57335d32fb1a6711e",
+      "size": 130300
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_gmc_8.5.ps": {
+      "sha256": "fafcc18e3e64317a66785ae9520942831282693e9b588dd151cbc1bb134af978",
+      "size": 72671
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_gmc_8.5_err.ps": {
+      "sha256": "6280f7c423db399c7dca333ed9f95629ec38e4ffaa17af8b352184187826834f",
+      "size": 236569
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_hii_8.5.ps": {
+      "sha256": "43b76c8376f9bb2011d7a48d638f09a678281ac3005d7134c70dbffffb6d3646",
+      "size": 79072
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_hii_8.5_err.ps": {
+      "sha256": "fa2e96602a542792583be40c80e42eda377dd7c810b57a39906f90c2ddc2f0c9",
+      "size": 324126
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_hii_8.5_err_1kpc.ps": {
+      "sha256": "c9b101c81ab8732df26fc67fbf8fc58014fe6149b767a3c383d3638a22721365",
+      "size": 277580
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_maser_8.5.ps": {
+      "sha256": "ece1b3f98fe6a44d722c8b21976531a64914e065d4b90ec3ef4f978672c11aee",
+      "size": 50764
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_maser_8.5_err.ps": {
+      "sha256": "46cd28c6e3fc3a3e0220d68b94c70da83c2d54a95040b2374b1cb2c6835043d7",
+      "size": 137935
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/dis_op.ps": {
+      "sha256": "2c8f38e626c0a78e0f631370beeecebf86a123a2068f61e96fa336b28f7a26c1",
+      "size": 114956
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/hhs09_8.5_flat_RC.ps": {
+      "sha256": "8bd146598e092d3ae1fa671e9deff6eb9c81c5b47f495a79732bc1a516ddd3f5",
+      "size": 1626145
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/log_seta.ps": {
+      "sha256": "4bab9646430da8606ed684f6cc15f06108a7f95f29079ab99e59e95802f018c8",
+      "size": 165304
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/lv_hii_maser_gmc.ps": {
+      "sha256": "1ee4b9e09830aa3caecb7784c56611d58ccc4778a635333fde0afc2d404c721e",
+      "size": 745553
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/ms.bbl": {
+      "sha256": "e9384774b0efd326a1bef32583e5530006eba0837c24d42532c8bf2243b4298f",
+      "size": 44851
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/ms.tex": {
+      "sha256": "57dcbbee337c365d247b1609319f2d56f99cb4388953cfe2102acd3c113fd794",
+      "size": 93721
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/pitch_hii_8.5.ps": {
+      "sha256": "0430119e69e3614342d74124661af9afc2238a9dd7511baf7ec6db627b1c0c9b",
+      "size": 23547
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_all_8.3.ps": {
+      "sha256": "f2b9755247329586e96e3e4996816cd415186c1cc4dec1c8f4cb5c554a237027",
+      "size": 219879
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_all_8.5.ps": {
+      "sha256": "eebf2fc6a96813640ebc8d0f1d3eee1a505e0a9f992bbdb9127d5b81ba571925",
+      "size": 228086
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_hii_8.3.ps": {
+      "sha256": "dc4858ec6c5cce7c06c5f88175d7f2f1aaa28de9e36d42e4afa25f48615b8248",
+      "size": 186452
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_hii_8.5.eps": {
+      "sha256": "a7b5ddb720cfa26cfc2f9c1f2059b59f968c1bc4daec90d03a1087d180699e77",
+      "size": 1363821
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_hii_8.5.ps": {
+      "sha256": "f75fbcbfb4fe68b03bc224c8f50b86db08e5f25327d27eda41067ce59c01c0e2",
+      "size": 187235
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/polyarm_hii_8.5_show.ps": {
+      "sha256": "b3ce5ecf7c1fc3e6f491fab04f1406e77299553f7abb34a577c5e745f8a1a230",
+      "size": 169516
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/table_A1": {
+      "sha256": "95e52153643aceac5ad31ac87b9b1ad65a8ee43fabd7ff880452aef83a0b83bd",
+      "size": 4634
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/table_A2": {
+      "sha256": "70860408f5aef5126c09313ec9502afd3c13c0a272b4b790182d2263357a207d",
+      "size": 2271
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/table_A3": {
+      "sha256": "cfe40eb17534e26de46a861a42ef53b265918f6cc5ae086d06ddf15a74b12f3a",
+      "size": 1388
+    },
+    "data/experiment_b7/raw/hou_han_2014/src/te.ps": {
+      "sha256": "19a4312fb6185ce4765d956a0e47e50d61b1628218fa91ea22a490f17a830ae1",
+      "size": 16244
+    },
+    "data/experiment_b7/raw/levine_2006/levine_2006_0605728.pdf": {
+      "sha256": "d9a2f61f8ba0c588f8f01070a81abf2010d21ee6ac4bda5ea1c22f5325391f89",
+      "size": 1062390
+    },
+    "data/experiment_b7/raw/levine_2006/levine_2006_src.tar.gz": {
+      "sha256": "d64df52d15b38072c1235b7310e9d2973f37f8275cfb93affad7cb23c006658d",
+      "size": 609261
+    },
+    "data/experiment_b7/raw/levine_2006/src/astrophspiral.tex": {
+      "sha256": "e85f5ebe013b2791e5265866b26caf007d394792b32e139616399e4345d8d0ed",
+      "size": 23968
+    },
+    "data/experiment_b7/raw/levine_2006/src/f1.eps": {
+      "sha256": "4b6f4e3281fe41304ada90d9e0942bc84073cb0201d4270e2a9bc2a5a44cc568",
+      "size": 813822
+    },
+    "data/experiment_b7/raw/levine_2006/src/f2.eps": {
+      "sha256": "3c8e12696668e447411f3c4e34050ee6afb34b3b952d3e3c116617daedaf5822",
+      "size": 478025
+    },
+    "data/experiment_b7/raw/levine_2006/src/f3.eps": {
+      "sha256": "a4c947ef4b213c34980f70cd9f937edd8f27e952777b355a8fd2a57472a8ffd4",
+      "size": 218311
+    },
+    "data/experiment_b7/raw/levine_2006/src/f4.eps": {
+      "sha256": "625b86982abc32c8acc80db3ee02d5682cbfbeb84072534d4fa677bc2efa7e47",
+      "size": 305297
+    },
+    "data/experiment_b7/raw/levine_2006/src/scicite.sty": {
+      "sha256": "3dd6e949dcac867096ef24cef764162e41c0ccd3238bed258ece639385054d32",
+      "size": 14627
+    },
+    "data/experiment_b7/raw/spiralmap/ArmAttributes_dyoungW1_bw025.pkl": {
+      "sha256": "178a547d448483bfc1042f63a4c8c57ae5851e3e1d60ab33ae932df30296d1db",
+      "size": 6571
+    },
+    "data/experiment_b7/raw/spiralmap/commit_main.json": {
+      "sha256": "e4ebc64ae619ed47a0b61e71fc84a2197b28722f8ff4925b299aaa23c9d682a7",
+      "size": 5887
+    },
+    "data/experiment_b7/raw/spiralmap/models_.py": {
+      "sha256": "6ad050097be6f2aa679dbee68f9194069ef8420ef758cfcac65acb25e8232cc7",
+      "size": 45809
+    },
+    "data/experiment_b7/raw/spiralmap/mytools.py": {
+      "sha256": "e40fffeb258355b697bdbc799e793753c9ea54a3de57aa69c8ff521912ad5c32",
+      "size": 7849
+    },
+    "data/experiment_b7/raw/spiralmap/pyproject.toml": {
+      "sha256": "0dd3c89ba6f2424685c6aa2f9c527a8918feea784a159b222dd0aacd878d7bec",
+      "size": 855
+    },
+    "data/experiment_b7/raw/spiralmap/tree_main.json": {
+      "sha256": "6f3fd51a2bb80757d0cea132a79b74c417f7345521ab08628689ae9588e1e79d",
+      "size": 60282
+    },
+    "data/experiment_b7/raw/spiralmap/version.py": {
+      "sha256": "1bff671c3e63f045b17637e2444f2e52b87497f15158de5602708cf708cb209c",
+      "size": 78
+    },
+    "data/experiment_b7/raw/sun_2024/sun_2024_2411.11220.pdf": {
+      "sha256": "f334468f95868c967d89937d91370c52279d7c43ff7431fbccfa064a3cb868e0",
+      "size": 14830920
+    },
+    "data/experiment_b7/raw/sun_2024/sun_2024_2411.11220v1.html": {
+      "sha256": "36945bb7b15edd8179d87b563480210424e29459933866ed828fb35565adbe1c",
+      "size": 164905
+    },
+    "data/experiment_b7/raw/trentin_2026/trentin_2026_2511.04269.pdf": {
+      "sha256": "8781e340b62faebd9c7f490b54820b6dc643ab0479b4186c5c0d72b8141d0b90",
+      "size": 1144786
+    },
+    "data/far_side_masers/lin_2026_far_side_compilation.csv": {
+      "sha256": "120b2d5cab5ef8d03794a5282b857e6f99bdbeda33262f6caae850323eec8dec",
+      "size": 6296
+    },
+    "data/far_side_masers/lin_2026_new_masers.csv": {
+      "sha256": "d631ee30a286188bec1a3481e523e0ceab3831e70ca7106c2d108d1a4979b124",
+      "size": 3148
+    },
+    "data/far_side_masers/lin_2026_provenance.yaml": {
+      "sha256": "1d94a43849ecd685394e189af60eda7c0746cc3505b72c88320a4166c9df78f6",
+      "size": 2436
+    },
+    "data/far_side_masers/raw/lin_2026/lin_2026_2609.34219.pdf": {
+      "sha256": "b6fec52ca749534156b46e2410afdb004cbe0199eed8e8aee36fcb7aec4a60b7",
+      "size": 1109093
+    },
+    "data/gaia_dr4/calibration/gaia_dr4_pwz_calibration.yaml": {
+      "sha256": "8892bfc1e69ff290b1fcd84e148394633767d271910a56014c9e10075ef3a58a",
+      "size": 1621
+    },
+    "data/gaia_dr4/calibration/table_d2_reference.csv": {
+      "sha256": "f1ecf3edf217a8e5d60e90277b50ad21362ff66086d4829a022ba4706fd802c5",
+      "size": 587
+    },
+    "data/gaia_dr4/crossmatch_candidates.csv": {
+      "sha256": "a9660f860692da2ca943a61f66ca6e0e7887377ef7c58e77d7e4bc1c31de9f97",
+      "size": 394297
+    },
+    "data/gaia_dr4/crossmatch_validated.csv": {
+      "sha256": "a362d82470dd5e98d10ccaed1629802d7b227b74345020fefb7693e8147f11e1",
+      "size": 510936
+    },
+    "data/gaia_dr4/provenance.yaml": {
+      "sha256": "e12ee558315813851d1f8d23e24383c03b3d65511c80ec3e2416de494858bd0b",
+      "size": 1126
+    },
+    "data/gaia_dr4/queries/dr3_neighbourhood_template.adql": {
+      "sha256": "64cda30c4082dba9950c4850f0f7ee11ba0acaaa2f668f54fc7577980b6b832d",
+      "size": 194
+    },
+    "data/gaia_dr4/queries/vari_cepheid_joined.adql": {
+      "sha256": "e8072f8829ca6b1c90a2dc889be7938d74410e873cc9620c275e36485ffb2f46",
+      "size": 1156
+    },
+    "data/gaia_dr4/raw/dr3_neighbourhood.csv": {
+      "sha256": "1a6c0c7cc8ed6b1fa64f3aca799c34accb78f28a07e78978cabad5ea7ed42e56",
+      "size": 292811
+    },
+    "data/gaia_dr4/raw/vari_cepheid_joined.csv": {
+      "sha256": "554e052c3f7d1ef3d10f087a20bb963d87a6d70f58963bdf46a935dcd6186fba",
+      "size": 10231461
+    },
+    "data/global_networks/global_network_provenance.yaml": {
+      "sha256": "9610a6317aa3563204870abb720ea8f7956f3f291477ec78ef9d1ba7a6b0c016",
+      "size": 4234
+    },
+    "data/global_networks/global_network_segments.csv": {
+      "sha256": "5d0c2e174b1160d45e4f19434e3bf95d01876bc7a8c8638f9c33112053325fc1",
+      "size": 14621
+    },
+    "data/global_networks/raw/lin_2026/lin_2026_2609.34208.pdf": {
+      "sha256": "01c87981b210e8f1d9e4f6afb389d20ebe0da0c094abc7b487326faf09ae84b0",
+      "size": 981328
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/3kF_lbvRBD.2019": {
+      "sha256": "6acf82e93ce192681bd2ef150fe3f010edf1744362fdd8bd98334521bab58b33",
+      "size": 2753
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/3kN_lbvRBD.2019": {
+      "sha256": "912351e739e9e9460fb7961a6d3e2bd145ea0e04a82098f846ebf4d71a65cb79",
+      "size": 6666
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/AqR_lbvRBD.2019": {
+      "sha256": "ecf02def91570c332bf1a195c92f1b88f28386ed8b2b3966367c095fe23dfbb9",
+      "size": 1613
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/AqS_lbvRBD.2019": {
+      "sha256": "548b9d0c93fa019fa1873baeaea20333e4adf3ceb2d4488c1292a15c83b5d374",
+      "size": 820
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CnN_lbvRBD.2019": {
+      "sha256": "e8651bd598cf17c8578e24206c6f3452e6d0a71615b156eef0c57e8485867dc4",
+      "size": 637
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CnX_lbvRBD.2019": {
+      "sha256": "943da3cbf3eec3550693952bb01d8379cbefa7b6197f488f209475a7d6e5ba48",
+      "size": 581
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CrF_lbvRBD.2019": {
+      "sha256": "aef474879ffbfd9f573d77123f8da4544ba8cbd7749a69d66cde62f0161c2c31",
+      "size": 8334
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CrN_lbvRBD.2019": {
+      "sha256": "98d0ae5d7cf5a43913d266685a96448cc27e14233f268d8f6fdbe1e5822c4a0a",
+      "size": 2276
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CtF_lbvRBD.2019": {
+      "sha256": "aef3574ba86752a300bf32200664b2218351d9ae87e95ea7cd75cdec548e2ba2",
+      "size": 5449
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/CtN_lbvRBD.2019": {
+      "sha256": "b0d1112cfad319deb0209a7a119a38cbebf524d914e2f8c1b4272f614381ebeb",
+      "size": 3679
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/LoS_lbvRBD.2019": {
+      "sha256": "b6c554f8d5afab7285b3c5e3e890503f9d495609807ef002a15ff4769082c7c7",
+      "size": 995
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/Loc_lbvRBD.2019": {
+      "sha256": "bf8b8fb9a241cce4e224397d5530a28817b43bfe3e661748a9307ec3d299e2c0",
+      "size": 9411
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/N1F_lbvRBD.2019": {
+      "sha256": "02af90acf2cc7929eb73efdfc5a9aa6330cd90dccb96f1e2b23e238c45dd965d",
+      "size": 660
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/N1N_lbvRBD.2019": {
+      "sha256": "1bbe950deb68a386156d47a358e615a8079f6a033a78e6aaf521a24863d5afc2",
+      "size": 2798
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/N4F_lbvRBD.2019": {
+      "sha256": "2c96a470790d74cb3d43ab0212cdb12fcd53e5a779cda994a0e3faa08c9744b2",
+      "size": 4289
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/N4N_lbvRBD.2019": {
+      "sha256": "d1916b1695bda8416cd1e5463bf8bee988e5d5aa6a4ea712bb0caa08e600b616",
+      "size": 2947
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/OSC_lbvRBD.2019": {
+      "sha256": "11dfd633aba8368cb17ac6bdfbedb1e749f3543effffc39ac2114c85ee41a937",
+      "size": 10449
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/Out_lbvRBD.2019": {
+      "sha256": "417250bc4a9a837d56bd89c5ec3d8a679d24497fcd8589437b353c254da058a1",
+      "size": 10938
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/Per_lbvRBD.2019": {
+      "sha256": "a89eee2a8f590262270ffda863ab1fe0ad23f60b5331c09644f610644944bec1",
+      "size": 16794
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/ScF_lbvRBD.2019": {
+      "sha256": "d91d53953abbe8aabb26db115871850ed4725a4efacd71e7dce94260a1100fda",
+      "size": 1849
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/ScN_lbvRBD.2019": {
+      "sha256": "822ec339f557578e7536cc5314c50f2d1b1a86830dbf9858c190a7c8a6ad96ba",
+      "size": 3313
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/ScS_lbvRBD.2019": {
+      "sha256": "dd296d8b8ec48db72b41df04c21f83463345e47b2e55c08336dc41c236bf0ef6",
+      "size": 690
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/SgF_lbvRBD.2019": {
+      "sha256": "b25d72fda8779ad4e50b4bfff72c72eafc77d3c76460d8e0f54d6487ec534dcb",
+      "size": 6180
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/SgN_lbvRBD.2019": {
+      "sha256": "135f7a2634a6de67fe93d5820697515286632bcf7f3624f8c3f963b73e345a57",
+      "size": 3435
+    },
+    "data/global_networks/raw/reid_2019/bdc_v2.4/galaxy_data_Univ.inp": {
+      "sha256": "f1e6d17af61289ad95f8b442baa957a1ac65e84afc17ca7dbb4d8c32bccef1b1",
+      "size": 699
+    },
+    "data/global_networks/raw/reid_2019/reid_2019_1910.03357.pdf": {
+      "sha256": "07ef9a014fbd1d2fc83b0aebbbfa1d6be2170fad0e8ee0b52e987faddc4613a1",
+      "size": 1430563
+    },
+    "data/global_networks/raw/reid_2019/reid_p1-01.png": {
+      "sha256": "72a494424dc37683782cd2ffa328e54a9893e56a1d9cec824078f6166aef9610",
+      "size": 289295
+    },
+    "data/global_networks/raw/reid_2019/reid_p6-06.png": {
+      "sha256": "1e7c736808d7d46f9a75a9f0d3c0c3acd1bd1c730e2534c014725f9c4bc9af1a",
+      "size": 267737
+    },
+    "data/global_networks/raw/xu_2023/OB_arm.pdf": {
+      "sha256": "1f53533a238a586035b7bf2f4300cab6757acefb78588eb15f22ec6323e81815",
+      "size": 361948
+    },
+    "data/global_networks/raw/xu_2023/Spiral_arms.pdf": {
+      "sha256": "ed0802a455e4e1c04739c7e6be343dfb80b71bc3e517145716f1ff42e543989c",
+      "size": 1211459
+    },
+    "data/global_networks/raw/xu_2023/Spiral_arms.svg": {
+      "sha256": "dc7933fc5f687338ef41f8e6cf7dd33b8234b2689c331b60b379900dfe382e86",
+      "size": 1689343
+    },
+    "data/global_networks/raw/xu_2023/Spiral_arms_render-1.png": {
+      "sha256": "2732cff366a8a0fd2c954101711d76e97550afe6057d287856df6ac9da5c8f22",
+      "size": 417676
+    },
+    "data/global_networks/raw/xu_2023/What_does_the_Milky_Way_look_like.tex": {
+      "sha256": "023120bfb371fe158c6fc8c858a10c891f496f8b2aebc1865f3cd055c492e6eb",
+      "size": 51767
+    },
+    "data/global_networks/raw/xu_2023/inner_arms.pdf": {
+      "sha256": "831d657692fe707a3dbf6dcda77b729124100d1810c7ce10530e1ac4a96e0ade",
+      "size": 63759
+    },
+    "data/global_networks/raw/xu_2023/xu_2023_2304.10690.pdf": {
+      "sha256": "b5ccfd55fda0fcf5dd5ee91376062b5f71330b772134166c75aca66a0e5501e6",
+      "size": 5701930
+    },
+    "data/global_networks/raw/xu_2023/xu_p7-07.png": {
+      "sha256": "6f67f2c4d21c1e881e8cd3bb19808e327ba1af77d0f7e5f8a54355bb09ece886",
+      "size": 438338
+    },
+    "data/global_networks/reid_2019_global.csv": {
+      "sha256": "940ceae9c4784ca3b8837a0cefb3888e53cf7d03e46558e7c5da619a15470cbf",
+      "size": 654489
+    },
+    "data/global_networks/xu_2023_global.csv": {
+      "sha256": "3fbf7d83d73d87aa5971e41aedbd7be6eef6552804a0eb5e62c72b9c3fe560d1",
+      "size": 880327
+    },
+    "data/models/drimmel_2025.csv": {
+      "sha256": "efe49012f09aa175f899b8daae5dbcc97f9599c69aea2f7941d49c41e8cdd60a",
+      "size": 2034
+    },
+    "data/models/model_connections.yaml": {
+      "sha256": "2c562d8617e38e0aa91f39e33994fd268e9c8ecdbe32b9e1cb594d8891529ea4",
+      "size": 7324
+    },
+    "data/models/reid_2019.csv": {
+      "sha256": "7a9e02b229ffc1b866232190d2a7f4772de6ea6ea6166a6d041057218ce0ef9d",
+      "size": 2370
+    },
+    "data/models/xu_2023_maser.csv": {
+      "sha256": "637b2c791e72c4574df55ab8f56b87e6efbbcd1a480d59045e9a319d16c107a9",
+      "size": 2217
+    },
+    "data/models/xu_2023_ob2.csv": {
+      "sha256": "b1832179a3a794219303c95aad8b2b31a261d94f1005b073d76c657748a71492",
+      "size": 1949
+    },
+    "generate_fig01_milky_way_structure.py": {
+      "sha256": "ec27fe0d9c78b4cc490968269d8ed0a582d68b4b65064531b6f20f928c9e89ab",
+      "size": 8018
+    },
+    "generate_fig02_stellar_distance_methods.py": {
+      "sha256": "3521b572d848a5be6d8f0460e48d708dc29fd675e2c578b44e4996ef31601f2b",
+      "size": 14487
+    },
+    "generate_fig03_dr4_comparison.py": {
+      "sha256": "ddfb8f3c561bc75a5c2d376527388251b35a35016558345877703b8ff79a1160",
+      "size": 21717
+    },
+    "generate_fig03_spatial_coverage.py": {
+      "sha256": "30229a1c8950ed4ae68e873e6d5597f99bf5d01c2e39564bbca09095784099a7",
+      "size": 12389
+    },
+    "generate_fig04_spiral_arm_models.py": {
+      "sha256": "0ff0147151ff60e04d7cc14e20819027a0d8c77d4a0a82427a5ff5522f7d7f0b",
+      "size": 39155
+    },
+    "generate_fig05_gaia_dr4_tests.py": {
+      "sha256": "3e1862c85818a1467e04fbda5b4ac6836d3ac9972bed5b33c4dbf03d86684f92",
+      "size": 31673
+    },
+    "generate_fig06_far_side_masers.py": {
+      "sha256": "9cc7037a937d7af1ba7e26b56704cb2dcb5a35bd0e7af893b3d67a210585a360",
+      "size": 25372
+    },
+    "images/eso0932a_milky_way_panorama.png": {
+      "sha256": "235804cd638a5e5416b18fea95374b46c0e90165142c5f20b4679aa530126544",
+      "size": 4196578
+    },
+    "images/fig01_milky_way_structure.png": {
+      "sha256": "3f3e61ab46d50bd93990ce4e864f5cdb219217e17f9dc44b67b60632ca1aa513",
+      "size": 474919
+    },
+    "images/fig02_stellar_distance_methods.png": {
+      "sha256": "14a40af06505f829a76feed4464598f03a683fb6280f75f25106567765e3a404",
+      "size": 391814
+    },
+    "images/fig03_ab_spatial_coverage.png": {
+      "sha256": "150b94a6d76fd33a4be2ff2bd4e3893ab9fdb08510bdb2a81eda89ff06f9ec1d",
+      "size": 480059
+    },
+    "images/fig03_cd_catalog_comparison.png": {
+      "sha256": "3b30b29a554f3ea426ca5d185981d8d4aae2aff7b1f7bbebc271d4a5c57ed58b",
+      "size": 517172
+    },
+    "images/fig03_spatial_coverage.png": {
+      "sha256": "399f53bfcc5ad0b05a3367119a5765c68e5627eb8bf26652d89f62bf7e27bd3c",
+      "size": 645355
+    },
+    "images/fig04_ab_spiral_arm_networks.png": {
+      "sha256": "dc1b0bd0498d6e5db38fd381c425a88f557e66b532333a168c6937e043dff785",
+      "size": 512871
+    },
+    "images/fig04_cd_spiral_arm_comparison.png": {
+      "sha256": "35a39e96d6a592b14963e6ec190b5d53a6b52c30d92ce75bb56dd06ad0ce7fd6",
+      "size": 453657
+    },
+    "images/fig04_ef_gas_spiral_arm_models.png": {
+      "sha256": "e1a1a5de5d30f03d3d7c1ac8820d365650e3fab2d4165c233572da57e85751d7",
+      "size": 458403
+    },
+    "images/fig04_gh_multi_tracer_spiral_arm_models.png": {
+      "sha256": "1b774ec445d553bc7cd863c55882b5eb970ce19e67f44af00c24620d5d30442a",
+      "size": 475184
+    },
+    "images/fig05_ab_outer_disk_geometry.png": {
+      "sha256": "546f0613c1f71e1199e27153f3484ff34e03555a4fc1caea98306e37a88de690",
+      "size": 583496
+    },
+    "images/fig05_cd_model_distance_comparison.png": {
+      "sha256": "eff1ebc6cd818719f3fdfde49b9c58e0712655ad9ecd8631edb1c6daaf324fc6",
+      "size": 302774
+    },
+    "images/fig06_a_far_side_maser_geometry.png": {
+      "sha256": "7600367075958a3bd4a3237fba75d9152ba041ab88ccf593cb4b217d848bb27f",
+      "size": 374732
+    },
+    "images/fig06_b_junction_coverage.png": {
+      "sha256": "8b024fbf32a9f75963823aff06c6e7e56abec89e99ae861b126e4c96b94750e7",
+      "size": 124498
+    },
+    "images/fig06_far_side_maser_constraints.png": {
+      "sha256": "a9c683f5aaf6705efa589ff19985fd48b90b166e28d5866c22a02f1cab27bae7",
+      "size": 516657
+    },
+    "images/table_1.png": {
+      "sha256": "d18956d0a4757d56b5e64f681de2bbf29de68861ab3c22bab1d2c47c6671dc2c",
+      "size": 172267
+    },
+    "medium_680px.css": {
+      "sha256": "9852839df205959831199b258e1a70b6193a618f9aa8b58ef1b205d619892218",
+      "size": 1336
+    },
+    "outputs/experiment_a/figures/fig_a1_independent_models.png": {
+      "sha256": "bf600a84d8dfb047b00f2ed1d000d9e5fdafd4b4c4b1d134113d9da556ca0fb9",
+      "size": 884237
+    },
+    "outputs/experiment_a/figures/fig_a2_overlaid_models.png": {
+      "sha256": "06d20be29130025aaf33f688a50c566377a35b74d7ba43537136420b3124802f",
+      "size": 920284
+    },
+    "outputs/experiment_a/figures/fig_a3_ln_radius_vs_azimuth.png": {
+      "sha256": "4b4f20970f095bd82218d95cc62bbfd58c4a6e7e4ec9d2c18c37d295fef511a6",
+      "size": 742409
+    },
+    "outputs/experiment_a/figures/fig_a4_quantitative_differences.png": {
+      "sha256": "34a55f2d711a89f9d33707512e567f111ecb767f9cc9a2a27a7c3e543219deb2",
+      "size": 699604
+    },
+    "outputs/experiment_a/figures/fig_a5_constrained_vs_unconstrained.png": {
+      "sha256": "53f2f4468eb45eae69879c94ca0b8d3d4c56b20a4f96a22b252ae666361577c2",
+      "size": 558179
+    },
+    "outputs/experiment_a/figures/fig_a6_parameter_sensitivity.png": {
+      "sha256": "daad669548d0462509d8a3f852fc72b7dd3d8ef9b0cd44b7f68ef7f9c41da986",
+      "size": 754875
+    },
+    "outputs/experiment_a/summary.md": {
+      "sha256": "1588b840f78cdfe4630ef510711a366cd331c6c518b91e24b6611242082ad254",
+      "size": 8788
+    },
+    "outputs/experiment_a/tables/experiment_a_metadata.json": {
+      "sha256": "53b29a927d8adf276c18a681601e6e12824b345803dc26a7a73b80fe97e2e949",
+      "size": 712
+    },
+    "outputs/experiment_a/tables/harmonization_sensitivity.csv": {
+      "sha256": "c94219a8833172637ea191cc12bf401038afaf0b76c4907215b0749229aade92",
+      "size": 1204
+    },
+    "outputs/experiment_a/tables/model_coverage_and_arclength.csv": {
+      "sha256": "58f8f6c4ad82fbe0eb0c613375b9116c68d5e2d13df806adf40aa056f948a2ff",
+      "size": 5139
+    },
+    "outputs/experiment_a/tables/nearest_curve_distances.csv": {
+      "sha256": "947ea4d974dc9187bbccbed55a216758ceed2d68fb1283a687db1f995227896d",
+      "size": 4414
+    },
+    "outputs/experiment_a/tables/nearest_curve_distances_harmonized.csv": {
+      "sha256": "8a4f0802ef7fb593d5da6e07ab782d1c36a0b98cfebd3fe3dfc608c1515688b9",
+      "size": 4534
+    },
+    "outputs/experiment_a/tables/radial_differences_summary.csv": {
+      "sha256": "ef897dcbf07d27cfa7e4c15ccf43cc79ae7c6e439a162181875368dc4677b856",
+      "size": 2319
+    },
+    "outputs/experiment_a/tables/radii_at_beta_0deg.csv": {
+      "sha256": "2ff0a13e4503764ab108eb5a321d818ab81cc4bdad8bc6654cef132ebacb10ac",
+      "size": 4124
+    },
+    "outputs/experiment_a/tables/spiral_arm_tangencies.csv": {
+      "sha256": "3293d3952f48514b29ab4e6bbf23e56bd501d183ea85001516752fd906a6b3ac",
+      "size": 1084
+    },
+    "outputs/experiment_a7/figures/fig_a7_01_global_networks.png": {
+      "sha256": "801277674f26f7f813e6c83c544d6151f1adefb850f44e51e84d1383f3d46d63",
+      "size": 534216
+    },
+    "outputs/experiment_a7/figures/fig_a7_02_geometry_provenance.png": {
+      "sha256": "f18bad705a7f142ee636289bfa10261121f3093edcdd9340df3d4270b69add7e",
+      "size": 521075
+    },
+    "outputs/experiment_a7/figures/fig_a7_03_global_model_overlay.png": {
+      "sha256": "41c784948584da38f37ffde3624785fb90453e8c6b3166add1579106b59c2f7a",
+      "size": 515372
+    },
+    "outputs/experiment_a7/provenance.json": {
+      "sha256": "14ec66a188dd15df53d0cff93fdb46aff74f44dbfcb606b28e2c28d59b2bb12a",
+      "size": 5074
+    },
+    "outputs/experiment_a7/summary.md": {
+      "sha256": "c199867954c438952963b8c43f2abd916bb97d4a2a5c75040f395bb30ec4dc6f",
+      "size": 4127
+    },
+    "outputs/experiment_a7/tables/global_network_segments.csv": {
+      "sha256": "5d0c2e174b1160d45e4f19434e3bf95d01876bc7a8c8638f9c33112053325fc1",
+      "size": 14621
+    },
+    "outputs/experiment_b/figures/fig_b1_spatial_coverage.png": {
+      "sha256": "094b39f906ed7e4d3c84e222c0e3bc81163c7630f1e4a1821a558b22466c9eaf",
+      "size": 1260532
+    },
+    "outputs/experiment_b/figures/fig_b2_uncertainties_and_vertical.png": {
+      "sha256": "a12389e92ceb16078d04dccf8ca8d942de09b049396f978c86a30e10a34a2d17",
+      "size": 1108978
+    },
+    "outputs/experiment_b/figures/fig_b3_nearest_arm_comparison.png": {
+      "sha256": "19a76568e2df46825bee2a7c1867fe152f42218e579f104b06f1789de70918ed",
+      "size": 699492
+    },
+    "outputs/experiment_b/figures/fig_b4_discrimination_map.png": {
+      "sha256": "80d50e3334abe1ebb79de09f0c7e2222959f4c2c697309829a9254310abfa2a9",
+      "size": 1264393
+    },
+    "outputs/experiment_b/figures/fig_b5_smoothing_sensitivity.png": {
+      "sha256": "5cd2ac2e6830f579f50aab50aed7012ac36f3bb32aa27ce5eac827808ab9176a",
+      "size": 1122861
+    },
+    "outputs/experiment_b/summary.md": {
+      "sha256": "c7f008db53da29f5945901af82e202b23466370bd12e29de2eb16d9ac655e3c4",
+      "size": 5900
+    },
+    "outputs/experiment_b/tables/cepheids_beyond_25kpc_limit.csv": {
+      "sha256": "238f48ff73726c284ecbfd4e25601e3b0c64abe50407fe6b0bcb3dd51cdbcfb1",
+      "size": 3599
+    },
+    "outputs/experiment_b/tables/experiment_b_metadata.json": {
+      "sha256": "ea8c22242eeb99bada9645ac9d1fd54d17973e976bd713f4f4c8a01da961f52a",
+      "size": 1759
+    },
+    "outputs/experiment_b/tables/nearest_arm_by_quadrant_b3.csv": {
+      "sha256": "c7499b92adda7832aaf7b1e5abd4e59ce1999f4479d97129e69c59d430fca1e4",
+      "size": 2819
+    },
+    "outputs/experiment_b/tables/nearest_arm_summary_b3.csv": {
+      "sha256": "af0e1310653b3a9a737ee9b10289c9d3067972f2cc173dca12e74a0b4a74d97a",
+      "size": 1949
+    },
+    "outputs/experiment_b/tables/outlier_cepheids_gt25kpc.csv": {
+      "sha256": "238f48ff73726c284ecbfd4e25601e3b0c64abe50407fe6b0bcb3dd51cdbcfb1",
+      "size": 3599
+    },
+    "outputs/experiment_b/tables/quadrant_coverage_b1_b2.csv": {
+      "sha256": "3b1dff04ff17228979af1955497083997135726ded8327ebb865d70e32361623",
+      "size": 2404
+    },
+    "outputs/experiment_b/tables/x23_ps_bifurcation_radius_audit.csv": {
+      "sha256": "c6f3e9ba36ab7d5a14d9269206e0c9d8506773181402b963e80a0e9f0a0014b1",
+      "size": 105
+    },
+    "outputs/experiment_b5/arm_association_sensitivity.csv": {
+      "sha256": "a9a4593e8cb963ded1e0eba8923894c7b2ce72ddc78605b11cb20f85548f6b46",
+      "size": 5341
+    },
+    "outputs/experiment_b5/catalog_crossmatch.csv": {
+      "sha256": "19d25fdedef406e407469bece373bc48b121fb8ac1f25851f18d80d1d7da1bf6",
+      "size": 8024
+    },
+    "outputs/experiment_b5/fig_b5_01_observational_coverage.png": {
+      "sha256": "b00df6c7bafedf2c48cb69da7b6374d4825c453afc0f915b8acba60a566d9f12",
+      "size": 493564
+    },
+    "outputs/experiment_b5/fig_b5_02_model_comparison.png": {
+      "sha256": "06b0b8928214bd91e0d62753ba1f4c5eba6cbbbd3f59dbebeab817cf06df6fb9",
+      "size": 502201
+    },
+    "outputs/experiment_b5/fig_b5_03_uncertainty.png": {
+      "sha256": "f115b98e54ed4ad531a5999a820b1b5927a4d7f4d6e5c91e8d5fbe71cf8a66bd",
+      "size": 370711
+    },
+    "outputs/experiment_b5/junction_coverage_comparison.csv": {
+      "sha256": "c05c5ff88cc8857e31a099552404179bd13cee0947e0286ad25c0a59c2cf9daa",
+      "size": 287
+    },
+    "outputs/experiment_b5/junction_coverage_monte_carlo.csv": {
+      "sha256": "3f5c462efdc2ae33e62ba3b4c0385e13f61dd9936d64bcc7941cf1dd53a57a50",
+      "size": 1292
+    },
+    "outputs/experiment_b5/junction_distance_by_source.csv": {
+      "sha256": "90513f0fd1c1bd4c8732aba545bcf73d1d9eb11abe44befca1407422ddae15b1",
+      "size": 4413
+    },
+    "outputs/experiment_b5/lin_2026_masers_galactocentric.csv": {
+      "sha256": "2f4add5ae7b14ae6f70994d7854a39a0720b6e70913e1d4f03794410b674ccbe",
+      "size": 53283
+    },
+    "outputs/experiment_b5/lin_2026_model_residuals.csv": {
+      "sha256": "257199340a02161700e04d78e31ff0503c720e50f5dd1c25bce045295bbcb7c4",
+      "size": 4790
+    },
+    "outputs/experiment_b5/provenance.json": {
+      "sha256": "175af6ec9feb21506761d4fa7daf5a946cf77850d43c4598f70c9c66dfc01b59",
+      "size": 2730
+    },
+    "outputs/experiment_b5/summary.md": {
+      "sha256": "c56cee6ab96ea3e9df082daf5c9ff5eea31100c4b240dfd6e7419be8f0d66a5a",
+      "size": 3980
+    },
+    "outputs/experiment_b6/figures/fig_b6_01_crossmatch_coverage.png": {
+      "sha256": "2a4ca78b6561f6e147290d9e9c7225796545a5ba396a1247870f7279239a0b8f",
+      "size": 438174
+    },
+    "outputs/experiment_b6/figures/fig_b6_02_distance_comparison.png": {
+      "sha256": "b6e80fb7800ca15894d3f4281d9f7f81b130e3b871d87158fa856a7a330e0ced",
+      "size": 393037
+    },
+    "outputs/experiment_b6/figures/fig_b6_03_distance_systematics.png": {
+      "sha256": "c3a26681bb49cabc2185ca3742fac48b39cd934b418c4fc2eba05b6563a0b42e",
+      "size": 772187
+    },
+    "outputs/experiment_b6/figures/fig_b6_04_parallax_validation.png": {
+      "sha256": "afff54dac0d5b4ae654a30bc65f6a445ff9e68ff13cc60ab59de7f9b320a56e3",
+      "size": 390311
+    },
+    "outputs/experiment_b6/figures/fig_b6_05_spatial_displacements.png": {
+      "sha256": "373f4dd20c3532ff9fd11477627dc1c3963aa9c5bad33b7fc0e0370175369537",
+      "size": 774618
+    },
+    "outputs/experiment_b6/figures/fig_b6_06_density_comparison.png": {
+      "sha256": "1c281a25bb14963c84aa72e64e2b1240ee9afc40c38b9e29e9c7ad4985f76063",
+      "size": 179260
+    },
+    "outputs/experiment_b6/figures/fig_b6_07_selection_sensitivity.png": {
+      "sha256": "9aa0dac57032baa89888c18a8d060a1ecdf4b1fda99c1bed814ccd1c0fa882c0",
+      "size": 301398
+    },
+    "outputs/experiment_b6/provenance.json": {
+      "sha256": "33dcc3e228bfcf0742a2ac387ba4719e4a12f9aae42154ac3bbc3929ba8876b8",
+      "size": 4095
+    },
+    "outputs/experiment_b6/summary.md": {
+      "sha256": "63665e4fe765c45f1706693a6c06e7190081572d67dfc6708b732d667f1a172a",
+      "size": 3427
+    },
+    "outputs/experiment_b6/tables/catalog_crossmatch.csv": {
+      "sha256": "a362d82470dd5e98d10ccaed1629802d7b227b74345020fefb7693e8147f11e1",
+      "size": 510936
+    },
+    "outputs/experiment_b6/tables/cepheids_dr4_recalculated.csv": {
+      "sha256": "9002f0180c7af5416ce0ada04e35506e66f462c5168cfedb2c8ffb70965a19b9",
+      "size": 4588498
+    },
+    "outputs/experiment_b6/tables/distance_comparison_by_quadrant.csv": {
+      "sha256": "c7bd9b75198e4ce7cf82dad418cda41b8d6c14b1b27c5f3c397da126ff8bec21",
+      "size": 1564
+    },
+    "outputs/experiment_b6/tables/distance_comparison_by_source.csv": {
+      "sha256": "1fa85d298b5fa935c121718c3867fa9f6dc34a704089a85cf8e0a23cfb811375",
+      "size": 192695
+    },
+    "outputs/experiment_b6/tables/distance_comparison_summary.csv": {
+      "sha256": "35209a80d2f9b74af9c99a926c1b8ef60ee385e52a6e79e6043508a0ca38b63b",
+      "size": 640
+    },
+    "outputs/experiment_b6/tables/parallax_validation.csv": {
+      "sha256": "8b708d87161ac44ba0109e977b06d8d91f9eb5d260bc900ddfa423a6601998a0",
+      "size": 493
+    },
+    "outputs/experiment_b6/tables/sample_selection.csv": {
+      "sha256": "2bd76e516960310cc319ce7c2167d46afc6124aca57758467ae1fa9fafd3d36d",
+      "size": 665
+    },
+    "outputs/experiment_b6/tables/selection_sensitivity.csv": {
+      "sha256": "5b49c2a2da1769f4edb313b5025cf720d72312ffe99012f5caaf894fdea8819c",
+      "size": 3557
+    },
+    "outputs/experiment_b6/tables/spatial_displacements.csv": {
+      "sha256": "3c071c752b3aa8e211449a9670a4c3b9a07d93609626d6ad79c44b48a7e89e1d",
+      "size": 1293315
+    },
+    "outputs/experiment_b6/tables/validation_table_d2.csv": {
+      "sha256": "47e8e5cc32f2f6878fdf893cf4cbcb3ee4e2bdb5930d6007fd1c6f33163bde41",
+      "size": 1552
+    },
+    "outputs/experiment_b7/figures/fig_b7_01_model_atlas.png": {
+      "sha256": "f361444697d4249812ec95866ddbe4ff4a6855e3013ea0236d7d2c6cada4812d",
+      "size": 2207566
+    },
+    "outputs/experiment_b7/figures/fig_b7_02_model_coverage.png": {
+      "sha256": "b629f848db2d2c73b0ef57fbbe92cba57c48b8d9f05b2eca1d69265807c5a161",
+      "size": 1488987
+    },
+    "outputs/experiment_b7/figures/fig_b7_03_cepheid_density_overlays.png": {
+      "sha256": "1b434744ef0f297447ac986edb845b54605a2aa25eb73559f859e716535dea4c",
+      "size": 6031753
+    },
+    "outputs/experiment_b7/figures/fig_b7_03b_gaia_style_comparison.png": {
+      "sha256": "c9f98806cb53faf6b0a3da63519836d241e499c37715d5527d42287a3f70018f",
+      "size": 3282721
+    },
+    "outputs/experiment_b7/figures/fig_b7_04_paired_model_residuals.png": {
+      "sha256": "417f472b3ab57fab6461cb3d0c7807e80ddb0dd9a67156f7ba861f96a6705806",
+      "size": 1106047
+    },
+    "outputs/experiment_b7/figures/fig_b7_05_outer_disk_morphologies.png": {
+      "sha256": "590c135915a978f8f8976c75076d59129cc9a260da9ace7a3d98888268597747",
+      "size": 2074733
+    },
+    "outputs/experiment_b7/figures/fig_b7_06_sensitivity_analysis.png": {
+      "sha256": "ab65fafc2f727ab6a4ce011cf86da36a31d9403066698827ac619847bf91db72",
+      "size": 910659
+    },
+    "outputs/experiment_b7/provenance.json": {
+      "sha256": "778bfaeb0c4118d8d7154c186feb510b98b8e7b8ab582a4ed619ffadf6bc5571",
+      "size": 5088
+    },
+    "outputs/experiment_b7/summary.md": {
+      "sha256": "7822df28f44eb5acf1e2a8c86645bf7547147a80b6ec2fc4a7cbd61e0c47a584",
+      "size": 13393
+    },
+    "outputs/experiment_b7/tables/cepheid_model_residuals.csv": {
+      "sha256": "066c1bcb5f49b660eec35ebc342e8bf4cc94d1b89f66a1c0a729d11916ebd608",
+      "size": 798782
+    },
+    "outputs/experiment_b7/tables/gaia_prescription_validation.csv": {
+      "sha256": "f8d6797f968578eca89d794ac62447acf08384d500cf7626dfebcecb8c5d0793",
+      "size": 4057
+    },
+    "outputs/experiment_b7/tables/model_comparison_summary.csv": {
+      "sha256": "2915632caf34f7c42172b69884b09a8ea403c5bb75c2855ac3757334255be660",
+      "size": 10771
+    },
+    "outputs/experiment_b7/tables/model_coverage.csv": {
+      "sha256": "3d1f80bfa92706f4eba8d6f21f2e5c0a0c5ed10a9ecdd15304e6aca8ccc25483",
+      "size": 802
+    },
+    "outputs/experiment_b7/tables/model_validation.csv": {
+      "sha256": "bcbd15d3016f2925f754e31bcb7526280a5834ae98290f66934ea58d8dc9d038",
+      "size": 5290
+    },
+    "outputs/experiment_b7/tables/monte_carlo_summary.csv": {
+      "sha256": "009a052bab9af1adce112269d79200c0fb40bdeb8461138288af9e92f9692329",
+      "size": 2624
+    },
+    "outputs/experiment_b7/tables/outer_disk_comparison.csv": {
+      "sha256": "5080ba5a23a950d07d114a0963e40c3c3fae7d1cd7250a1c3a88a3c10fa8cd7c",
+      "size": 17559
+    },
+    "outputs/experiment_b7/tables/paired_residual_changes.csv": {
+      "sha256": "9ab6e3e3f8c0890316929acf69d3c4c704aaad363a8a80dd6a84e1b4a3bc1bb1",
+      "size": 1736
+    },
+    "outputs/experiment_b7/tables/pairwise_common_support.csv": {
+      "sha256": "385993e8a7c39d26c9996227aed05d05407dde33831e69a846205015394b5d0c",
+      "size": 2139
+    },
+    "outputs/experiment_b7/tables/quadrant_comparison.csv": {
+      "sha256": "79ea4af761705bb390a78d2894d0384c2c7fae1be132bd2bf51896cb19a8ab4a",
+      "size": 10092
+    },
+    "outputs/experiment_b7/tables/radial_comparison.csv": {
+      "sha256": "4972898174f03b6604c3fdb417561ef6be13598cbc03a935be63bc90a61900cf",
+      "size": 20992
+    },
+    "outputs/experiment_b7/tables/sensitivity_summary.csv": {
+      "sha256": "d5034ca4074d4951d16a2d4bf980a156ea0a7010d1a32337b5a81bb081e53825",
+      "size": 34805
+    },
+    "outputs/experiment_b7/validation_report.md": {
+      "sha256": "3fc60698c84184f86dd86604752445ce2a1a3738a7d8f803a30bdede08ccc886",
+      "size": 6666
+    },
+    "pyproject.toml": {
+      "sha256": "f53ada4850cc4284955866b5d8016b91883e03899b8ed3d378f649c80a9b1eb7",
+      "size": 623
+    },
+    "raw_drafts/article.htex": {
+      "sha256": "23026863e60601dddb98e3ba8b607b24fb376389b1459a047496e08bc3e76a5e",
+      "size": 40147
+    },
+    "raw_drafts/article.html": {
+      "sha256": "23026863e60601dddb98e3ba8b607b24fb376389b1459a047496e08bc3e76a5e",
+      "size": 40147
+    },
+    "requirements.txt": {
+      "sha256": "0e5271b9f4dac321bb8ea9ad125d7898bda6e8a51c6b0f9e3b4261c767a8166d",
+      "size": 54
+    },
+    "scripts/fetch_experiment_b7.py": {
+      "sha256": "13eab9ab237128b943faeebe5fee76dc450e08a4143646ed0704cbde23424782",
+      "size": 12695
+    },
+    "scripts/fetch_gaia_dr4_b6.py": {
+      "sha256": "cc0f6a90fde9307af1a29a530613d07b11896dec8fe445370b8702846e93754f",
+      "size": 8052
+    },
+    "scripts/run_experiment_a.py": {
+      "sha256": "e4f2f216d469e9a3302bdf68abcfdb94be8a30bff3c20d8b9a1ad7b74262f6e4",
+      "size": 8577
+    },
+    "scripts/run_experiment_a7.py": {
+      "sha256": "033ccf76f2e0d82bdbb333739fe78588983df49324273bdfb7f015a01be95670",
+      "size": 6924
+    },
+    "scripts/run_experiment_b.py": {
+      "sha256": "d2757d4361a8217bda1a80dacea9820894655147df63be4b3545a4aa3d6afa4a",
+      "size": 13601
+    },
+    "scripts/run_experiment_b5.py": {
+      "sha256": "bc913a5a3a4060c422e415f482a89fb1dbb46370c2281429122af7c27c9e2173",
+      "size": 7859
+    },
+    "scripts/run_experiment_b6.py": {
+      "sha256": "d2ddcf5fb3f1f20d0875b33887b0506fc1eca193ff6e40d8de3e215c3bf32db4",
+      "size": 19556
+    },
+    "scripts/run_experiment_b7.py": {
+      "sha256": "7a27de82290c840a304794f5d67fd3a770075aa5c1a5d83e1bb80c96517d2c9c",
+      "size": 31716
+    },
+    "src/milky_way_spiral_structure/__init__.py": {
+      "sha256": "6ff7220939f40b1e6f5f94f61f661a4581f73e56635f6907d9ccb88a8de2ddde",
+      "size": 2097
+    },
+    "src/milky_way_spiral_structure/catalogs.py": {
+      "sha256": "2d396cf6d2fea24f7cc2359be4a28200e7095d9392654252437131609540e9b6",
+      "size": 6635
+    },
+    "src/milky_way_spiral_structure/cepheid_distance_comparison.py": {
+      "sha256": "323e556d4e635779ac15b126382843852c775ce4c4c79e94ae9fb93d3c464c00",
+      "size": 7156
+    },
+    "src/milky_way_spiral_structure/cepheid_pwz_distances.py": {
+      "sha256": "9834148f02af543a31b2a2b8cd70063b01d566a3b717cdc3c170cc1bc9e33eb4",
+      "size": 16936
+    },
+    "src/milky_way_spiral_structure/comparisons.py": {
+      "sha256": "0033d991c8f2c2c7d11172538c579e1c2c1247a51428d020a7314538f2b01e2d",
+      "size": 11371
+    },
+    "src/milky_way_spiral_structure/coordinates.py": {
+      "sha256": "2870f1404e0c39e0e6aac3b3425bffd5a6854ad7fbfb58fd72a8c7a2c213dd09",
+      "size": 3987
+    },
+    "src/milky_way_spiral_structure/extended_model_comparison.py": {
+      "sha256": "e39bd5a41d066dda6f3d226c5246ea8818e5027a47f6ebd6d5fef5634f21f50c",
+      "size": 47662
+    },
+    "src/milky_way_spiral_structure/extended_model_plotting.py": {
+      "sha256": "7374c42f47278af8b664589ab4577a9ff0bcef9257165321b2a7c1711cdb16e8",
+      "size": 51942
+    },
+    "src/milky_way_spiral_structure/extended_spiral_models.py": {
+      "sha256": "111249d37ed8cfc7d32294e4a8bc6df4b1e1daa265612c7fae2f95b2ec57d09c",
+      "size": 52565
+    },
+    "src/milky_way_spiral_structure/far_side_masers.py": {
+      "sha256": "7dcba5d0fc0ad918f3f40c01c2618e7220f4444969e75aeb64003c59cb084718",
+      "size": 52211
+    },
+    "src/milky_way_spiral_structure/far_side_plotting.py": {
+      "sha256": "1026f30df1c5077a2e425654bbba854e99b8150ed7e4b6aa0699216deb33b44a",
+      "size": 20479
+    },
+    "src/milky_way_spiral_structure/gaia_dr4_catalogs.py": {
+      "sha256": "a8f902b8fb87a0bfd5f23f93c340b28dab526d11379401b6d189c6f0f577916b",
+      "size": 7784
+    },
+    "src/milky_way_spiral_structure/gaia_dr4_plotting.py": {
+      "sha256": "49d292ce56c21c98e22c57dac1e5fb187634140dc22ca8312c10767949bc4b5a",
+      "size": 19598
+    },
+    "src/milky_way_spiral_structure/geometry.py": {
+      "sha256": "bfe461095bacca6f2a3c48308e94f6a01f905b98039c7eed54a0a09d5b1c6b90",
+      "size": 14042
+    },
+    "src/milky_way_spiral_structure/global_network_plotting.py": {
+      "sha256": "1b3a0dac7eb3d1a3394199f6134faf9f163e252c30fdbca4929c84e81826ea67",
+      "size": 11896
+    },
+    "src/milky_way_spiral_structure/global_networks.py": {
+      "sha256": "d3ae9393642393bdc3ca8fd511c30dfaa13700dd80e197336f1ea7a169ecad51",
+      "size": 29730
+    },
+    "src/milky_way_spiral_structure/models.py": {
+      "sha256": "bd2135d36cdaa11dad36709cc0939e69807db8b9a0d2d5fcfbe458935449bcae",
+      "size": 6992
+    },
+    "src/milky_way_spiral_structure/plotting.py": {
+      "sha256": "838a7823684f0bd3aeb888e2cb1e46afa3df1768f8dec59a656946b2dafc1552",
+      "size": 37746
+    },
+    "src/milky_way_spiral_structure/plotting_b.py": {
+      "sha256": "1b0f64d9b76e11068a1ef217d246f269e728b31249a9c74108d9d660c1759ed4",
+      "size": 24060
+    },
+    "src/milky_way_spiral_structure/spiral_model_domains.py": {
+      "sha256": "e495fbc5a5aba831c78b7a1ef1348f34f5e87fd8e117a3fde6003cefddc19222",
+      "size": 13184
+    },
+    "src/milky_way_spiral_structure/spiral_model_validation.py": {
+      "sha256": "402f08ee78f6eb8ac9a73cce3d7e754af2c3f036a338eb9253e7085bad6e1267",
+      "size": 21796
+    },
+    "src/milky_way_spiral_structure/uncertainties.py": {
+      "sha256": "4dad6dc1908d1b99e05335b831b2671dfbe8da8d4ee2bc18f7cb0ff16edb1657",
+      "size": 4519
+    },
+    "tests/__init__.py": {
+      "sha256": "8feeca989689aadf900dff3be5877bf5188f662ba6e9bbe65b6946bf0a908b4b",
+      "size": 52
+    },
+    "tests/test_build_pipeline.py": {
+      "sha256": "5157bbd57ecb85c703738fa5f3e9b60bc283657ee3865fe0369b4df0aa347025",
+      "size": 5475
+    },
+    "tests/test_catalogs.py": {
+      "sha256": "66b1034774501e5529bd193bee81f02d96aeafea34d05721f2487fc82a05113c",
+      "size": 2495
+    },
+    "tests/test_cepheid_distance_comparison.py": {
+      "sha256": "c3611db16cac982db6caa300b2a5317f0299ec9af3bf99770727d0e73040c382",
+      "size": 2431
+    },
+    "tests/test_cepheid_pwz_distances.py": {
+      "sha256": "13afe54fcb7458a8f7cd19051584212d3596736a6f519ec3f15f46d2440a6b2a",
+      "size": 3386
+    },
+    "tests/test_comparisons.py": {
+      "sha256": "a4889edc5c362f4b44f1304fd15c30c02c5891443140595e5d9ec1511b829d08",
+      "size": 3397
+    },
+    "tests/test_coordinates.py": {
+      "sha256": "af02d7aebe6d80a9907ef5006c0d8a62d8752eb55f2ec0025eb96f0d162da875",
+      "size": 3966
+    },
+    "tests/test_extended_model_comparison.py": {
+      "sha256": "35964a3369d2e5b7c4da9db0a96f95322f13dad5dbf86f0f490ae2457768486c",
+      "size": 6619
+    },
+    "tests/test_extended_spiral_models.py": {
+      "sha256": "8e2bac6ee8c88017df4ae2af4b39686fb0bd9810be600386d539a5a8559839a5",
+      "size": 5667
+    },
+    "tests/test_far_side_masers.py": {
+      "sha256": "c74c8b8526c3dc99516202e581dc04d1f6b8355a5701e90f7761c9167f61272f",
+      "size": 4365
+    },
+    "tests/test_gaia_dr4_catalogs.py": {
+      "sha256": "26798aead894a909f5bd358614b5799701dfba40101975c8c83bed8143b2e420",
+      "size": 2226
+    },
+    "tests/test_geometry.py": {
+      "sha256": "e7312547d94735a607c5eaa56e70dcc613c71b0fc60c3a78a08ea78701af12fb",
+      "size": 4001
+    },
+    "tests/test_global_networks.py": {
+      "sha256": "1834393b55c972589ec76a041e68e66ae670477607d62c68ac2b13e46d75fbb4",
+      "size": 2800
+    },
+    "tests/test_models.py": {
+      "sha256": "a797720753a42e1b7e3d5bf32b38e6c8fe22ef521c96b61e5af0f629f8074018",
+      "size": 4434
+    }
+  }
+}

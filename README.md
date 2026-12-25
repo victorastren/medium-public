@@ -194,6 +194,17 @@ Analytical, variational, optimal-control, and Newtonian boat-dynamics models val
 
 For setup, reproduction workflows, and unit tests, please refer to the project [README](fastest_way_to_cross_a_river/README.md).
 
+### [What Does Our Galaxy Really Look Like?](what_does_our_galaxy_look_like/)
+Reproducible spiral-arm geometry models, Gaia DR4 classical Cepheid distance recalculations, far-side maser coverage analyses, and publication figures comparing seven primary (and additional extended) Galactic spiral-arm prescriptions:
+- Seven spiral-arm models from six publications (`L06`, `HH14_HII`, `HH14_MULTI`, `R19`, `X23`, `S24`, `D25`), including all five prescriptions evaluated in Gaia DR4 Figure 22
+- Extended comparison of historical and recent models (`TC93`, `V95`, `D00`, `CG21`, `LEM22`, `L26a` age variants) with non-regression checks across Experiments A–B9
+- Classical Cepheid cross-match between Skowron et al. (2025) and Gaia DR4 (`N = 789` paired sample) with PWZ distance recalculation (`+10.5%` median shift; reddening dependence)
+- Fair common-sample outer-disk test (`N = 53` Cepheids, `10–20 kpc`) comparing Drimmel (2025) against Hou & Han (2014) with 10,000-draw paired bootstrap confidence intervals
+- Expanded far-side maser compilation (`N = 219` sources) testing the extrapolated Perseus–Sagittarius junction proposed by Xu et al. (2023)
+- Independent from-scratch prescription validation (`138/138` checks) and unconstrained digitization of all 22 curves in Gaia DR4 Figure 22
+
+For setup, reproduction workflows, supplementary figures, and unit tests, please refer to the project [README](what_does_our_galaxy_look_like/README.md).
+
 ---
 
 ## 📄 License

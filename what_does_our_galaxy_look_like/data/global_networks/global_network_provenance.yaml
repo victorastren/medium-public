@@ -1,0 +1,118 @@
+experiment: A7_global_spiral_arm_networks
+harmonized_solar_radius_kpc: 8.122
+sources:
+  R19_bdc_v2_4:
+    url: https://github.com/mriener/BD_wrapper/tree/master/BDC/v2.4
+    paper_doi: 10.3847/1538-4357/ab4a11
+    native_solar_radius_kpc: 8.15
+    n_segments_imported: 19
+    upstream_data_hygiene_notes:
+    - 'Corrected upstream BDC v2.4 digit typo at beta=-47 deg: R=2.25 -> 3.25 kpc
+      (consistent with tabulated D=6.4 kpc)'
+    - 'Corrected upstream BDC v2.4 digit typo at beta=-57 deg: R=2.21 -> 3.21 kpc
+      (consistent with tabulated D=7.0 kpc)'
+    notes: Official Reid et al. (2019) Bayesian Distance Calculator v2.4 *.2019 arm
+      locus files.
+  X23_arxiv_vector:
+    arxiv_id: '2304.10690'
+    paper_doi: 10.3847/1538-4357/acc45c
+    vector_file: Spiral_arms.pdf -> Spiral_arms.svg (pdftocairo)
+    native_solar_radius_kpc: 8.15
+    svg_calibration:
+      sun_pt:
+      - 301.703125
+      - 393.015625
+      kpc_per_pt: 0.05188619495596528
+      solid_curve_residuals_kpc:
+        Norma:
+          mean_err_kpc: 0.0006937480268305595
+          max_err_kpc: 0.001115539762996182
+          n_vertices: 106
+        Sagittarius:
+          mean_err_kpc: 0.001667036073207964
+          max_err_kpc: 0.003683497700771395
+          n_vertices: 109
+        Perseus:
+          mean_err_kpc: 0.002867592782101311
+          max_err_kpc: 0.005229573988122909
+          n_vertices: 75
+        Local:
+          mean_err_kpc: 0.0010724651340829924
+          max_err_kpc: 0.0018282995035823445
+          n_vertices: 45
+        Outer:
+          mean_err_kpc: 0.002186695576423912
+          max_err_kpc: 0.003825015410209249
+          n_vertices: 84
+        Carina:
+          mean_err_kpc: 0.0009314661483334523
+          max_err_kpc: 0.0016511839702400156
+          n_vertices: 23
+  Lin_2026_check:
+    arxiv_id: '2609.34208'
+    doi: 10.3847/2041-8213/aea61c
+    machine_readable_models_found: false
+    reported_length_r_le_15_kpc:
+      R19: 222.5
+      X23: 172.8
+    notes: No public GitHub, Zenodo, VizieR, or supplementary model-locus archive
+      linked in arXiv:2609.34208.
+  D25:
+    paper_doi: 10.1051/0004-6361/202451100
+    notes: Primary recommended fits retained unchanged over -90 <= beta <= 0 deg;
+      no far-side connections prescribed.
+galactic_bars:
+  R19:
+    center_x_kpc: 0.0
+    center_y_kpc: 0.0
+    semi_major_kpc: 4.6
+    semi_minor_kpc: 1.35
+    angle_from_plus_y_deg: 28.0
+    citation: Wegg, Gerhard & Portail (2015), as plotted in Reid et al. (2019) Fig.
+      1
+  X23:
+    center_x_kpc: 0.0
+    center_y_kpc: 0.0
+    semi_major_kpc: 3.36
+    semi_minor_kpc: 1.52
+    angle_from_plus_y_deg: 30.0
+    citation: Xu et al. (2023) Fig. 5 shaded ellipse (extracted from Spiral_arms.svg)
+unresolved_connections:
+- model_id: X23
+  segment_id: X23_unresolved_outer_connectivity
+  arm_name: Outer arm global connectivity
+  parent_arm_id: unknown
+  status: unresolved
+  source_section: Xu et al. (2023), Section 4.1
+  notes: Authors explicitly leave unresolved whether the Outer arm connects to an
+    inner arm.
+- model_id: X23
+  segment_id: X23_unresolved_carina_sagittarius
+  arm_name: Carina-Sagittarius connection
+  parent_arm_id: unknown
+  status: unresolved
+  source_section: Xu et al. (2023), Section 4.1
+  notes: Carina and Sagittarius are fitted separately; authors question whether they
+    form a single arm.
+- model_id: D25
+  segment_id: D25_unresolved_far_side
+  arm_name: Far-side connectivity beyond -90 <= beta <= 0 deg
+  parent_arm_id: none_prescribed
+  status: unresolved
+  source_section: Drimmel et al. (2025), Figures 7-9
+  notes: Drimmel et al. do not prescribe global far-side connections beyond the recommended
+    fitting interval.
+benchmarks:
+  x23_perseus_sagittarius_intersection:
+    beta_deg: 157.7641385134168
+    radius_kpc: 5.928537118581091
+    heliocentric_distance_kpc: 13.82095615390371
+    galactic_longitude_deg: 9.341838045923335
+    classification: inferred_beyond_sagittarius_fit_limit
+  arm_lengths_within_15kpc:
+    R19_experiment_a_fitted_only_kpc: 68.05
+    R19_bdc_v2_4_extended_kpc: 227.82
+    X23_experiment_a_maser_fitted_only_kpc: 76.19
+    X23_maser_plus_fig5_extensions_kpc: 131.0
+    Lin_2026_reported_R19_kpc: 222.5
+    Lin_2026_reported_X23_kpc: 172.8

@@ -1,0 +1,62 @@
+model_id,arm_name,canonical_arm,geometry,native_r_sun_kpc,beta_min_deg,beta_max_deg,r_ref_kpc,pitch_deg,width_kpc,source
+TC93,Arm1,Norma,cubic_spline,8.5,164.0,330.0,,,,Taylor & Cordes (1993) Table 1
+TC93,Arm2,Scutum-Centaurus,cubic_spline,8.5,63.0,288.0,,,,Taylor & Cordes (1993) Table 1
+TC93,Arm3,Sagittarius-Carina,cubic_spline,8.5,52.0,252.0,,,,Taylor & Cordes (1993) Table 1
+TC93,Arm4,Perseus,cubic_spline,8.5,20.0,223.0,,,,Taylor & Cordes (1993) Table 1
+CG21,Perseus,Perseus,log_spiral,8.178,-20.9,88.2,10.88,9.8,,Castro-Ginard et al. (2021) Table 1
+CG21,Local,Local,log_spiral,8.178,-26.9,26.6,8.69,8.9,,Castro-Ginard et al. (2021) Table 1
+CG21,Sagittarius,Sagittarius-Carina,log_spiral,8.178,-39.3,67.7,7.1,10.6,,Castro-Ginard et al. (2021) Table 1
+CG21,Scutum,Scutum-Centaurus,log_spiral,8.178,-32.7,100.9,6.02,14.9,,Castro-Ginard et al. (2021) Table 1
+L26_R19_A,Norma-Outer,Norma,log_spiral,8.15,4.0,409.0,6.23,9.75,0.58,Lin et al. (2026a) Table 3
+L26_R19_A,Scutum-Centaurus-OSC,Scutum-Centaurus,log_spiral,8.15,-280.0,98.0,6.08,10.51,0.64,Lin et al. (2026a) Table 3
+L26_R19_A,Sagittarius-Carina,Sagittarius-Carina,log_spiral,8.15,-118.0,76.0,7.5,11.15,0.57,Lin et al. (2026a) Table 3
+L26_R19_A,Perseus,Perseus,log_spiral,8.15,-24.0,219.0,8.5,11.1,0.57,Lin et al. (2026a) Table 3
+L26_R19_A,Local,Local,log_spiral,8.15,-18.0,35.0,8.09,14.17,0.41,Lin et al. (2026a) Table 3
+L26_R19_B,Norma-Outer,Norma,log_spiral,8.15,-38.0,387.0,6.27,9.22,0.53,Lin et al. (2026a) Table 3
+L26_R19_B,Scutum-Centaurus-OSC,Scutum-Centaurus,log_spiral,8.15,-290.0,66.0,6.14,10.24,0.59,Lin et al. (2026a) Table 3
+L26_R19_B,Sagittarius-Carina,Sagittarius-Carina,log_spiral,8.15,-155.0,61.0,7.46,13.04,0.51,Lin et al. (2026a) Table 3
+L26_R19_B,Perseus,Perseus,log_spiral,8.15,-23.0,263.0,8.66,11.1,0.6,Lin et al. (2026a) Table 3
+L26_R19_B,Local,Local,log_spiral,8.15,-30.0,36.0,8.28,7.93,0.43,Lin et al. (2026a) Table 3
+L26_X23_A,Norma,Norma,log_spiral,8.15,-118.0,146.0,5.55,14.67,0.5,Lin et al. (2026a) Table 3
+L26_X23_A,Perseus,Perseus,log_spiral,8.15,-35.0,371.0,6.73,9.59,0.6,Lin et al. (2026a) Table 3
+L26_X23_A,Centaurus,Scutum-Centaurus,log_spiral,8.15,267.0,344.0,5.72,7.77,0.4,Lin et al. (2026a) Table 3
+L26_X23_A,Sagittarius,Sagittarius-Carina,log_spiral,8.15,20.0,89.0,6.21,2.89,0.45,Lin et al. (2026a) Table 3
+L26_X23_A,Carina,Sagittarius-Carina,log_spiral,8.15,-95.0,22.0,8.11,18.11,0.44,Lin et al. (2026a) Table 3
+L26_X23_A,Local,Local,log_spiral,8.15,-38.0,57.0,7.89,13.53,0.38,Lin et al. (2026a) Table 3
+L26_X23_A,Outer,Outer,log_spiral,8.15,4.0,105.0,11.65,3.57,0.62,Lin et al. (2026a) Table 3
+L26_X23_B,Norma,Norma,log_spiral,8.15,-100.0,143.0,5.57,16.0,0.56,Lin et al. (2026a) Table 3
+L26_X23_B,Perseus,Perseus,log_spiral,8.15,-43.0,376.0,6.69,10.11,0.58,Lin et al. (2026a) Table 3
+L26_X23_B,Centaurus,Scutum-Centaurus,log_spiral,8.15,243.0,344.0,5.52,5.88,0.41,Lin et al. (2026a) Table 3
+L26_X23_B,Sagittarius,Sagittarius-Carina,log_spiral,8.15,17.0,119.0,6.18,3.83,0.33,Lin et al. (2026a) Table 3
+L26_X23_B,Carina,Sagittarius-Carina,log_spiral,8.15,-124.0,25.0,7.95,18.32,0.5,Lin et al. (2026a) Table 3
+L26_X23_B,Local,Local,log_spiral,8.15,-42.0,55.0,7.97,11.33,0.37,Lin et al. (2026a) Table 3
+L26_X23_B,Outer,Outer,log_spiral,8.15,-41.0,116.0,11.49,3.6,0.77,Lin et al. (2026a) Table 3
+L26_NEW,Norma,Norma,log_spiral,8.15,-118.0,146.0,5.56,14.86,0.36,Lin et al. (2026a) Table 3
+L26_NEW,Perseus,Perseus,log_spiral,8.15,-35.0,374.0,6.06,9.48,0.63,Lin et al. (2026a) Table 3
+L26_NEW,Centaurus,Scutum-Centaurus,log_spiral,8.15,-93.0,1.0,5.31,12.52,0.17,Lin et al. (2026a) Table 3
+L26_NEW,Sagittarius,Sagittarius-Carina,log_spiral,8.15,20.0,89.0,6.17,2.0,0.44,Lin et al. (2026a) Table 3
+L26_NEW,Carina,Sagittarius-Carina,log_spiral,8.15,-95.0,22.0,8.1,18.09,0.44,Lin et al. (2026a) Table 3
+L26_NEW,Local,Local,log_spiral,8.15,-38.0,57.0,7.77,13.56,0.38,Lin et al. (2026a) Table 3
+L26_NEW,Outer,Outer,log_spiral,8.15,4.0,101.0,11.27,5.33,0.69,Lin et al. (2026a) Table 3
+V95,Scutum,Scutum-Centaurus,log_spiral,8.0,,,2.5,12.5,,"Vallée (1995) ApJ 454, 119"
+V95,3-kpc,3-kpc,log_spiral,8.0,,,2.5,12.5,,"Vallée (1995) ApJ 454, 119"
+V95,Perseus,Perseus,log_spiral,8.0,,,2.5,12.5,,"Vallée (1995) ApJ 454, 119"
+V95,Sagittarius,Sagittarius-Carina,log_spiral,8.0,,,2.5,12.5,,"Vallée (1995) ApJ 454, 119"
+LEM22,Group_4,Unassigned,log_spiral,8.2,-171.17644995498532,-66.43976500507084,4.997,-5.156620156177409,,Lemasle et al. (2022) Table 4
+LEM22,Group_21,Unassigned,log_spiral,8.2,2.0286915130625434,39.270948196566046,5.129,-4.698253920072751,,Lemasle et al. (2022) Table 4
+LEM22,Group_22,Unassigned,log_spiral,8.2,-40.42748110613147,5.2372551657951565,5.568,32.94507322002233,,Lemasle et al. (2022) Table 4
+LEM22,Group_16,Unassigned,log_spiral,8.2,-68.27322994948948,-19.17074690677792,6.321,10.714310768946394,,Lemasle et al. (2022) Table 4
+LEM22,Group_9,Unassigned,log_spiral,8.2,13.37325585665284,59.32447102614484,6.708,2.979380534680281,,Lemasle et al. (2022) Table 4
+LEM22,Group_0,Unassigned,log_spiral,8.2,81.61252925673388,179.93208690118314,6.827,-14.610423775835992,,Lemasle et al. (2022) Table 4
+LEM22,Group_18,Unassigned,log_spiral,8.2,-9.258577051014678,22.02491856312826,7.708,9.33921206063242,,Lemasle et al. (2022) Table 4
+LEM22,Group_23,Unassigned,log_spiral,8.2,-36.13029764265028,-7.7115910041614475,8.257,8.307888029396937,,Lemasle et al. (2022) Table 4
+LEM22,Group_17,Unassigned,log_spiral,8.2,10.050100644894075,34.05703226087557,8.451,-12.146705256773451,,Lemasle et al. (2022) Table 4
+LEM22,Group_7,Unassigned,log_spiral,8.2,28.49934164810656,74.96621883321635,8.924,2.2345354010102105,,Lemasle et al. (2022) Table 4
+LEM22,Group_12,Unassigned,log_spiral,8.2,-25.817057330295476,3.2319028828372667,10.107,-1.3178029288008934,,Lemasle et al. (2022) Table 4
+LEM22,Group_6,Unassigned,log_spiral,8.2,4.4924100321250915,48.26638558011997,10.474,2.7501974166279517,,Lemasle et al. (2022) Table 4
+LEM22,Group_5,Unassigned,log_spiral,8.2,50.959287217234824,61.100640191050424,10.705,20.45459328617039,,Lemasle et al. (2022) Table 4
+LEM22,Group_8,Unassigned,log_spiral,8.2,-0.0339565494084223,15.1494250215584,11.777,16.55848027928079,,Lemasle et al. (2022) Table 4
+LEM22,Group_13,Unassigned,log_spiral,8.2,-26.218127786887035,-2.7268581865233004,12.637,-0.34377467707849396,,Lemasle et al. (2022) Table 4
+LEM22,Group_10,Unassigned,log_spiral,8.2,3.7475648984550016,39.21365241705297,13.52,2.3491269600363753,,Lemasle et al. (2022) Table 4
+LEM22,Group_14,Unassigned,log_spiral,8.2,-19.228042686290998,-6.336492295847471,14.302,16.615776058793873,,Lemasle et al. (2022) Table 4
+LEM22,Group_11,Unassigned,log_spiral,8.2,19.389312705526482,63.85083760767838,16.15,12.146705256773451,,Lemasle et al. (2022) Table 4

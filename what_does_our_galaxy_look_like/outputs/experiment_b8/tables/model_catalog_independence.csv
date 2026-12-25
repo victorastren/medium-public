@@ -1,0 +1,18 @@
+model_id,publication,original_calibration_catalog,overlap_skowron_2025,overlap_lin_2026a_985,overlap_b6_dr4_789,overlap_masers_219,independence_status
+L06,Levine et al. (2006),21-cm H I LAB survey,None,None,None,None,independent_tracer_test
+HH14_HII,Hou & Han (2014),H II regions (kinematic + spectrophotometric),None,None,None,Partial (overlap literature HMSFRs),independent_cepheid_test
+HH14_MULTI,Hou & Han (2014),"H II regions, GMCs, 6.7-GHz methanol masers",None,None,None,Moderate (shared pre-2014 masers),independent_cepheid_test
+R19,Reid et al. (2019),~200 VLBI HMSFR maser parallaxes,None,None,None,High (199/204 shared w/ X23; subset of 219),independent_cepheid_test_not_maser
+X23,Xu et al. (2023),204 HMSFR masers + O-B2 stars + young OCs,None,None,None,Very high (204/219 baseline),independent_cepheid_test_not_maser
+S24,Sun et al. (2024),"32,162 MWISP 12CO molecular clouds",None,None,None,None,independent_cepheid_test
+D25,Drimmel et al. (2025),"2,857 dynamically young Skowron (2025) Cepheids",Very high (same parent catalog),High (overlap <100 Myr subset),High (same parent stars; DR4 recalculates d),None,non_independent_parent_catalog_dr4_retest
+TC93,Taylor & Cordes (1993),H II regions (Georgelin & Georgelin 1976) + pulsar DMs,None,None,None,None,independent_cepheid_test
+CG21,Castro-Ginard et al. (2021),264 Gaia EDR3 young OCs (<30 Myr) + 84 HMSFRs (Reid 2014),None,None,None,Moderate (84 Reid 2014 HMSFRs),independent_cepheid_test
+L26_NEW,Lin et al. (2026a),250 assigned young Cepheids (20–60 Myr) from Skowron (2025),100% (same parent catalog),100% (subsample A of 985),High (subset of 789 DR4-matched),None,in_sample_calibration_NOT_independent
+L26_R19_A,Lin et al. (2026a),Skowron (2025) Cepheids 20–60 Myr (R19 prior),100%,100% (subsample A),High,None,in_sample_refit_NOT_independent
+L26_R19_B,Lin et al. (2026a),Skowron (2025) Cepheids 60–100 Myr (R19 prior),100%,100% (subsample B),High,None,in_sample_refit_NOT_independent
+L26_X23_A,Lin et al. (2026a),Skowron (2025) Cepheids 20–60 Myr (X23 prior),100%,100% (subsample A),High,None,in_sample_refit_NOT_independent
+L26_X23_B,Lin et al. (2026a),Skowron (2025) Cepheids 60–100 Myr (X23 prior),100%,100% (subsample B),High,None,in_sample_refit_NOT_independent
+V95,Vallée (1995),"Multi-tracer literature synthesis (magnetic, dust, gas, stars)",None,None,None,None,independent_historical_benchmark
+D00_NIR,Drimmel (2000),COBE/DIRBE near-infrared stellar emission,None,None,None,None,independent_historical_old_star_tracer
+LEM22,Lemasle et al. (2022),WISE/unWISE classical Cepheids (<150 Myr),High (shared WISE Cepheid population),High (shared Cepheids),High (shared Cepheids),None,overlapping_cepheid_population

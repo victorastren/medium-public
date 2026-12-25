@@ -8,6 +8,7 @@ data/
 !fisher_information_parameter_uncertainty/data/
 !time_to_reach_the_sun_center/data/
 !mystery_of_two_sides_of_the_moon/data/
+!what_does_our_galaxy_look_like/data/
 geneva_spatial_interpolation/images/
 .DS_Store
 sources/

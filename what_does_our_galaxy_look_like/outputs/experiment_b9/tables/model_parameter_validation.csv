@@ -1,0 +1,139 @@
+model_id,arm,check,expected,measured,abs_error,tolerance,passed,notes
+L06,Arm 1,solar_circle_crossing_kpc,8.5,8.5,0.0,1e-06,True,
+L06,Arm 1,numerical_pitch_deg,24.0,24.000000,9.546141654936946e-12,0.0001,True,
+L06,Arm 2,solar_circle_crossing_kpc,8.5,8.5,0.0,1e-06,True,
+L06,Arm 2,numerical_pitch_deg,24.0,24.000000,9.478640095039736e-12,0.0001,True,
+L06,Arm 3,solar_circle_crossing_kpc,8.5,8.5,0.0,1e-06,True,
+L06,Arm 3,numerical_pitch_deg,25.0,25.000000,1.425348727934761e-11,0.0001,True,
+L06,Arm 4,solar_circle_crossing_kpc,8.5,8.5,0.0,1e-06,True,
+L06,Arm 4,numerical_pitch_deg,21.0,21.000000,9.240608278560103e-12,0.0001,True,
+HH14_HII,HII_R83_arm-1,numerical_vs_analytic_Pprime_deg,0.0,4.79e-12,4.788169860603375e-12,0.0001,True,Pitch varies from 7.03 to 8.09 deg (NOT constant!)
+HH14_HII,HII_R83_arm-2,numerical_vs_analytic_Pprime_deg,0.0,2.93e-05,2.928303845434535e-05,0.0001,True,Pitch varies from -10.37 to 12.97 deg (NOT constant!)
+HH14_HII,HII_R83_arm-3,numerical_vs_analytic_Pprime_deg,0.0,1.40e-05,1.4032422416374209e-05,0.0001,True,Pitch varies from -3.41 to 12.77 deg (NOT constant!)
+HH14_HII,HII_R83_arm-4,numerical_vs_analytic_Pprime_deg,0.0,9.04e-12,9.036327242029074e-12,0.0001,True,Pitch varies from 10.18 to 11.87 deg (NOT constant!)
+HH14_HII,HII_R83_arm-5,numerical_vs_analytic_Pprime_deg,0.0,7.96e-12,7.961631354191923e-12,0.0001,True,Pitch varies from 12.08 to 13.69 deg (NOT constant!)
+HH14_HII,HII_R83_arm-6,numerical_vs_analytic_Pprime_deg,0.0,1.81e-11,1.8118839761882555e-11,0.0001,True,Pitch varies from 8.15 to 19.65 deg (NOT constant!)
+HH14_HII,HII_R83_tangent_Near 3 kpc,table3_tangent_deg,23.8,23.87,0.0690117907486183,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R83_tangent_Scutum,table3_tangent_deg,32.5,32.52,0.018481264889722127,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R83_tangent_Sagittarius,table3_tangent_deg,49.7,49.67,0.03442344933166197,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R83_tangent_Carina,table3_tangent_deg,288.9,288.89,0.007654570561044238,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R83_tangent_Centaurus,table3_tangent_deg,310.2,310.24,0.03826420730013069,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R83_tangent_Norma,table3_tangent_deg,327.3,327.30,0.00109015624678932,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R83_arm-1,numerical_vs_analytic_Pprime_deg,0.0,4.54e-12,4.54036808150704e-12,0.0001,True,Pitch varies from 7.30 to 8.74 deg (NOT constant!)
+HH14_MULTI,MULTI_R83_arm-2,numerical_vs_analytic_Pprime_deg,0.0,2.93e-05,2.932209219229029e-05,0.0001,True,Pitch varies from -10.57 to 12.59 deg (NOT constant!)
+HH14_MULTI,MULTI_R83_arm-3,numerical_vs_analytic_Pprime_deg,0.0,1.50e-05,1.4955019394146535e-05,0.0001,True,Pitch varies from -3.64 to 11.37 deg (NOT constant!)
+HH14_MULTI,MULTI_R83_arm-4,numerical_vs_analytic_Pprime_deg,0.0,7.70e-12,7.702283255639486e-12,0.0001,True,Pitch varies from 8.74 to 9.86 deg (NOT constant!)
+HH14_MULTI,MULTI_R83_arm-5,numerical_vs_analytic_Pprime_deg,0.0,7.48e-12,7.480238650714455e-12,0.0001,True,Pitch varies from 6.69 to 13.85 deg (NOT constant!)
+HH14_MULTI,MULTI_R83_arm-6,numerical_vs_analytic_Pprime_deg,0.0,1.18e-11,1.1787903986260062e-11,0.0001,True,Pitch varies from 4.58 to 10.70 deg (NOT constant!)
+HH14_HII,HII_R85_arm-1,numerical_vs_analytic_Pprime_deg,0.0,4.83e-12,4.8334669600080815e-12,0.0001,True,Pitch varies from 5.05 to 7.97 deg (NOT constant!)
+HH14_HII,HII_R85_arm-2,numerical_vs_analytic_Pprime_deg,0.0,3.98e-05,3.97968218798922e-05,0.0001,True,Pitch varies from -15.46 to 12.18 deg (NOT constant!)
+HH14_HII,HII_R85_arm-3,numerical_vs_analytic_Pprime_deg,0.0,2.77e-05,2.7669897248422393e-05,0.0001,True,Pitch varies from -11.00 to 12.82 deg (NOT constant!)
+HH14_HII,HII_R85_arm-4,numerical_vs_analytic_Pprime_deg,0.0,5.63e-12,5.631051180898794e-12,0.0001,True,Pitch varies from 2.07 to 18.61 deg (NOT constant!)
+HH14_HII,HII_R85_arm-5,numerical_vs_analytic_Pprime_deg,0.0,8.43e-12,8.425260489275388e-12,0.0001,True,Pitch varies from 8.54 to 15.82 deg (NOT constant!)
+HH14_HII,HII_R85_arm-6,numerical_vs_analytic_Pprime_deg,0.0,2.17e-11,2.1730173216383264e-11,0.0001,True,Pitch varies from 8.29 to 18.24 deg (NOT constant!)
+HH14_HII,HII_R85_tangent_Near 3 kpc,table3_tangent_deg,24.3,24.40,0.09900492771575031,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R85_tangent_Scutum,table3_tangent_deg,33.3,33.34,0.042803074850617406,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R85_tangent_Sagittarius,table3_tangent_deg,51.1,51.13,0.03456630154795448,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R85_tangent_Carina,table3_tangent_deg,286.1,286.12,0.02175687409959437,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R85_tangent_Centaurus,table3_tangent_deg,310.2,310.18,0.015077475817577124,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_HII,HII_R85_tangent_Norma,table3_tangent_deg,326.8,326.85,0.048083354827724634,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_arm-1,numerical_vs_analytic_Pprime_deg,0.0,5.77e-12,5.772271549631114e-12,0.0001,True,Pitch varies from 4.48 to 7.61 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_arm-2,numerical_vs_analytic_Pprime_deg,0.0,3.98e-05,3.976428044191738e-05,0.0001,True,Pitch varies from -15.62 to 12.01 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_arm-3,numerical_vs_analytic_Pprime_deg,0.0,3.78e-05,3.781188049143888e-05,0.0001,True,Pitch varies from -9.87 to 12.83 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_arm-4,numerical_vs_analytic_Pprime_deg,0.0,7.02e-12,7.016609515630989e-12,0.0001,True,Pitch varies from 5.82 to 14.34 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_arm-5,numerical_vs_analytic_Pprime_deg,0.0,6.79e-12,6.789235840187757e-12,0.0001,True,Pitch varies from 7.63 to 14.08 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_arm-6,numerical_vs_analytic_Pprime_deg,0.0,1.17e-11,1.1722178783202253e-11,0.0001,True,Pitch varies from 7.12 to 11.52 deg (NOT constant!)
+HH14_MULTI,MULTI_R85_tangent_Near 3 kpc,table3_tangent_deg,24.9,25.02,0.11653611922374552,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_tangent_Scutum,table3_tangent_deg,33.6,33.64,0.043415189125646236,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_tangent_Sagittarius,table3_tangent_deg,50.8,50.81,0.006683333593919372,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_tangent_Carina,table3_tangent_deg,286.5,286.50,0.0014060801532878031,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_tangent_Centaurus,table3_tangent_deg,310.1,310.10,0.0029782609599351417,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+HH14_MULTI,MULTI_R85_tangent_Norma,table3_tangent_deg,326.6,326.64,0.039172087204747186,2.5,True,Direct geometric extrema of polynomial-log arms vs. Table 3 published tangencies.
+S24,M1a_Perseus,kink_continuity_kpc,10.1,10.1,0.0,1e-06,True,
+S24,M1a_Perseus_lo,numerical_pitch_deg,9.8,9.800000,2.462030579408747e-12,0.0001,True,
+S24,M1a_Perseus_hi,numerical_pitch_deg,9.8,9.800000,8.970602038971265e-13,0.0001,True,
+S24,M1a_Outer,kink_continuity_kpc,13.3,13.3,0.0,1e-06,True,
+S24,M1a_Outer_lo,numerical_pitch_deg,3.5,3.500000,2.3794299863766355e-12,0.0001,True,
+S24,M1a_Outer_hi,numerical_pitch_deg,11.1,11.100000,1.751487843648647e-12,0.0001,True,
+S24,M1a_OSC,kink_continuity_kpc,16.2,16.2,0.0,1e-06,True,
+S24,M1a_OSC_lo,numerical_pitch_deg,12.3,12.300000,2.0268231537556858e-12,0.0001,True,
+S24,M1a_OSC_hi,numerical_pitch_deg,12.3,12.300000,2.0268231537556858e-12,0.0001,True,
+S24,M1b_Perseus,kink_continuity_kpc,9.7,9.7,0.0,1e-06,True,
+S24,M1b_Perseus_lo,numerical_pitch_deg,9.0,9.000000,1.723066134218243e-13,0.0001,True,
+S24,M1b_Perseus_hi,numerical_pitch_deg,9.0,9.000000,1.723066134218243e-13,0.0001,True,
+S24,M1b_Outer,kink_continuity_kpc,13.2,13.2,0.0,1e-06,True,
+S24,M1b_Outer_lo,numerical_pitch_deg,3.6,3.600000,8.646416915780719e-13,0.0001,True,
+S24,M1b_Outer_hi,numerical_pitch_deg,11.0,11.000000,5.044853423896711e-13,0.0001,True,
+S24,M1b_OSC,kink_continuity_kpc,16.2,16.2,0.0,1e-06,True,
+S24,M1b_OSC_lo,numerical_pitch_deg,12.5,12.500000,1.9877433032888803e-12,0.0001,True,
+S24,M1b_OSC_hi,numerical_pitch_deg,12.5,12.500000,1.9877433032888803e-12,0.0001,True,
+S24,M2a_Perseus,kink_continuity_kpc,10.1,10.1,0.0,1e-06,True,
+S24,M2a_Perseus_lo,numerical_pitch_deg,9.7,9.700000,1.0373923942097463e-12,0.0001,True,
+S24,M2a_Perseus_hi,numerical_pitch_deg,9.7,9.700000,1.0373923942097463e-12,0.0001,True,
+S24,M2a_Outer,kink_continuity_kpc,13.5,13.5,0.0,1e-06,True,
+S24,M2a_Outer_lo,numerical_pitch_deg,3.2,3.200000,6.368239269249898e-13,0.0001,True,
+S24,M2a_Outer_hi,numerical_pitch_deg,11.1,11.100000,1.751487843648647e-12,0.0001,True,
+S24,M2a_OSC,kink_continuity_kpc,16.3,16.3,0.0,1e-06,True,
+S24,M2a_OSC_lo,numerical_pitch_deg,12.2,12.200000,2.2737367544323206e-12,0.0001,True,
+S24,M2a_OSC_hi,numerical_pitch_deg,12.2,12.200000,2.2737367544323206e-12,0.0001,True,
+S24,M2b_Perseus,kink_continuity_kpc,9.8,9.8,0.0,1e-06,True,
+S24,M2b_Perseus_lo,numerical_pitch_deg,8.8,8.800000,1.7248424910576432e-12,0.0001,True,
+S24,M2b_Perseus_hi,numerical_pitch_deg,8.8,8.800000,1.7248424910576432e-12,0.0001,True,
+S24,M2b_Outer,kink_continuity_kpc,13.4,13.4,0.0,1e-06,True,
+S24,M2b_Outer_lo,numerical_pitch_deg,3.5,3.500000,2.3794299863766355e-12,0.0001,True,
+S24,M2b_Outer_hi,numerical_pitch_deg,10.9,10.900000,8.828493491819245e-13,0.0001,True,
+S24,M2b_OSC,kink_continuity_kpc,16.4,16.4,0.0,1e-06,True,
+S24,M2b_OSC_lo,numerical_pitch_deg,12.3,12.300000,4.190425784145191e-12,0.0001,True,
+S24,M2b_OSC_hi,numerical_pitch_deg,12.3,12.300000,2.0268231537556858e-12,0.0001,True,
+D25,Scutum,ref_radius_phi0_kpc,4.758821,4.758821,0.0,1e-06,True,
+D25,Scutum,numerical_pitch_deg,10.4,10.400000,6.984635092521785e-12,0.0001,True,
+D25,Sgr-Car,ref_radius_phi0_kpc,7.389056,7.389056,0.0,1e-06,True,
+D25,Sgr-Car,numerical_pitch_deg,14.7,14.700000,6.5778493762991275e-12,0.0001,True,
+D25,Orion,ref_radius_phi0_kpc,9.487736,9.487736,0.0,1e-06,True,
+D25,Orion,numerical_pitch_deg,15.8,15.800000,9.892531238619995e-12,0.0001,True,
+D25,Perseus,ref_radius_phi0_kpc,11.822447,11.822447,0.0,1e-06,True,
+D25,Perseus,numerical_pitch_deg,21.5,21.500000,9.986678151108208e-12,0.0001,True,
+L06,Arm 1,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.149865579864046e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+L06,Arm 2,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.14986557618389e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+L06,Arm 3,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.212358007799822e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+L06,Arm 4,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.110607254034984e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-1,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),2.151617628316326e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-2,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.3939558518442692e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-3,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.3011872300191819e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-4,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.0732951077251833e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-5,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.0740847275843858e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,arm-6,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.339202637262816e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_HII,Local Arm,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.98806429273898e-07,5.0,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-1,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),2.157349280783119e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-2,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.3922423894501657e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-3,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.2738146944601732e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-4,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.072048742622781e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-5,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.048487698650112e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,arm-6,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),6.900841668133975e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+HH14_MULTI,Local Arm,independent_vs_B7_existing_max_kpc,0.0,0.00241 (med 0.00000),0.0024104887427254165,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,Perseus,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.201740967684412e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,Perseus,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),8.6783077915345e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,Outer,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),5.155112024338332e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,Outer,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),8.701999222690948e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,OSC,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),3.631036454988152e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+S24,OSC,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),6.091011470208343e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+D25,Scutum,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),1.2514575870211032e-06,0.05,True,Exact agreement with B7/B8 existing implementation.
+D25,Sgr-Car,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),7.797285788546073e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+D25,Orion,independent_vs_B7_existing_max_kpc,0.0,0.00000 (med 0.00000),3.533247069571193e-07,0.05,True,Exact agreement with B7/B8 existing implementation.
+D25,Perseus,independent_vs_B7_existing_max_kpc,0.0,0.00002 (med 0.00001),1.917814168805876e-05,0.05,True,Exact agreement with B7/B8 existing implementation.
+R19,provenance_audit,native_r_sun_kpc,8.15,8.15,0.0,1e-06,True,"Reid et al. (2019) ApJ 885, 131, Table 2"
+R19,provenance_audit,fitted_segment_count_ge,7,7,0.0,0.0,True,"Reid et al. (2019) ApJ 885, 131, Table 2"
+X23,provenance_audit,native_r_sun_kpc,8.15,8.15,0.0,1e-06,True,"Xu et al. (2023) ApJ 947, 54, Table 2"
+X23,provenance_audit,fitted_segment_count_ge,11,11,0.0,0.0,True,"Xu et al. (2023) ApJ 947, 54, Table 2"
+TC93,provenance_audit,native_r_sun_kpc,8.5,8.5,0.0,1e-06,True,"Taylor & Cordes (1993) ApJ 411, 674, Table 1"
+TC93,provenance_audit,fitted_segment_count_ge,4,4,0.0,0.0,True,"Taylor & Cordes (1993) ApJ 411, 674, Table 1"
+CG21,provenance_audit,native_r_sun_kpc,8.178,8.178,0.0,1e-06,True,"Castro-Ginard et al. (2021) A&A 652, A162, Table 1"
+CG21,provenance_audit,fitted_segment_count_ge,4,4,0.0,0.0,True,"Castro-Ginard et al. (2021) A&A 652, A162, Table 1"
+L26_NEW,provenance_audit,native_r_sun_kpc,8.15,8.15,0.0,1e-06,True,"Lin et al. (2026a) ApJL 1009, L33, Table 3"
+L26_NEW,provenance_audit,fitted_segment_count_ge,7,7,0.0,0.0,True,"Lin et al. (2026a) ApJL 1009, L33, Table 3"
+V95,provenance_audit,native_r_sun_kpc,8.0,8.0,0.0,1e-06,True,"Vallee (1995) ApJ 454, 119 (doi:10.1086/176470)"
+V95,provenance_audit,fitted_segment_count_ge,4,4,0.0,0.0,True,"Vallee (1995) ApJ 454, 119 (doi:10.1086/176470)"
+D00_NIR,provenance_audit,native_r_sun_kpc,8.0,8.0,0.0,1e-06,True,"Drimmel (2000) A&A 358, L13 (2 main arms only)"
+D00_NIR,provenance_audit,fitted_segment_count_ge,2,2,0.0,0.0,True,"Drimmel (2000) A&A 358, L13 (2 main arms only)"
+LEM22,provenance_audit,native_r_sun_kpc,8.2,8.2,0.0,1e-06,True,"Lemasle et al. (2022) A&A 668, A40, Table 4"
+LEM22,provenance_audit,fitted_segment_count_ge,18,18,0.0,0.0,True,"Lemasle et al. (2022) A&A 668, A40, Table 4"

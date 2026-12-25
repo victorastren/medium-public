@@ -1,0 +1,1 @@
+SELECT dr3_source_id, source_id AS dr4_source_id, angular_distance, magnitude_difference, proper_motion_propagation, probable_match FROM gaiadr4.dr3_neighbourhood WHERE dr3_source_id IN ({ids})

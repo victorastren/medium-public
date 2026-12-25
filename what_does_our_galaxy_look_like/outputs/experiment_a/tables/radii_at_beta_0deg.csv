@@ -1,0 +1,45 @@
+model_key,segment_id,arm_name,canonical_arm,frame_mode,azimuth_deg,delta_y_kpc,radius_kpc,within_fitted_range
+R19_fitted,R19_3kpc,3-kpc,3-kpc,native,0.0,0.0,3.452973156233802,False
+R19_fitted,R19_Norma,Norma,Norma,native,0.0,0.0,4.43560976525209,False
+R19_fitted,R19_Scutum_Centaurus,Scutum-Centaurus,Scutum-Centaurus,native,0.0,0.0,5.4309013536004915,True
+R19_fitted,R19_Sagittarius_Carina,Sagittarius-Carina,Sagittarius-Carina,native,0.0,0.0,6.870713958149408,False
+R19_fitted,R19_Local,Local,Local,native,0.0,0.0,8.525804577332766,True
+R19_fitted,R19_Perseus,Perseus,Perseus,native,0.0,0.0,10.069860250800968,True
+R19_fitted,R19_Outer,Outer,Outer,native,0.0,0.0,12.443192254910432,True
+X23_maser,X23_maser_Outer,Outer,Outer,native,0.0,0.0,12.289190793979179,True
+X23_maser,X23_maser_Perseus,Perseus,Perseus,native,0.0,0.0,10.124967299556348,True
+X23_maser,X23_maser_Local,Local,Local,native,0.0,0.0,8.552838373841073,True
+X23_maser,X23_maser_Carina,Carina,Sagittarius-Carina,native,0.0,0.0,6.796275404019812,True
+X23_maser,X23_maser_Sagittarius,Sagittarius,Sagittarius-Carina,native,0.0,0.0,6.310804914727612,False
+X23_maser,X23_maser_Norma,Norma,Norma,native,0.0,0.0,5.2726276610466565,True
+X23_ob2,X23_ob2_Outer_1,Outer (segment 1),Outer,native,0.0,0.0,11.75,True
+X23_ob2,X23_ob2_Outer_2,Outer (segment 2),Outer,native,0.0,0.0,11.79,False
+X23_ob2,X23_ob2_Perseus,Perseus,Perseus,native,0.0,0.0,9.9,True
+X23_ob2,X23_ob2_Local,Local,Local,native,0.0,0.0,8.4,True
+X23_ob2,X23_ob2_Carina,Carina,Sagittarius-Carina,native,0.0,0.0,6.65,True
+D25_fitted,D25_Scutum,Scutum,Scutum-Centaurus,native,0.0,0.0,4.758820714,True
+D25_fitted,D25_Sagittarius_Carina,Sagittarius-Carina,Sagittarius-Carina,native,0.0,0.0,7.389056099,True
+D25_fitted,D25_Orion,Orion (Local),Local,native,0.0,0.0,9.487735836,True
+D25_fitted,D25_Perseus,Perseus,Perseus,native,0.0,0.0,11.822436522,True
+R19_fitted,R19_3kpc,3-kpc,3-kpc,harmonized,0.0,-0.02800000000000047,3.4249731562338015,False
+R19_fitted,R19_Norma,Norma,Norma,harmonized,0.0,-0.02800000000000047,4.407609765252089,False
+R19_fitted,R19_Scutum_Centaurus,Scutum-Centaurus,Scutum-Centaurus,harmonized,0.0,-0.02800000000000047,5.402901353600491,True
+R19_fitted,R19_Sagittarius_Carina,Sagittarius-Carina,Sagittarius-Carina,harmonized,0.0,-0.02800000000000047,6.842713958149408,False
+R19_fitted,R19_Local,Local,Local,harmonized,0.0,-0.02800000000000047,8.497804577332765,True
+R19_fitted,R19_Perseus,Perseus,Perseus,harmonized,0.0,-0.02800000000000047,10.041860250800967,True
+R19_fitted,R19_Outer,Outer,Outer,harmonized,0.0,-0.02800000000000047,12.415192254910432,True
+X23_maser,X23_maser_Outer,Outer,Outer,harmonized,0.0,-0.02800000000000047,12.261190793979178,True
+X23_maser,X23_maser_Perseus,Perseus,Perseus,harmonized,0.0,-0.02800000000000047,10.096967299556347,True
+X23_maser,X23_maser_Local,Local,Local,harmonized,0.0,-0.02800000000000047,8.524838373841073,True
+X23_maser,X23_maser_Carina,Carina,Sagittarius-Carina,harmonized,0.0,-0.02800000000000047,6.768275404019811,True
+X23_maser,X23_maser_Sagittarius,Sagittarius,Sagittarius-Carina,harmonized,0.0,-0.02800000000000047,6.2828049147276115,False
+X23_maser,X23_maser_Norma,Norma,Norma,harmonized,0.0,-0.02800000000000047,5.244627661046656,True
+X23_ob2,X23_ob2_Outer_1,Outer (segment 1),Outer,harmonized,0.0,-0.02800000000000047,11.722,True
+X23_ob2,X23_ob2_Outer_2,Outer (segment 2),Outer,harmonized,0.0,-0.02800000000000047,11.761999999999999,False
+X23_ob2,X23_ob2_Perseus,Perseus,Perseus,harmonized,0.0,-0.02800000000000047,9.872,True
+X23_ob2,X23_ob2_Local,Local,Local,harmonized,0.0,-0.02800000000000047,8.372,True
+X23_ob2,X23_ob2_Carina,Carina,Sagittarius-Carina,harmonized,0.0,-0.02800000000000047,6.622,True
+D25_fitted,D25_Scutum,Scutum,Scutum-Centaurus,harmonized,0.0,-0.15499999999999936,4.603820714,True
+D25_fitted,D25_Sagittarius_Carina,Sagittarius-Carina,Sagittarius-Carina,harmonized,0.0,-0.15499999999999936,7.234056099000001,True
+D25_fitted,D25_Orion,Orion (Local),Local,harmonized,0.0,-0.15499999999999936,9.332735836000001,True
+D25_fitted,D25_Perseus,Perseus,Perseus,harmonized,0.0,-0.15499999999999936,11.667436522000001,True

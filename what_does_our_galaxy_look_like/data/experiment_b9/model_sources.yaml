@@ -1,0 +1,65 @@
+# Experiment B9 — Authoritative Source Hierarchy & Model Provenance
+source_precedence:
+  - 1. Original peer-reviewed publication and its supplementary materials
+  - 2. Official numerical files or code supplied by the model authors
+  - 3. Third-party implementations (notably SpiralMap, Prusty & Khanna 2025)
+  - 4. Geometrical measurements extracted from published figures (Gaia DR4 Figure 22)
+
+gaia_dr4_reference:
+  citation: "Gaia Collaboration, Clementini, G., Garofalo, A., Ripepi, V., et al. (2026)"
+  arxiv_id: "2612.03531v1"
+  section: "4.3.1 (page 19)"
+  figure: "Figure 22 (page 20)"
+  adopted_r_sun_kpc: 8.122
+  r_sun_source: "Astropy v4.0 default (GRAVITY Collaboration 2018)"
+  stated_package: "SpiralArm [sic: SpiralMap] (Prusty & Khanna 2025)"
+  stated_parameterization: "r(theta) = r_0 * exp((theta - phi_0) * tan(psi))"
+  spiralmap_version_identifiable_from_paper: false
+
+spiralmap_pinned_reference:
+  repository: "https://github.com/Abhaypru/SpiralMap"
+  commit_sha: "3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66"
+  default_r_sun_kpc: 8.277
+  contains_sun_2024: false
+
+gaia_fig22_models:
+  L06:
+    publication: "Levine, Blitz & Heiles (2006), Science 312, 1773 (arXiv:astro-ph/0605728)"
+    primary_source: "Table 1, Eq. (1), Fig. 4A"
+    native_r_sun_kpc: 8.5
+    geometry_type: "4 logarithmic spirals (outer H I disk R >= 8.6 kpc)"
+    local_raw_source: "data/experiment_b7/raw/levine_2006/src/astrophspiral.tex"
+  HH14_HII:
+    publication: "Hou & Han (2014), A&A 569, A125 (arXiv:1407.7331)"
+    primary_source: "Tables 3 & 4 (H II regions, R_0=8.3 kpc, Theta_0=239 km/s, plus R_0=8.5 kpc variant)"
+    native_r_sun_kpc: 8.3
+    geometry_type: "6 polynomial-logarithmic spirals"
+    local_raw_source: "data/experiment_b7/raw/hou_han_2014/src/ms.tex"
+  HH14_MULTI:
+    publication: "Hou & Han (2014), A&A 569, A125 (arXiv:1407.7331)"
+    primary_source: "Tables 3 & 4 (H II + GMCs + masers, R_0=8.3 kpc, Theta_0=239 km/s, plus Local Arm & R_0=8.5 kpc variant)"
+    native_r_sun_kpc: 8.3
+    geometry_type: "6 polynomial-logarithmic spirals + logarithmic Local Arm"
+    local_raw_source: "data/experiment_b7/raw/hou_han_2014/src/ms.tex"
+  S24:
+    publication: "Sun et al. (2024), ApJL 977, L35 (arXiv:2411.11220)"
+    primary_source: "Table 1 (Model 1a/1b/2a/2b), Eq. (1), Fig. 3"
+    native_r_sun_kpc: 8.15
+    geometry_type: "3 piecewise kinked logarithmic spirals with observational gaps"
+    local_raw_source: "data/experiment_b7/raw/sun_2024/sun_2024_2411.11220v1.html"
+  D25:
+    publication: "Drimmel et al. (2025), A&A 698, A230 (arXiv:2406.09127)"
+    primary_source: "Table 2, Figs. 7–9, recommended fitting interval [-90, 0] deg"
+    native_r_sun_kpc: 8.277
+    geometry_type: "4 logarithmic spirals (dynamically young classical Cepheids)"
+    local_raw_source: "data/experiment_b9/raw/drimmel_2025/"
+
+complementary_b8_models:
+  R19: "Reid et al. (2019), ApJ 885, 131, Table 2 (R_0=8.15 kpc)"
+  X23: "Xu et al. (2023), ApJ 947, 54, Table 2 (R_0=8.15 kpc)"
+  TC93: "Taylor & Cordes (1993), ApJ 411, 674, Table 1 cubic splines (R_0=8.5 kpc)"
+  CG21: "Castro-Ginard et al. (2021), A&A 652, A162, Table 1 (R_0=8.178 kpc)"
+  L26_NEW: "Lin et al. (2026a), ApJL 1009, L33, Table 3 + 4 age variants (R_0=8.15 kpc)"
+  V95: "Vallee (1995), ApJ 454, 119, doi:10.1086/176470 (R_0=8.0 kpc)"
+  D00_NIR: "Drimmel (2000), A&A 358, L13, 2 main NIR arms only (R_0=8.0 kpc)"
+  LEM22: "Lemasle et al. (2022), A&A 668, A40, Table 4, 18 segments <150 Myr (R_0=8.2 kpc)"

@@ -1,0 +1,12 @@
+sample_id,n_sources,source_status,notes
+S25_PARENT,3424,retrieved_exact,Full Skowron et al. (2025) catalog
+S25_SELECTED,983,retrieved_exact,"Age<100 Myr, Q<5, d<=25 kpc"
+B6_PAIRED,789,retrieved_exact,Gaia DR4 matched Cepheids (recalculated PWZ distances)
+L26_PARENT_PUBLISHED,985,unavailable_pending_mrt,Lin et al. (2026a) Table 2 MRT not on VizieR/arXiv; 301 A + 684 B
+L26_APPROX_LT100_NO_Q,1005,approx_reconstructed_from_skowron,All Skowron Age<100 Myr (no Q/d cut)
+L26_APPROX_LT100_D25,1000,approx_reconstructed_from_skowron,Skowron Age<100 Myr & d<=25 kpc (no Q cut)
+S25_983_SUBSAMPLE_A_20_60,313,approx_reconstructed_from_skowron,S25_SELECTED with 20<=Age<=60 Myr (Lin A published: 301)
+S25_983_SUBSAMPLE_B_60_100,670,approx_reconstructed_from_skowron,S25_SELECTED with 60<Age<100 Myr (Lin B published: 684)
+L26_A_INTERSECT_B6,221,exact_within_b6,B6 paired stars in 20<=Age<=60 Myr
+L26_B_INTERSECT_B6,568,exact_within_b6,B6 paired stars in 60<Age<100 Myr
+MASERS_219,219,retrieved_exact,Deduplicated B5 compilation (Xu 2023 + Lin 2026b)

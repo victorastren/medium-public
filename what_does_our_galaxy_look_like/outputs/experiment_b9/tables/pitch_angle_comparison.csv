@@ -1,0 +1,23 @@
+model_id,arm_label,orig_pitch_min_deg,orig_pitch_med_deg,orig_pitch_max_deg,orig_is_constant_pitch,fig22_local_pitch_p10_deg,fig22_local_pitch_med_deg,fig22_local_pitch_p90_deg,fig22_const_log_pitch_deg,fig22_const_log_r_at_0_kpc,fig22_const_log_r2,fig22_const_log_rms_kpc,fig22_consistent_with_const_pitch
+L06,Sagittarius-Carina (nearest: Arm 3),25.0,25.0,25.0,True,20.1,22.06,24.49,21.99,6.536,0.999683,0.0379,True
+L06,Local (nearest: Arm 3),25.0,25.0,25.0,True,22.51,24.43,27.15,24.47,8.602,0.999628,0.0479,True
+L06,Perseus (nearest: Arm 2),24.0,24.0,24.0,True,19.99,21.02,21.93,20.98,12.093,0.999914,0.0263,True
+HH14_HII,Norma,7.03,7.56,8.09,False,8.63,11.06,14.15,11.2,4.401,0.998865,0.0405,True
+HH14_HII,Scutum-Centaurus,-10.37,9.59,12.97,False,9.8,12.14,14.41,12.1,5.601,0.999462,0.0364,True
+HH14_HII,Sagittarius-Carina,-3.41,10.73,12.77,False,11.5,12.58,13.86,12.62,7.099,0.999824,0.028,True
+HH14_HII,Perseus,10.18,11.03,11.87,False,12.28,13.11,13.86,13.1,9.8,0.999945,0.0234,True
+HH14_HII,Outer,12.08,12.89,13.69,False,12.77,13.75,14.79,13.79,12.201,0.999921,0.0279,True
+HH14_HII,Outer+1 / OSC,8.15,14.04,19.65,False,13.32,14.31,15.11,14.29,15.199,0.999899,0.0302,True
+HH14_MULTI,Norma,7.3,8.02,8.74,False,8.01,10.33,13.6,10.2,4.202,0.998641,0.0391,True
+HH14_MULTI,Scutum-Centaurus,-10.57,9.19,12.59,False,8.87,11.3,13.49,11.11,5.303,0.999326,0.0371,True
+HH14_MULTI,Sagittarius-Carina,-3.64,9.64,11.37,False,10.23,11.85,13.29,11.81,6.799,0.999733,0.0305,True
+HH14_MULTI,Perseus,8.74,9.3,9.86,False,11.13,12.25,12.98,12.2,9.602,0.999928,0.0247,True
+HH14_MULTI,Outer,6.69,10.31,13.85,False,11.72,12.71,13.66,12.71,11.997,0.999922,0.0277,True
+HH14_MULTI,Outer+1 / OSC,4.58,7.66,10.7,False,12.39,13.18,13.94,13.21,14.999,0.999918,0.0281,True
+S24,Perseus,8.8,8.8,8.8,True,10.59,11.47,12.26,11.49,10.204,0.999929,0.0247,True
+S24,Outer,3.5,3.5,10.9,False,11.16,12.02,12.84,12.0,13.002,0.999929,0.0263,True
+S24,Outer+1 / OSC,12.3,12.3,12.3,True,11.9,12.55,13.22,12.51,15.802,0.999909,0.0282,True
+D25,Scutum-Centaurus,10.4,10.4,10.4,True,8.64,10.35,12.35,10.4,5.261,0.999369,0.035,True
+D25,Sagittarius-Carina,14.7,14.7,14.7,True,13.5,14.69,16.04,14.7,7.392,0.999838,0.0298,True
+D25,Local,15.8,15.8,15.8,True,15.0,15.85,17.94,15.76,9.496,0.999833,0.0348,True
+D25,Perseus,21.5,21.5,21.5,True,20.29,21.51,22.62,21.52,11.82,0.999838,0.034,True

@@ -1,0 +1,85 @@
+{
+  "experiment": "B9",
+  "retrieved_utc": "2026-12-25T05:44:12.909121+00:00",
+  "gaia_fig22_extraction": {
+    "source_pdf": "data/experiment_b7/raw/gaia_dr4/gaia_dr4_2612.03531.pdf",
+    "source_pdf_sha256": "89133d469c1b2d7f1d22a74af778546e133d8c0424c7944ec651e7d456e0a7ed",
+    "pdf_page": 20,
+    "extraction_method": "embedded_raster_via_pdfimages_png",
+    "main_figure_file": "data/experiment_b9/raw/gaia_fig22/page20_img-000.png",
+    "main_figure_sha256": "2596aaa32e0af5eab8e3738cd605d48981627846a0a5cbdcc6fc2bc842b2f6db",
+    "html_png_sha256": "303d6e9482fb0f6e723a07117c356ae89433d9c57d39b26ef56d8d887e1e7623",
+    "pixel_exact_with_html_png": true,
+    "max_pixel_diff_vs_html_png": 0,
+    "extracted_objects": [
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-000.png",
+        "width": 1600,
+        "height": 1091,
+        "mode": "RGB",
+        "sha256": "2596aaa32e0af5eab8e3738cd605d48981627846a0a5cbdcc6fc2bc842b2f6db"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-001.png",
+        "width": 483,
+        "height": 488,
+        "mode": "1",
+        "sha256": "e0ce1d608f0ee375422729f85c389a804bdf44c5674df8cbdc81ba1ac88316fa"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-002.png",
+        "width": 483,
+        "height": 488,
+        "mode": "L",
+        "sha256": "bc18fc4f60ec85c2c25a4945e03adc4e2ff2ed07e8ebd8a3a02b70b792bf88a6"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-003.png",
+        "width": 474,
+        "height": 479,
+        "mode": "1",
+        "sha256": "c1a1121e7052e975ddcb4c7092d4f311ef2a0d8e3aec8b2f26ac58ddda175168"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-004.png",
+        "width": 474,
+        "height": 479,
+        "mode": "L",
+        "sha256": "2efbbdfa85dbe876bad2d2ffe2bb52155d10f22cae20d412d9d744a2eb027fb6"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-005.png",
+        "width": 473,
+        "height": 472,
+        "mode": "1",
+        "sha256": "5fe1a0e42da59fe81d56ae9f1ac2b4474ed6e1a1b23c5b85119b26441ae8c9ca"
+      },
+      {
+        "file": "data/experiment_b9/raw/gaia_fig22/page20_img-006.png",
+        "width": 473,
+        "height": 472,
+        "mode": "L",
+        "sha256": "1cb669359e064c48cda989707d0313b0e31195ae1b65194ff77e7770010af471"
+      }
+    ]
+  },
+  "drimmel_2025": {
+    "pdf": {
+      "url": "https://arxiv.org/pdf/2406.09127",
+      "file": "data/experiment_b9/raw/drimmel_2025/drimmel_2025_2406.09127.pdf",
+      "size_bytes": 872909,
+      "sha256": "7cb92cd896a9d4b803dfc38a5ed2b5e50f22464ceebbac29ad8ba069faafadf2"
+    },
+    "src_tar": {
+      "url": "https://arxiv.org/e-print/2406.09127",
+      "file": "data/experiment_b9/raw/drimmel_2025/drimmel_2025_2406.09127_src.tar.gz",
+      "size_bytes": 2186750,
+      "sha256": "84a5b5cfad4ca3388f8fb7310d6cf9e2754eeddb0e44e0bdbfeb9ea85c30c039"
+    },
+    "extracted_tex_files": [
+      "aa51100_24final.bbl",
+      "aa51100_24final.tex",
+      "mybib.bib"
+    ]
+  }
+}

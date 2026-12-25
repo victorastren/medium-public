@@ -1,0 +1,27 @@
+model_id,arm_label,fig22_present,overlap_span_deg,med_signed_dr_kpc,med_abs_dr_kpc,rms_dr_kpc,p95_abs_dr_kpc,max_abs_dr_kpc,orig_to_fig22_med_kpc,fig22_to_orig_med_kpc,orig_to_spiralmap_med_kpc,notes
+L06,Sagittarius-Carina (nearest: Arm 3),True,132.0,-3.5171,3.5171,4.1448,6.7573,7.2602,3.0875,5.563,,"Fig. 22 log-spiral fit vs. Levine et al. (2006), Table 1 & Eq. (1)"
+L06,Local (nearest: Arm 3),True,96.0,0.9763,0.9763,0.9959,1.2188,1.2648,1.2079,5.86,,"Fig. 22 log-spiral fit vs. Levine et al. (2006), Table 1 & Eq. (1)"
+L06,Perseus (nearest: Arm 2),True,118.0,-0.183,0.3663,0.6673,1.3878,1.7013,0.5114,1.2081,,"Fig. 22 log-spiral fit vs. Levine et al. (2006), Table 1 & Eq. (1)"
+L06,Arm 1 (absent in Fig. 22),False,0.0,,,,,,,,,Published arm absent from Gaia Figure 22.
+L06,Arm 4 (absent in Fig. 22),False,0.0,,,,,,,,,Published arm absent from Gaia Figure 22.
+HH14_HII,Norma,True,209.0,0.9049,0.9049,1.0913,1.8271,1.9604,0.9652,1.289,0.0184,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Scutum-Centaurus,True,340.0,0.2972,0.3444,0.5415,1.1152,1.5903,0.4238,0.4545,0.0217,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Sagittarius-Carina,True,294.0,-0.1037,0.1037,0.5675,1.3389,1.6653,0.1478,0.1862,0.0224,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Perseus,True,220.0,-0.6152,0.6152,0.6271,0.8662,0.8964,0.5444,0.8973,0.0226,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Outer,True,195.0,-1.1144,1.1144,1.1486,1.3844,1.4382,1.0815,1.1501,0.0232,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Outer+1 / OSC,True,75.0,-1.2137,1.2137,1.2912,1.6242,1.7308,1.3093,7.3014,0.0202,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (HII_R83)"
+HH14_HII,Local,False,0.0,,,,,,,,,Published arm absent from Gaia Figure 22.
+HH14_MULTI,Norma,True,208.0,0.6616,0.6616,0.7544,1.2007,1.2825,0.7345,0.9008,0.0183,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Scutum-Centaurus,True,340.0,-0.1548,0.1554,0.4748,1.2108,1.6309,0.1843,0.1997,0.0217,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Sagittarius-Carina,True,299.0,-0.4796,0.4796,0.802,1.5816,1.9674,0.3804,0.4635,0.0226,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Perseus,True,220.0,-0.6911,0.6911,0.7169,1.0615,1.1167,0.6237,1.0639,0.0226,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Outer,True,220.0,-0.0638,0.261,0.4407,0.9112,1.0698,0.4063,0.481,0.0236,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Outer+1 / OSC,True,125.0,-0.675,0.675,0.899,1.6068,1.7043,0.7414,1.7621,0.0174,"Fig. 22 log-spiral fit vs. Hou & Han (2014), Table 4 (MULTI_R83)"
+HH14_MULTI,Local,False,0.0,,,,,,,,0.0256,Published arm absent from Gaia Figure 22.
+S24,Perseus,True,92.0,-0.6359,0.6359,0.638,0.8445,0.8985,0.3875,6.6798,,"Fig. 22 log-spiral fit vs. Sun et al. (2024), Table 1 (M2b)"
+S24,Outer,True,166.0,-1.1907,1.1907,1.1061,1.2479,1.2752,0.6113,1.1959,,"Fig. 22 log-spiral fit vs. Sun et al. (2024), Table 1 (M2b)"
+S24,Outer+1 / OSC,True,165.0,-2.9374,2.9374,3.0572,4.0521,4.1963,3.6833,3.1277,,"Fig. 22 log-spiral fit vs. Sun et al. (2024), Table 1 (M2b)"
+D25,Scutum-Centaurus,True,90.0,0.5894,0.5894,0.586,0.6795,0.7024,0.6623,4.0699,0.0335,"Fig. 22 log-spiral fit vs. Drimmel et al. (2025), Table 2 & Eq. (5)"
+D25,Sagittarius-Carina,True,90.0,-0.0003,0.0191,0.0248,0.0445,0.0739,0.1316,6.3072,0.0388,"Fig. 22 log-spiral fit vs. Drimmel et al. (2025), Table 2 & Eq. (5)"
+D25,Local,True,90.0,0.008,0.0163,0.022,0.0412,0.0619,0.1446,5.6595,0.0356,"Fig. 22 log-spiral fit vs. Drimmel et al. (2025), Table 2 & Eq. (5)"
+D25,Perseus,True,77.0,0.0007,0.0123,0.0309,0.0404,0.1959,0.1694,9.1217,0.0491,"Fig. 22 log-spiral fit vs. Drimmel et al. (2025), Table 2 & Eq. (5)"

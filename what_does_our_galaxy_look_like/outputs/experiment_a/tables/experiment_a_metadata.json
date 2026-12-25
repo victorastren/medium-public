@@ -1,0 +1,27 @@
+{
+  "comparison_solar_radius_kpc": 8.122,
+  "x23_perseus_sagittarius_intersection": {
+    "beta_deg": 157.7641385134168,
+    "radius_kpc": 5.928537118581091,
+    "x_kpc": 2.243478297629394,
+    "y_kpc": -5.487655008695399,
+    "heliocentric_distance_kpc": 13.82095615390371,
+    "galactic_longitude_deg": 9.341838045923335,
+    "in_seg_a_fit": true,
+    "in_seg_b_fit": false,
+    "sigma_r_perseus_kpc": 0.29549788451314823,
+    "sigma_r_sagittarius_kpc": 0.732570385023319
+  },
+  "max_arc_length_rel_err": 1.2692392855881673e-07,
+  "models_loaded": {
+    "R19_fitted": 7,
+    "X23_maser": 6,
+    "X23_ob2": 5,
+    "D25_fitted": 4
+  },
+  "connections_documented": {
+    "R19": 4,
+    "X23": 5,
+    "D25": 1
+  }
+}

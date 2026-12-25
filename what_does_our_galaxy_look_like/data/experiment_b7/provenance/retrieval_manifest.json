@@ -1,0 +1,83 @@
+{
+  "generated_utc": "2026-12-24T16:53:47.666418+00:00",
+  "spiralmap_commit": "3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "spiralmap_commit_date": "2026-05-28T06:39:46Z",
+  "gaia_dr4_supplementary_check": {
+    "checked_utc": "2026-12-24T16:53:44.621351+00:00",
+    "cds_strasbourg_status": "error:HTTPError",
+    "vizier_harvard_2612_03531": "not_found",
+    "vizier_harvard_2612_03559": "not_found",
+    "official_table_d2_available": false,
+    "official_ripepi_table5_available": false
+  },
+  "raw_files": {
+    "data/experiment_b7/raw/gaia_dr4/gaia_dr4_2612.03531.pdf": {
+      "size_bytes": 20188209,
+      "sha256": "89133d469c1b2d7f1d22a74af778546e133d8c0424c7944ec651e7d456e0a7ed"
+    },
+    "data/experiment_b7/raw/gaia_dr4/gaia_dr4_2612.03531v1.html": {
+      "size_bytes": 1791339,
+      "sha256": "c6d2efc62ebac095a87a2ff685c6294d39a78753693e7237a243e1154b9e8b2a"
+    },
+    "data/experiment_b7/raw/gaia_dr4/spiralArmsNew.png": {
+      "size_bytes": 1219892,
+      "sha256": "303d6e9482fb0f6e723a07117c356ae89433d9c57d39b26ef56d8d887e1e7623"
+    },
+    "data/experiment_b7/raw/hou_han_2014/hou_han_2014_1407.7331.pdf": {
+      "size_bytes": 4664038,
+      "sha256": "e5e478fb7cb16f03d49510990f72fdef1eb719dc03dce4baab64e34ffcc87a7a"
+    },
+    "data/experiment_b7/raw/hou_han_2014/hou_han_2014_src.tar.gz": {
+      "size_bytes": 4040601,
+      "sha256": "c511f5f1b94cb66adeb1ac2c84ffbac5e5573e1698a639248049429c0fc7f406"
+    },
+    "data/experiment_b7/raw/levine_2006/levine_2006_0605728.pdf": {
+      "size_bytes": 1062390,
+      "sha256": "d9a2f61f8ba0c588f8f01070a81abf2010d21ee6ac4bda5ea1c22f5325391f89"
+    },
+    "data/experiment_b7/raw/levine_2006/levine_2006_src.tar.gz": {
+      "size_bytes": 609261,
+      "sha256": "d64df52d15b38072c1235b7310e9d2973f37f8275cfb93affad7cb23c006658d"
+    },
+    "data/experiment_b7/raw/spiralmap/ArmAttributes_dyoungW1_bw025.pkl": {
+      "size_bytes": 6571,
+      "sha256": "178a547d448483bfc1042f63a4c8c57ae5851e3e1d60ab33ae932df30296d1db"
+    },
+    "data/experiment_b7/raw/spiralmap/commit_main.json": {
+      "size_bytes": 5887,
+      "sha256": "e4ebc64ae619ed47a0b61e71fc84a2197b28722f8ff4925b299aaa23c9d682a7"
+    },
+    "data/experiment_b7/raw/spiralmap/models_.py": {
+      "size_bytes": 45809,
+      "sha256": "6ad050097be6f2aa679dbee68f9194069ef8420ef758cfcac65acb25e8232cc7"
+    },
+    "data/experiment_b7/raw/spiralmap/mytools.py": {
+      "size_bytes": 7849,
+      "sha256": "e40fffeb258355b697bdbc799e793753c9ea54a3de57aa69c8ff521912ad5c32"
+    },
+    "data/experiment_b7/raw/spiralmap/pyproject.toml": {
+      "size_bytes": 855,
+      "sha256": "0dd3c89ba6f2424685c6aa2f9c527a8918feea784a159b222dd0aacd878d7bec"
+    },
+    "data/experiment_b7/raw/spiralmap/tree_main.json": {
+      "size_bytes": 60282,
+      "sha256": "6f3fd51a2bb80757d0cea132a79b74c417f7345521ab08628689ae9588e1e79d"
+    },
+    "data/experiment_b7/raw/spiralmap/version.py": {
+      "size_bytes": 78,
+      "sha256": "1bff671c3e63f045b17637e2444f2e52b87497f15158de5602708cf708cb209c"
+    },
+    "data/experiment_b7/raw/sun_2024/sun_2024_2411.11220.pdf": {
+      "size_bytes": 14830920,
+      "sha256": "f334468f95868c967d89937d91370c52279d7c43ff7431fbccfa064a3cb868e0"
+    },
+    "data/experiment_b7/raw/sun_2024/sun_2024_2411.11220v1.html": {
+      "size_bytes": 164905,
+      "sha256": "36945bb7b15edd8179d87b563480210424e29459933866ed828fb35565adbe1c"
+    },
+    "data/experiment_b7/raw/trentin_2026/trentin_2026_2511.04269.pdf": {
+      "size_bytes": 1144786,
+      "sha256": "8781e340b62faebd9c7f490b54820b6dc643ab0479b4186c5c0d72b8141d0b90"
+    }
+  }
+}

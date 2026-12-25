@@ -1,0 +1,16 @@
+# Experiment B9 — Executive Summary
+
+- **Independent model validation:** **138/138** checks passed (`0` implementation errors in B7/B8; independent vs. existing residuals `<= 0.03 pc` for `HH14`, `S24`, `D25`).
+- **Gaia DR4 Figure 22 extraction & digitization:** Extracted directly from page 20 of `arXiv:2612.03531v1` (`1600×1091` RGB, `0.096 kpc/px`); all 22 arm curves digitized cleanly (`σ_r = 0.070–0.079 kpc`).
+- **Nature of Figure 22 discrepancies:** Within digitization precision (`σ_r = 0.070–0.079 kpc`), all 22 unconstrained digitized curves in Gaia Figure 22 are consistent with **constant-pitch logarithmic spirals** (`R² = 0.9986–0.99995`, `RMS = 0.023–0.048 kpc`) extending up to 360° from `θ = 180°` (consistent with Section 4.3.1's `r(θ) = r_0 exp((θ - φ_0) tan ψ)` description, pending availability of Gaia's plotting code), rather than the original polynomial-logarithmic (`HH14`), kinked/gapped (`S24`), or 4-arm outer-disk (`L06`) prescriptions.
+- **Scientific impact on Figure 5C (`N = 53`):** Confirmed across ALL original published & `SpiralMap` variants (`D25` −25 to −30 pc, `HH14_HII` +122 to +136 pc, `HH14_MULTI` +81 to +184 pc). Substituting the digitized Figure 22 curves reverses the point estimates for all three models — `D25` from −25 to +11 pc (95% CI still spanning zero), `HH14_HII` from +122 to −46 pc, and `HH14_MULTI` from +138 to −24 pc — reflecting the combined effect of both altered parameterization and 360° extrapolation beyond published fitting limits.
+- **Non-regression & baseline integrity:** **`429/429`** SHA-256 exact matches (`0` modified, `0` deleted), **`17/17`** B6/B7/B8 numerical benchmarks reproduced.
+
+## Claim outcomes (Section 16)
+| article_claim | outcome | required_action |
+| --- | --- | --- |
+| Our B7/B8 reconstructions accurately implement the original peer-reviewed models (L06, HH14, S24, D25 + 8 B8 models) | Confirmed | Retain existing code, figures, and numerical benchmarks (138/138 independent checks passed; B7 vs. independent < 0.03 pc). |
+| Gaia DR4 distance revisions shift Cepheids slightly farther from most published fitted arms over their respective supported domains | Confirmed | Retain existing text and figures; direction holds across all original published & SpiralMap variants. |
+| Outer-disk N=53 test (Fig. 5C): DR4 favors Drimmel (−25 pc, compatible with 0) over Hou & Han H II (+122 pc) and combined (+138 pc) | Confirmed with qualification | Retain Figure 5C and main conclusion (robust across ALL published & SpiralMap HH14 variants: +81 to +184 pc), and add one concise sentence noting that Gaia DR4 Fig. 22 displays simplified constant-pitch 360°-extrapolated curves rather than the original polynomial-logarithmic / kinked prescriptions. |
+| Reid (2019) vs. Xu (2023) common-domain benchmark (N=515): DR4 does not resolve competing global spiral-arm connectivity | Confirmed | Retain unchanged (neither model appears in Gaia Fig. 22; exact 562/593 and 419/466 pc reproduced). |
+| Origin of the +0.50 kpc outward offset of Drimmel (2025) Scutum-Centaurus in Gaia Fig. 22 (r(0)=5.26 vs. exp(1.56)=4.76 kpc) | Unresolved | Document transparently in the B9 report pending availability of Gaia's Fig. 22 plotting script; zero impact on outer-disk conclusions. |

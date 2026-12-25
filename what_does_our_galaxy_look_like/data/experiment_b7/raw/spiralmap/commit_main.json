@@ -1,0 +1,101 @@
+{
+  "sha": "3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "node_id": "C_kwDONuIictoAKDNmMGMzYWEwNWJiOTAyM2NiZWNhMWZiNTZmNDJhOGE4NTdiZjRlNjY",
+  "commit": {
+    "author": {
+      "name": "Abhay Kumar Prusty",
+      "email": "121558959+Abhaypru@users.noreply.github.com",
+      "date": "2026-05-28T06:39:46Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-05-28T06:39:46Z"
+    },
+    "message": "Add Chen 2019 model update note",
+    "tree": {
+      "sha": "ac771bfb514665cb5381f3388c5ba756a929055d",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/ac771bfb514665cb5381f3388c5ba756a929055d"
+    },
+    "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/commits/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqF+MyCRC1aQ7uu5UhlAAAQrkQAGwAuT1mgGkOPcBSkaZDTkDe\nompGRPhh6ZlWgPyQiQ9NHcflv8dazUQPO1CO8RN9m7rTLeaJMvu7jVi1HZ4XFdN4\nmPXQTkXKs1logYoMxhtmhr1fpwx+fFcN+LzTCtXtU37buJXqeczvDehbu5rqYl7a\nO32r/xcEAnlLw8CGINQrx0eBKa3+51TYZK3KAWR3LEOEtqxxMgKzHFKRN5RPvbq1\nFt0WFovhgsbLauXUkpMRwuCq28cVdxk+s7SooVRShU4YbVPtkGiGhPId9eTo7Yku\nSmhoj1PQCW2pvCptHp7nyXGzxRLrrAXI8yK57xAVRDhjiWbt5besgE6V5zInMwPr\nRRqoCiF1LdzkVoccpUtTlFvfNdyfPA8WxzNHKyZuwAB9tDcA5KFSdQpI0HEYhLPV\n6BrWSb1n96VPz4UvyHY8ZRL7TP/VQkPGGyJUie2rrq9FIMz6LZf1pKycybYQENGk\nJCdK86bJfvE9EGtN+xAEWPe7nrgjYEGMiSDAWU3VMRRHj673q4T2Cq4uonofLgRN\nOxL5+R7/cZKRj9OcIwBRTEA8l/jIhsUZwZGT/Sz6LH26kClyHiG1Q5GDfwwfUzmJ\nBfG5EHZf+DhhKhIpUfHUEw5wrEonaELP/pbM2gqwDPpcgKlLDFr+zGwlDojH5jow\nzU2zLFCkPlgahd9Jz/Ub\n=b/uZ\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree ac771bfb514665cb5381f3388c5ba756a929055d\nparent d510da59175c10819694effdbd7745576b3044fc\nauthor Abhay Kumar Prusty <121558959+Abhaypru@users.noreply.github.com> 1779950386 +0530\ncommitter GitHub <noreply@github.com> 1779950386 +0530\n\nAdd Chen 2019 model update note",
+      "verified_at": "2026-05-28T06:39:47Z"
+    }
+  },
+  "url": "https://api.github.com/repos/Abhaypru/SpiralMap/commits/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "html_url": "https://github.com/Abhaypru/SpiralMap/commit/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "comments_url": "https://api.github.com/repos/Abhaypru/SpiralMap/commits/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/comments",
+  "author": {
+    "login": "Abhaypru",
+    "id": 121558959,
+    "node_id": "U_kgDOBz7Xrw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/121558959?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Abhaypru",
+    "html_url": "https://github.com/Abhaypru",
+    "followers_url": "https://api.github.com/users/Abhaypru/followers",
+    "following_url": "https://api.github.com/users/Abhaypru/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Abhaypru/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Abhaypru/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Abhaypru/subscriptions",
+    "organizations_url": "https://api.github.com/users/Abhaypru/orgs",
+    "repos_url": "https://api.github.com/users/Abhaypru/repos",
+    "events_url": "https://api.github.com/users/Abhaypru/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Abhaypru/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "d510da59175c10819694effdbd7745576b3044fc",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/commits/d510da59175c10819694effdbd7745576b3044fc",
+      "html_url": "https://github.com/Abhaypru/SpiralMap/commit/d510da59175c10819694effdbd7745576b3044fc"
+    }
+  ],
+  "stats": {
+    "total": 3,
+    "additions": 2,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "cc04804836c49137319b7190a095cacbafab7131",
+      "filename": "src/SpiralMap/models_.py",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "changes": 3,
+      "blob_url": "https://github.com/Abhaypru/SpiralMap/blob/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src%2FSpiralMap%2Fmodels_.py",
+      "raw_url": "https://github.com/Abhaypru/SpiralMap/raw/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66/src%2FSpiralMap%2Fmodels_.py",
+      "contents_url": "https://api.github.com/repos/Abhaypru/SpiralMap/contents/src%2FSpiralMap%2Fmodels_.py?ref=3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+      "patch": "@@ -6,7 +6,8 @@\n \t\t\t# 1) Missing Local arm (logarithmic) added to Hou-Han 2014 model.\n \t\t\t# 2) Vallee 1995 model included. \n \t\t\t# 3) added Dependencies\n-\t\t\t\n+# May 2026: #1) Chen 2019 moded added.\n+\n #######################################################################\n \n "
+    }
+  ]
+}

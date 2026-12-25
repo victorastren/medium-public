@@ -1,0 +1,39 @@
+{
+  "experiment": "B9",
+  "timestamp_utc": "2026-12-25T05:57:32.159143+00:00",
+  "independent_validation_passed": 138,
+  "independent_validation_total": 138,
+  "b6_b7_b8_benchmarks_passed": 17,
+  "b6_b7_b8_benchmarks_total": 17,
+  "baseline_sha256": {
+    "manifest_git_head": "92ea5ff40fff04852593e99c3e322122c686e26e",
+    "checked": 429,
+    "verified_ok": 429,
+    "missing": [],
+    "mismatches": []
+  },
+  "processed_files": [
+    "fig22_digitization_uncertainties.csv",
+    "fig22_digitized_curves.csv",
+    "independent_model_geometry.csv",
+    "independent_model_parameters.csv",
+    "model_domain_comparison.csv"
+  ],
+  "tables_written": [
+    "b7_benchmark_comparison.csv",
+    "b8_benchmark_comparison.csv",
+    "bootstrap_sensitivity.csv",
+    "common_domain_sensitivity.csv",
+    "discrepancy_classification.csv",
+    "geometry_comparison.csv",
+    "model_parameter_validation.csv",
+    "outer_disk_sensitivity.csv",
+    "pitch_angle_comparison.csv"
+  ],
+  "figures_written": [
+    "fig_b9_01_gaia_fig22_geometry_comparison.png",
+    "fig_b9_02_radial_pitch_discrepancies.png",
+    "fig_b9_03_fitting_domain_comparison.png",
+    "fig_b9_04_model_geometry_sensitivity.png"
+  ]
+}

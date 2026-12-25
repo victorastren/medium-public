@@ -1,0 +1,23 @@
+ID,Age,Q,dist_kpc,is_disk_valid,is_quality_q5,exclusion_reason_from_s25_983
+V440_Per,88,5.118,0.811,True,False,Q=5.12>=5
+bet_Dor,75,10.88,0.174,True,False,Q=10.88>=5
+zet_Gem,74,9.335,0.166,True,False,Q=9.34>=5
+OGLE-GD-CEP-1628,59,3.487,52.208,False,True,d=52.2>25kpc
+OGLE-GD-CEP-0812,86,27.785,23.995,True,False,Q=27.79>=5
+OGLE-GD-CEP-0962,99,8.792,14.22,True,False,Q=8.79>=5
+OGLE-GD-CEP-1755,14,1.6,180.882,False,True,d=180.9>25kpc
+OGLE-GD-CEP-1760,90,0.614,25.775,False,True,d=25.8>25kpc
+J164251.04-383808.3,87,31.124,10.739,True,False,Q=31.12>=5
+OGLE-BLG-CEP-188,99,12.032,38.459,False,False,d=38.5>25kpc; Q=12.03>=5
+X_Sgr,90,7.703,0.218,True,False,Q=7.70>=5
+Y_Oph,54,11.441,0.394,True,False,Q=11.44>=5
+D19-1169,79,,13.282,True,False,Q=NaN
+OGLE-BLG-CEP-135,90,8.167,20.288,True,False,Q=8.17>=5
+W_Sgr,86,5.454,0.276,True,False,Q=5.45>=5
+OGLE-BLG-CEP-099,74,0.336,34.941,False,True,d=34.9>25kpc
+OGLE-GD-CEP-1224,77,6.69,7.495,True,False,Q=6.69>=5
+J191216.29+121643.2,60,5.716,16.752,True,False,Q=5.72>=5
+OGLE-GD-CEP-1524,58,5.35,5.529,True,False,Q=5.35>=5
+J194146.38+253119.3,42,6.296,13.193,True,False,Q=6.30>=5
+V412_Vul,97,5.043,6.903,True,False,Q=5.04>=5
+V18,59,5.766,8.698,True,False,Q=5.77>=5

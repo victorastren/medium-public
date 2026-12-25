@@ -1,0 +1,1569 @@
+{
+  "sha": "3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/3f0c3aa05bb9023cbeca1fb56f42a8a857bf4e66",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f073724d92874c1b70813635045841301c44681",
+      "size": 8196,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/1f073724d92874c1b70813635045841301c44681"
+    },
+    {
+      "path": ".README.md.swp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed531485a9dc983205a510396a62b2c266f1199d",
+      "size": 12288,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ed531485a9dc983205a510396a62b2c266f1199d"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b801aae9c1246c2c4fcd659b184abce3a900e8e",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/5b801aae9c1246c2c4fcd659b184abce3a900e8e"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "19d46d384ae060cca3d539de2be592547131893f",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/19d46d384ae060cca3d539de2be592547131893f"
+    },
+    {
+      "path": ".github/workflows/JOSS_paper.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f958d539b1b27178bd876847256d6608dfa593b9",
+      "size": 746,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f958d539b1b27178bd876847256d6608dfa593b9"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+      "size": 10,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf"
+    },
+    {
+      "path": ".ipynb_checkpoints",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a243613bd1b8ad3c37e6266e23d39ee4b81656e3",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/a243613bd1b8ad3c37e6266e23d39ee4b81656e3"
+    },
+    {
+      "path": ".ipynb_checkpoints/demo-checkpoint.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70a965cdb78e1b8a4ad84242b8e22331bbed4f43",
+      "size": 1465083,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/70a965cdb78e1b8a4ad84242b8e22331bbed4f43"
+    },
+    {
+      "path": ".ipynb_checkpoints/demo_spiralmap-checkpoint.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "740b43559ae86e748de3683e0ed88b42d4dd1e58",
+      "size": 1001657,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/740b43559ae86e748de3683e0ed88b42d4dd1e58"
+    },
+    {
+      "path": ".ipynb_checkpoints/dtools-checkpoint.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a672a09880789d3767859b5d0d064c6155dc803",
+      "size": 1327,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3a672a09880789d3767859b5d0d064c6155dc803"
+    },
+    {
+      "path": ".ipynb_checkpoints/plotspirals_demo-checkpoint.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e65da979ef6840f0c9ada4fdc760d438a19844f7",
+      "size": 314796,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/e65da979ef6840f0c9ada4fdc760d438a19844f7"
+    },
+    {
+      "path": ".ipynb_checkpoints/test-checkpoint.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ab90c5f705209a75d7aead2be93affe03c2e75b",
+      "size": 2887,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8ab90c5f705209a75d7aead2be93affe03c2e75b"
+    },
+    {
+      "path": ".readthedocs.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec32d52c15def255add813e845c22500b30e801d",
+      "size": 321,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ec32d52c15def255add813e845c22500b30e801d"
+    },
+    {
+      "path": "LICENSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d240cab501dc816a30b96a4533b06314066eaba7",
+      "size": 1076,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d240cab501dc816a30b96a4533b06314066eaba7"
+    },
+    {
+      "path": "Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0c3cbf1020d5c292abdedf27627c6abe25e2293",
+      "size": 638,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d0c3cbf1020d5c292abdedf27627c6abe25e2293"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b851cc590997a62dde75f1e0f8f5f6c5d3a480f",
+      "size": 1693,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9b851cc590997a62dde75f1e0f8f5f6c5d3a480f"
+    },
+    {
+      "path": "demo_spiralmap.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "740b43559ae86e748de3683e0ed88b42d4dd1e58",
+      "size": 1001657,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/740b43559ae86e748de3683e0ed88b42d4dd1e58"
+    },
+    {
+      "path": "dist",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42b476062508277daba9c282651c9e826af550f3",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/42b476062508277daba9c282651c9e826af550f3"
+    },
+    {
+      "path": "dist/spiralmap-0.27-py3-none-any.whl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4eaec38bcc6bd6d0086bbbaf94b2d996b25bdcc9",
+      "size": 1123120,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4eaec38bcc6bd6d0086bbbaf94b2d996b25bdcc9"
+    },
+    {
+      "path": "dist/spiralmap-0.27.tar.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5dd87767a3c0fd21be327db1f2276de24367149",
+      "size": 14029687,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f5dd87767a3c0fd21be327db1f2276de24367149"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fd0e680dbfa0dbd8873ff47e541aff9a612c37a",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/6fd0e680dbfa0dbd8873ff47e541aff9a612c37a"
+    },
+    {
+      "path": "docs/Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0c3cbf1020d5c292abdedf27627c6abe25e2293",
+      "size": 638,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d0c3cbf1020d5c292abdedf27627c6abe25e2293"
+    },
+    {
+      "path": "docs/doctrees",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "593676cfb01fd7592522b68bccb5765561d7c511",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/593676cfb01fd7592522b68bccb5765561d7c511"
+    },
+    {
+      "path": "docs/doctrees/api.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a9f37d0a84881701a2b2f610c9abd97fd22cbe0",
+      "size": 3573,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/6a9f37d0a84881701a2b2f610c9abd97fd22cbe0"
+    },
+    {
+      "path": "docs/doctrees/citation.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eff40a107965175b1ae9d1613ceebd7ac92cfa45",
+      "size": 31513,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/eff40a107965175b1ae9d1613ceebd7ac92cfa45"
+    },
+    {
+      "path": "docs/doctrees/environment.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6758143b7c4fb46adf926f2356833a638a9b76f",
+      "size": 115154,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f6758143b7c4fb46adf926f2356833a638a9b76f"
+    },
+    {
+      "path": "docs/doctrees/index.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd1de96f089beab7e9c0de3918dc34ef7878ab0a",
+      "size": 9955,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/cd1de96f089beab7e9c0de3918dc34ef7878ab0a"
+    },
+    {
+      "path": "docs/doctrees/install.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76360e9dc31c467f3f43ee626d8883135d3f5685",
+      "size": 5134,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/76360e9dc31c467f3f43ee626d8883135d3f5685"
+    },
+    {
+      "path": "docs/doctrees/models_available.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f04031227b564d47cd90bcb47c8701ce19f0ac9",
+      "size": 33851,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/2f04031227b564d47cd90bcb47c8701ce19f0ac9"
+    },
+    {
+      "path": "docs/doctrees/modules.doctree",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88238c55005a05de2c9e591211e7d5ac6bde1d15",
+      "size": 2738,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/88238c55005a05de2c9e591211e7d5ac6bde1d15"
+    },
+    {
+      "path": "docs/html",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f7e63c68c17d039cc54ddb555980f90db757ffac",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/f7e63c68c17d039cc54ddb555980f90db757ffac"
+    },
+    {
+      "path": "docs/html/.buildinfo",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9651d6fa6f3315daba3bb5257cff477907d215f8",
+      "size": 230,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9651d6fa6f3315daba3bb5257cff477907d215f8"
+    },
+    {
+      "path": "docs/html/_images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "847ac7b310965fcfa15effb9667f251911ffd4f5",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/847ac7b310965fcfa15effb9667f251911ffd4f5"
+    },
+    {
+      "path": "docs/html/_images/movie_.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c4624625d91b7c44bee9f04d165ec4b418699d4",
+      "size": 190718,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9c4624625d91b7c44bee9f04d165ec4b418699d4"
+    },
+    {
+      "path": "docs/html/_sources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "74918cefc8aef5968a68877bdd8c901eafae4fec",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/74918cefc8aef5968a68877bdd8c901eafae4fec"
+    },
+    {
+      "path": "docs/html/_sources/api.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9737b0c92e832a65366aa5f55c3dc24e46d4a402",
+      "size": 90,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9737b0c92e832a65366aa5f55c3dc24e46d4a402"
+    },
+    {
+      "path": "docs/html/_sources/citation.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6faa4a7fc37bd1a8c8d2490525dc8566163ddd3e",
+      "size": 14038,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/6faa4a7fc37bd1a8c8d2490525dc8566163ddd3e"
+    },
+    {
+      "path": "docs/html/_sources/index.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "095ce7c5148bdc5fa565e8507a5cb087c9187349",
+      "size": 1778,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/095ce7c5148bdc5fa565e8507a5cb087c9187349"
+    },
+    {
+      "path": "docs/html/_sources/install.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f37095d52568609ad68c9cc22d80442e2d03bcc",
+      "size": 682,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5f37095d52568609ad68c9cc22d80442e2d03bcc"
+    },
+    {
+      "path": "docs/html/_sources/models_available.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae6c0857c269828b8ddf3d58ab77d36523403cd6",
+      "size": 4489,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ae6c0857c269828b8ddf3d58ab77d36523403cd6"
+    },
+    {
+      "path": "docs/html/_sources/modules.rst.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06e1b964bc248c90a8b7f719878faaa564fe3107",
+      "size": 51,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/06e1b964bc248c90a8b7f719878faaa564fe3107"
+    },
+    {
+      "path": "docs/html/_static",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d269f35b4b872212100b798b1e4a0f62ca4419cd",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/d269f35b4b872212100b798b1e4a0f62ca4419cd"
+    },
+    {
+      "path": "docs/html/_static/_sphinx_javascript_frameworks_compat.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81415803ec2750c82251e896e7eb7b0ac842dac1",
+      "size": 4289,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/81415803ec2750c82251e896e7eb7b0ac842dac1"
+    },
+    {
+      "path": "docs/html/_static/basic.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f316efcb47bde67762d472130ad86676339ffa7e",
+      "size": 15094,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f316efcb47bde67762d472130ad86676339ffa7e"
+    },
+    {
+      "path": "docs/html/_static/css",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ffe2941210d1e0ac26ebf05b95d70e98c12cccd",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/7ffe2941210d1e0ac26ebf05b95d70e98c12cccd"
+    },
+    {
+      "path": "docs/html/_static/css/badge_only.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ba55b965c28e433df7265a52ac63082f6222d6",
+      "size": 3329,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/88ba55b965c28e433df7265a52ac63082f6222d6"
+    },
+    {
+      "path": "docs/html/_static/css/fonts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e35b5dbdc5ff85c65a4baa95b49505bb5af33f29",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/e35b5dbdc5ff85c65a4baa95b49505bb5af33f29"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/Roboto-Slab-Bold.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cb60000181dbd348963953ac8ac54afb46c63d5",
+      "size": 87624,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/6cb60000181dbd348963953ac8ac54afb46c63d5"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/Roboto-Slab-Bold.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7059e23142aae3d8bad6067fc734a6cffec779c9",
+      "size": 67312,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/7059e23142aae3d8bad6067fc734a6cffec779c9"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/Roboto-Slab-Regular.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f815f63f99da80ad2be69e4021023ec2981eaea0",
+      "size": 86288,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f815f63f99da80ad2be69e4021023ec2981eaea0"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/Roboto-Slab-Regular.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2c76e5bda18a9842e24cd60d8787257da215ca7",
+      "size": 66444,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f2c76e5bda18a9842e24cd60d8787257da215ca7"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/fontawesome-webfont.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9f60ca953f93e35eab4108bd414bc02ddcf3928",
+      "size": 165742,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/e9f60ca953f93e35eab4108bd414bc02ddcf3928"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/fontawesome-webfont.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "855c845e538b65548118279537a04eab2ec6ef0d",
+      "size": 444379,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/855c845e538b65548118279537a04eab2ec6ef0d"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/fontawesome-webfont.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35acda2fa1196aad98c2adf4378a7611dd713aa3",
+      "size": 165548,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/35acda2fa1196aad98c2adf4378a7611dd713aa3"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/fontawesome-webfont.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "400014a4b06eee3d0c0d54402a47ab2601b2862b",
+      "size": 98024,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/400014a4b06eee3d0c0d54402a47ab2601b2862b"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/fontawesome-webfont.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d13fc60404b91e398a37200c4a77b645cfd9586",
+      "size": 77160,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4d13fc60404b91e398a37200c4a77b645cfd9586"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-bold-italic.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ad05b9ff413055b4d4e89dd3eec1c193fa20c6",
+      "size": 323344,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/88ad05b9ff413055b4d4e89dd3eec1c193fa20c6"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-bold-italic.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4e3d804b57b625b16a36d767bfca6bbf63d414e",
+      "size": 193308,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c4e3d804b57b625b16a36d767bfca6bbf63d414e"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-bold.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6dff51f063cc732fdb5fe786a8966de85f4ebec",
+      "size": 309728,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c6dff51f063cc732fdb5fe786a8966de85f4ebec"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-bold.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb195043cfc07fa52741c6144d7378b5ba8be4c5",
+      "size": 184912,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bb195043cfc07fa52741c6144d7378b5ba8be4c5"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-normal-italic.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76114bc03362242c3325ecda6ce6d02bb737880f",
+      "size": 328412,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/76114bc03362242c3325ecda6ce6d02bb737880f"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-normal-italic.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3404f37e2e312757841abe20343588a7740768ca",
+      "size": 195704,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3404f37e2e312757841abe20343588a7740768ca"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-normal.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae1307ff5f4c48678621c240f8972d5a6e20b22c",
+      "size": 309192,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ae1307ff5f4c48678621c240f8972d5a6e20b22c"
+    },
+    {
+      "path": "docs/html/_static/css/fonts/lato-normal.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bf9843328a6359b6bd06e50010319c63da0d717",
+      "size": 182708,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3bf9843328a6359b6bd06e50010319c63da0d717"
+    },
+    {
+      "path": "docs/html/_static/css/theme.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f14f106460e91457f7e02be2504bb5cfd79ba89",
+      "size": 137260,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/0f14f106460e91457f7e02be2504bb5cfd79ba89"
+    },
+    {
+      "path": "docs/html/_static/doctools.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d67807d17d27b16d4ac115dc383523157635f93",
+      "size": 4472,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4d67807d17d27b16d4ac115dc383523157635f93"
+    },
+    {
+      "path": "docs/html/_static/documentation_options.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbf822022bf587e7c51242d7263a0be148178d90",
+      "size": 325,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bbf822022bf587e7c51242d7263a0be148178d90"
+    },
+    {
+      "path": "docs/html/_static/file.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a858a410e4faa62ce324d814e4b816fff83a6fb3",
+      "size": 286,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/a858a410e4faa62ce324d814e4b816fff83a6fb3"
+    },
+    {
+      "path": "docs/html/_static/fonts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "05bcc1a082a4e4f565f02bc62d72eed280ec943c",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/05bcc1a082a4e4f565f02bc62d72eed280ec943c"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "321efb874557a51d30764e9f1a792f1e1b2a3cce",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/321efb874557a51d30764e9f1a792f1e1b2a3cce"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bold.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3361183a419c188282a8545eaa8d8e298b8ffaab",
+      "size": 256056,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3361183a419c188282a8545eaa8d8e298b8ffaab"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bold.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29f691d5ed0c2d3d224423bb0288e6bd59292511",
+      "size": 600856,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/29f691d5ed0c2d3d224423bb0288e6bd59292511"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bold.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6dff51f063cc732fdb5fe786a8966de85f4ebec",
+      "size": 309728,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c6dff51f063cc732fdb5fe786a8966de85f4ebec"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bold.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb195043cfc07fa52741c6144d7378b5ba8be4c5",
+      "size": 184912,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bb195043cfc07fa52741c6144d7378b5ba8be4c5"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bolditalic.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d4154936b42522fac84900c689a901ac12875c0",
+      "size": 266158,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3d4154936b42522fac84900c689a901ac12875c0"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bolditalic.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f402040b3e5360b90f3a12ca2afab2cd7244e16f",
+      "size": 622572,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f402040b3e5360b90f3a12ca2afab2cd7244e16f"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bolditalic.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ad05b9ff413055b4d4e89dd3eec1c193fa20c6",
+      "size": 323344,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/88ad05b9ff413055b4d4e89dd3eec1c193fa20c6"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-bolditalic.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4e3d804b57b625b16a36d767bfca6bbf63d414e",
+      "size": 193308,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c4e3d804b57b625b16a36d767bfca6bbf63d414e"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-italic.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f826421a1d97b09797fad3d781a666a39eb45c9",
+      "size": 268604,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3f826421a1d97b09797fad3d781a666a39eb45c9"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-italic.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4bfc9b24aa993977662352c881c6e42f99f77e0",
+      "size": 639388,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/b4bfc9b24aa993977662352c881c6e42f99f77e0"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-italic.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76114bc03362242c3325ecda6ce6d02bb737880f",
+      "size": 328412,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/76114bc03362242c3325ecda6ce6d02bb737880f"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-italic.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3404f37e2e312757841abe20343588a7740768ca",
+      "size": 195704,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3404f37e2e312757841abe20343588a7740768ca"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-regular.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11e3f2a5f0f9b8c7ef6affae8c543d20f7c112be",
+      "size": 253461,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/11e3f2a5f0f9b8c7ef6affae8c543d20f7c112be"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-regular.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74decd9ebb8d805201934266b3bda6a9d5831024",
+      "size": 607720,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/74decd9ebb8d805201934266b3bda6a9d5831024"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-regular.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae1307ff5f4c48678621c240f8972d5a6e20b22c",
+      "size": 309192,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ae1307ff5f4c48678621c240f8972d5a6e20b22c"
+    },
+    {
+      "path": "docs/html/_static/fonts/Lato/lato-regular.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bf9843328a6359b6bd06e50010319c63da0d717",
+      "size": 182708,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3bf9843328a6359b6bd06e50010319c63da0d717"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2966ec8b9d56fc6610aa86119f43e8be7b54cf47",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/2966ec8b9d56fc6610aa86119f43e8be7b54cf47"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-bold.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79dc8efed3447d6588baa2bb74122d56f3500038",
+      "size": 79520,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/79dc8efed3447d6588baa2bb74122d56f3500038"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-bold.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df5d1df2730433013f41bf2698cbe249b075aa02",
+      "size": 170616,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/df5d1df2730433013f41bf2698cbe249b075aa02"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-bold.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cb60000181dbd348963953ac8ac54afb46c63d5",
+      "size": 87624,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/6cb60000181dbd348963953ac8ac54afb46c63d5"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-bold.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7059e23142aae3d8bad6067fc734a6cffec779c9",
+      "size": 67312,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/7059e23142aae3d8bad6067fc734a6cffec779c9"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-regular.eot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f7ca78a1eb34f0f98feb07ab1231d077b248940",
+      "size": 78331,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/2f7ca78a1eb34f0f98feb07ab1231d077b248940"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-regular.ttf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb52a7907362cc3392eb74892883f5d9e260b638",
+      "size": 169064,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/eb52a7907362cc3392eb74892883f5d9e260b638"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-regular.woff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f815f63f99da80ad2be69e4021023ec2981eaea0",
+      "size": 86288,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f815f63f99da80ad2be69e4021023ec2981eaea0"
+    },
+    {
+      "path": "docs/html/_static/fonts/RobotoSlab/roboto-slab-v7-regular.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2c76e5bda18a9842e24cd60d8787257da215ca7",
+      "size": 66444,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f2c76e5bda18a9842e24cd60d8787257da215ca7"
+    },
+    {
+      "path": "docs/html/_static/jquery.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4c6022f2982e8dae64cebd6b9a2b59f2547faad",
+      "size": 89501,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c4c6022f2982e8dae64cebd6b9a2b59f2547faad"
+    },
+    {
+      "path": "docs/html/_static/js",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c776fd2febd8077dda15959aa3591ef90537f76e",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/c776fd2febd8077dda15959aa3591ef90537f76e"
+    },
+    {
+      "path": "docs/html/_static/js/badge_only.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "526d7234b6538603393d419ae2330b3fd6e57ee8",
+      "size": 934,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/526d7234b6538603393d419ae2330b3fd6e57ee8"
+    },
+    {
+      "path": "docs/html/_static/js/theme.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fddb6ee4a60f30b4a4c4b3ad1f1604043f77981",
+      "size": 5023,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/1fddb6ee4a60f30b4a4c4b3ad1f1604043f77981"
+    },
+    {
+      "path": "docs/html/_static/js/versions.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4958195e070574bfa1228ef55ac367c542baabd4",
+      "size": 6978,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4958195e070574bfa1228ef55ac367c542baabd4"
+    },
+    {
+      "path": "docs/html/_static/language_data.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "367b8ed81b4e411bee6f81208dba76fbe37e0e15",
+      "size": 4758,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/367b8ed81b4e411bee6f81208dba76fbe37e0e15"
+    },
+    {
+      "path": "docs/html/_static/minus.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d96755fdaf8bb2214971e0db9c1fd3077d7c419d",
+      "size": 90,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d96755fdaf8bb2214971e0db9c1fd3077d7c419d"
+    },
+    {
+      "path": "docs/html/_static/plus.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7107cec93a979b9a5f64843235a16651d563ce2d",
+      "size": 90,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/7107cec93a979b9a5f64843235a16651d563ce2d"
+    },
+    {
+      "path": "docs/html/_static/pygments.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08bec689d3306e6c13d1973f61a01bee9a307e87",
+      "size": 4819,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/08bec689d3306e6c13d1973f61a01bee9a307e87"
+    },
+    {
+      "path": "docs/html/_static/searchtools.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92da3f8b22cf5aab480b06cdb4e380a156152b5a",
+      "size": 20731,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/92da3f8b22cf5aab480b06cdb4e380a156152b5a"
+    },
+    {
+      "path": "docs/html/_static/sphinx_highlight.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a96c69a1942318413af68fd459122b56edd8d69",
+      "size": 5123,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8a96c69a1942318413af68fd459122b56edd8d69"
+    },
+    {
+      "path": "docs/html/api.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c778bc7c0fcb71f46c7a8d75c2dedaf68a4b9197",
+      "size": 4776,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/c778bc7c0fcb71f46c7a8d75c2dedaf68a4b9197"
+    },
+    {
+      "path": "docs/html/citation.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a5e3a93c7883ab94a3c38405fd9efcdb91e6867",
+      "size": 36753,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/2a5e3a93c7883ab94a3c38405fd9efcdb91e6867"
+    },
+    {
+      "path": "docs/html/genindex.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8654cbebd6d57ac51f07b10f176b8e12d98a6db8",
+      "size": 3737,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8654cbebd6d57ac51f07b10f176b8e12d98a6db8"
+    },
+    {
+      "path": "docs/html/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11383bea6e986b0ec79514b06583ec81ebfbb76b",
+      "size": 8432,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/11383bea6e986b0ec79514b06583ec81ebfbb76b"
+    },
+    {
+      "path": "docs/html/install.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6e681fb02a789bb84d7f22e43572f15bcb1635",
+      "size": 5973,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4b6e681fb02a789bb84d7f22e43572f15bcb1635"
+    },
+    {
+      "path": "docs/html/models_available.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17a4433ed408059a2c5b3a3e42a078073112bd3d",
+      "size": 11785,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/17a4433ed408059a2c5b3a3e42a078073112bd3d"
+    },
+    {
+      "path": "docs/html/modules.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8379125de6ff47c6b8c7de4486d9ffeff7a85a9d",
+      "size": 4037,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8379125de6ff47c6b8c7de4486d9ffeff7a85a9d"
+    },
+    {
+      "path": "docs/html/objects.inv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6d4112432f677afc33f47ea9beb02d36075c0e5",
+      "size": 345,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/b6d4112432f677afc33f47ea9beb02d36075c0e5"
+    },
+    {
+      "path": "docs/html/search.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a065641b32d8ef4fe5bc5bb2c5e670ff2e36ccce",
+      "size": 4134,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/a065641b32d8ef4fe5bc5bb2c5e670ff2e36ccce"
+    },
+    {
+      "path": "docs/html/searchindex.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65344d7602b85504ad787bbbfa966439bd90bca6",
+      "size": 14795,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/65344d7602b85504ad787bbbfa966439bd90bca6"
+    },
+    {
+      "path": "docs/make.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "747ffb7b3033659bdd2d1e6eae41ecb00358a45e",
+      "size": 804,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/747ffb7b3033659bdd2d1e6eae41ecb00358a45e"
+    },
+    {
+      "path": "docs/source",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f4c2a1183296a0b6323b170e728feabb2f207c7b",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/f4c2a1183296a0b6323b170e728feabb2f207c7b"
+    },
+    {
+      "path": "docs/source/api.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d51f6cd87fd114fdeb76ee9b7a9da9e487ceaf7",
+      "size": 63,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9d51f6cd87fd114fdeb76ee9b7a9da9e487ceaf7"
+    },
+    {
+      "path": "docs/source/citation.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3527644d469bfa2721d15610f2eb1dc0eb7bc84b",
+      "size": 14800,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3527644d469bfa2721d15610f2eb1dc0eb7bc84b"
+    },
+    {
+      "path": "docs/source/conf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64fbae76872c96004b7bd49987f25264e7dbce7d",
+      "size": 1640,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/64fbae76872c96004b7bd49987f25264e7dbce7d"
+    },
+    {
+      "path": "docs/source/index.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "928ab400ccaf7d28810976deefd5ea59f6b5c281",
+      "size": 1771,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/928ab400ccaf7d28810976deefd5ea59f6b5c281"
+    },
+    {
+      "path": "docs/source/install.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a2f92bdbe422a2f5530268662f4bb1fed5649f",
+      "size": 677,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/e8a2f92bdbe422a2f5530268662f4bb1fed5649f"
+    },
+    {
+      "path": "docs/source/models_available.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "156c81f6b27eeb171607a0df5c82656b66835e2c",
+      "size": 5047,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/156c81f6b27eeb171607a0df5c82656b66835e2c"
+    },
+    {
+      "path": "docs/source/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b186715e15c2dad7e7f7dd8ddbcb6db72e7926c",
+      "size": 177,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8b186715e15c2dad7e7f7dd8ddbcb6db72e7926c"
+    },
+    {
+      "path": "make.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "747ffb7b3033659bdd2d1e6eae41ecb00358a45e",
+      "size": 804,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/747ffb7b3033659bdd2d1e6eae41ecb00358a45e"
+    },
+    {
+      "path": "paper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "54348dad87e40a43d2ddbc79e2e77f096492ef66",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/54348dad87e40a43d2ddbc79e2e77f096492ef66"
+    },
+    {
+      "path": "paper/figures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8db4112ca87def30dd715263be6a5ca8959140b4",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/8db4112ca87def30dd715263be6a5ca8959140b4"
+    },
+    {
+      "path": "paper/figures/all_arms_single_model.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa216c8faa3fc970472ce8b3690d59d26b913ea2",
+      "size": 212021,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/fa216c8faa3fc970472ce8b3690d59d26b913ea2"
+    },
+    {
+      "path": "paper/figures/multiple_models_cartesian.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dc719725e3e5fe74a65549429872d95a03e4d7e",
+      "size": 485163,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8dc719725e3e5fe74a65549429872d95a03e4d7e"
+    },
+    {
+      "path": "paper/figures/multiple_models_polar.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2e1446643fd81256e88f73db5970a17403ef807",
+      "size": 411028,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d2e1446643fd81256e88f73db5970a17403ef807"
+    },
+    {
+      "path": "paper/figures/residuals_polar_0.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "500666b030380966ab151e4e8fc7917cfd113459",
+      "size": 166506,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/500666b030380966ab151e4e8fc7917cfd113459"
+    },
+    {
+      "path": "paper/figures/residuals_polar_3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "657728afc958a136b053590626c11596e92da488",
+      "size": 224780,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/657728afc958a136b053590626c11596e92da488"
+    },
+    {
+      "path": "paper/figures/single_arm_single_model.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fcc9251ea16cbc08ff787d5abb64fcc5b3368d1",
+      "size": 138446,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9fcc9251ea16cbc08ff787d5abb64fcc5b3368d1"
+    },
+    {
+      "path": "paper/figures/single_model_polar.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80c425d2af857b41fb5e24d1292c63c7a798ed85",
+      "size": 385811,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/80c425d2af857b41fb5e24d1292c63c7a798ed85"
+    },
+    {
+      "path": "paper/paper.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bb0f0d2a1f4b812c79bf9d3d4f09849204b72ad",
+      "size": 18146,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5bb0f0d2a1f4b812c79bf9d3d4f09849204b72ad"
+    },
+    {
+      "path": "paper/paper.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb027f3d0415b906df27f212764d487de2726868",
+      "size": 10112,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bb027f3d0415b906df27f212764d487de2726868"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "248f2d8e41905d9b36be62f8fe57261f7098f6e9",
+      "size": 855,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/248f2d8e41905d9b36be62f8fe57261f7098f6e9"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a25f7d7408582ed0145c8186479cf25ec4e0adf",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/7a25f7d7408582ed0145c8186479cf25ec4e0adf"
+    },
+    {
+      "path": "src/SpiralMap",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "75f9b814bb37317f02d3bd28963d02d658c77003",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/75f9b814bb37317f02d3bd28963d02d658c77003"
+    },
+    {
+      "path": "src/SpiralMap/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdfbcd2c613cde6da9f7b05b1e0b754e7e6324b5",
+      "size": 100,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bdfbcd2c613cde6da9f7b05b1e0b754e7e6324b5"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f5ba8c0244c05457a896cff8b79ff9b5a59da46",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/0f5ba8c0244c05457a896cff8b79ff9b5a59da46"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/__init__.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35f9b8c4ddcc5485685a46cea144a16640882d1e",
+      "size": 296,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/35f9b8c4ddcc5485685a46cea144a16640882d1e"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/__init__.cpython-313.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0aecf0f8b2005e4e555e5616080fa5565d2d1f5",
+      "size": 299,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/b0aecf0f8b2005e4e555e5616080fa5565d2d1f5"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/models_.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4028917d7c52b12d1c60547ea0af02d7e9a8d90b",
+      "size": 54983,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4028917d7c52b12d1c60547ea0af02d7e9a8d90b"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/models_.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "343a1862b9584382c046f627b2af0a5fc5c61664",
+      "size": 32934,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/343a1862b9584382c046f627b2af0a5fc5c61664"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/mytools.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6d42611601f7add63bbb8dd04cc34f0c8542796",
+      "size": 13548,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f6d42611601f7add63bbb8dd04cc34f0c8542796"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/mytools.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f4923135cc32fc5de2e42538929d85fb7d669a8",
+      "size": 7807,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8f4923135cc32fc5de2e42538929d85fb7d669a8"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/version.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6621c33878a9b23d4eecb5bf38d562c2cf2f326",
+      "size": 329,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/a6621c33878a9b23d4eecb5bf38d562c2cf2f326"
+    },
+    {
+      "path": "src/SpiralMap/__pycache__/version.cpython-313.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a620512ff039c283c7880e8ef46a3e37e3c244a8",
+      "size": 332,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/a620512ff039c283c7880e8ef46a3e37e3c244a8"
+    },
+    {
+      "path": "src/SpiralMap/datafiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0004abace8230818116c180dcb46d7c9777a04d0",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/0004abace8230818116c180dcb46d7c9777a04d0"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel2024_cepheids",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "30d3b8a57a1fb3992059864630a94a3b7e313ca1",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/30d3b8a57a1fb3992059864630a94a3b7e313ca1"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel2024_cepheids/ArmAttributes_dyoungW1_bw025.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79a20fbda90d911c1c193a060a13730d99c766c0",
+      "size": 6571,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/79a20fbda90d911c1c193a060a13730d99c766c0"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3c6f2070c6230b27181be7aae3f38e6525abb296",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/3c6f2070c6230b27181be7aae3f38e6525abb296"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/Drimmel2armspiral.fits",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c45b22025ede5400ec6513d864cd2cfaaf4d9c7",
+      "size": 14400,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4c45b22025ede5400ec6513d864cd2cfaaf4d9c7"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/Readme_spiral_m2_147.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f178d7001538a5fd26b89a8eb1cbd6682ad9041",
+      "size": 395,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/0f178d7001538a5fd26b89a8eb1cbd6682ad9041"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "18d0c4c51bd2ba00982dac12256eb343203c5acd",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/18d0c4c51bd2ba00982dac12256eb343203c5acd"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm1_X_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9eae8e4ea03498734a62cd0636fbee891f50d82d",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/9eae8e4ea03498734a62cd0636fbee891f50d82d"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm1_Y_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b3cc4ba2152899983755fa83df991f9da2d4690",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3b3cc4ba2152899983755fa83df991f9da2d4690"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm2_X_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ffdee47b2c442201ef056be3a37ad698c3f0b61",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/8ffdee47b2c442201ef056be3a37ad698c3f0b61"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm2_Y_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d693dcd8a90d8471bb44789f1ad77da5c52100f7",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d693dcd8a90d8471bb44789f1ad77da5c52100f7"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm3_X_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3663edfe121025323b88bf8d897728a1dbbc7676",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3663edfe121025323b88bf8d897728a1dbbc7676"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm3_Y_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aee5cfbbd92187f0e3656be2f592996f47b7cc2e",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/aee5cfbbd92187f0e3656be2f592996f47b7cc2e"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm4_X_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "208b58e13aa8bc8b03c2e91b0dc0309ef5db64e4",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/208b58e13aa8bc8b03c2e91b0dc0309ef5db64e4"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/phase_shifted/Arm4_Y_hel.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "990d195080cb95e2a9dfbc6bfab326fd2e1055d1",
+      "size": 936,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/990d195080cb95e2a9dfbc6bfab326fd2e1055d1"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Drimmel_NIR/spiral_m2_147.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e5a38958fb76f9e3d21273a6b741a29296fe5c8",
+      "size": 9898,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/2e5a38958fb76f9e3d21273a6b741a29296fe5c8"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/GaiaPVP_cont_2022",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "723d4026758d2937a01866a869841ae676850877",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/723d4026758d2937a01866a869841ae676850877"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/GaiaPVP_cont_2022/GaiaPVP_cont_2022_pproj_contours.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff947fb92d31e23a25b7958fdd06823550d8a359",
+      "size": 81044,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ff947fb92d31e23a25b7958fdd06823550d8a359"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/GaiaPVP_cont_2022/over_dens_grid_threshold_0_003_dens.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cea2e1420f86b23df1d79ca0ecfe1fed64b9063",
+      "size": 117256,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3cea2e1420f86b23df1d79ca0ecfe1fed64b9063"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/GaiaPVP_cont_2022/xvalues_dens.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3399f537e55366d318cc89caf1ca6884003037",
+      "size": 1096,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5c3399f537e55366d318cc89caf1ca6884003037"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/GaiaPVP_cont_2022/yvalues_dens.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3399f537e55366d318cc89caf1ca6884003037",
+      "size": 1096,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5c3399f537e55366d318cc89caf1ca6884003037"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Poggio_cont_2021",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b944006a72d2c0170f4e84742513076e8481240d",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/b944006a72d2c0170f4e84742513076e8481240d"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Poggio_cont_2021/Poggio_cont_2021_pproj_contours.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8198691d8f3c1df28bb88db55837ece55368b32",
+      "size": 66827,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/a8198691d8f3c1df28bb88db55837ece55368b32"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Poggio_cont_2021/overdens_grid_locscale03.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5e7ea5874739c37acd5bb28ca5edd117357481e",
+      "size": 117256,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d5e7ea5874739c37acd5bb28ca5edd117357481e"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Poggio_cont_2021/xvalues.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3399f537e55366d318cc89caf1ca6884003037",
+      "size": 1096,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5c3399f537e55366d318cc89caf1ca6884003037"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/Poggio_cont_2021/yvalues.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3399f537e55366d318cc89caf1ca6884003037",
+      "size": 1096,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/5c3399f537e55366d318cc89caf1ca6884003037"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/flim.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ad6f62cdb33c2484dbaeebdbb7e8fc33fef6a5b",
+      "size": 12210,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/4ad6f62cdb33c2484dbaeebdbb7e8fc33fef6a5b"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/flim_all.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47b7099512e83fdf217d5518b84790176330fdba",
+      "size": 2362,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/47b7099512e83fdf217d5518b84790176330fdba"
+    },
+    {
+      "path": "src/SpiralMap/datafiles/spiral.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "897999423565ca3274d383c32d18c1d8edc84330",
+      "size": 14146,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/897999423565ca3274d383c32d18c1d8edc84330"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8dfe392a7e029877c5b037afa4863042ca397a7",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/e8dfe392a7e029877c5b037afa4863042ca397a7"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_0png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3d336133cfe4183d5e0d1b1fa7708e75b80e98d",
+      "size": 75903,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/f3d336133cfe4183d5e0d1b1fa7708e75b80e98d"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_1png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "922e6b9d414f31ed26ef28836fd1970edb5ef338",
+      "size": 86926,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/922e6b9d414f31ed26ef28836fd1970edb5ef338"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_2png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "651eaf4f6babd2fd6e5324a2dac8320cc0292d2b",
+      "size": 83986,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/651eaf4f6babd2fd6e5324a2dac8320cc0292d2b"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_3png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ee5b23d9b778b2d46b1812319b50b7842b7add4",
+      "size": 71608,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/0ee5b23d9b778b2d46b1812319b50b7842b7add4"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_4png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf28f08d8c553bb5f1522e0a6b884d6eaa578596",
+      "size": 87437,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/bf28f08d8c553bb5f1522e0a6b884d6eaa578596"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_5png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469e11f4b8a5cf17bb06d2a43a2b008cb3a21222",
+      "size": 84885,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/469e11f4b8a5cf17bb06d2a43a2b008cb3a21222"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_6png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04880624bdb8b4ea7befaa1e750a120eb2250019",
+      "size": 72271,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/04880624bdb8b4ea7befaa1e750a120eb2250019"
+    },
+    {
+      "path": "src/SpiralMap/figdir_primer/map_9png.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b394df9505f11b61829d8a514b84cfbaf1b3ae6f",
+      "size": 75216,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/b394df9505f11b61829d8a514b84cfbaf1b3ae6f"
+    },
+    {
+      "path": "src/SpiralMap/models_.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc04804836c49137319b7190a095cacbafab7131",
+      "size": 45809,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/cc04804836c49137319b7190a095cacbafab7131"
+    },
+    {
+      "path": "src/SpiralMap/movie_.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fb15cf4c80c51fb09bde9fa0c9e8a93552e3d42",
+      "size": 259513,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/3fb15cf4c80c51fb09bde9fa0c9e8a93552e3d42"
+    },
+    {
+      "path": "src/SpiralMap/mytools.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28d7e539a72f41e56abba69cd149a26052fb9249",
+      "size": 7849,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/28d7e539a72f41e56abba69cd149a26052fb9249"
+    },
+    {
+      "path": "src/SpiralMap/test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed068dc628d029c20d5147775d6f60133e67da7d",
+      "size": 11875,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/ed068dc628d029c20d5147775d6f60133e67da7d"
+    },
+    {
+      "path": "src/SpiralMap/version.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b56b85de1ae0d52c9de8f384a8bc2565ae0bfb",
+      "size": 78,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/45b56b85de1ae0d52c9de8f384a8bc2565ae0bfb"
+    },
+    {
+      "path": "tempfig",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "034286aa20e51009a6968300c05883e0c8831e54",
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/trees/034286aa20e51009a6968300c05883e0c8831e54"
+    },
+    {
+      "path": "tempfig/all_arms_single_model.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4dd9dc8b963b5b7c735a34754b65f27486b9562",
+      "size": 62573,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d4dd9dc8b963b5b7c735a34754b65f27486b9562"
+    },
+    {
+      "path": "tempfig/multiple_models_cartesian.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6036224202c0101659302e5fa1903a94b66e6534",
+      "size": 165022,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/6036224202c0101659302e5fa1903a94b66e6534"
+    },
+    {
+      "path": "tempfig/multiple_models_polar.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72fa6f2ad518e85ae7cc2ad5bd2f779461f516ce",
+      "size": 100393,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/72fa6f2ad518e85ae7cc2ad5bd2f779461f516ce"
+    },
+    {
+      "path": "tempfig/single_arm_single_model.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25a46fa299f3936891281ba27cef271cb04fa98c",
+      "size": 42487,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/25a46fa299f3936891281ba27cef271cb04fa98c"
+    },
+    {
+      "path": "tempfig/single_model_polar.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d36954ac617c2c90f11c98a61d31aacaa998a560",
+      "size": 39594,
+      "url": "https://api.github.com/repos/Abhaypru/SpiralMap/git/blobs/d36954ac617c2c90f11c98a61d31aacaa998a560"
+    }
+  ],
+  "truncated": false
+}

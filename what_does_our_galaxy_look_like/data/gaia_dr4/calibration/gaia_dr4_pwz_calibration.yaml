@@ -1,0 +1,66 @@
+# Gaia Collaboration et al. (2026, arXiv:2612.03531) Appendix A & Table A.1
+# Verbatim parameters extracted from e-print LaTeX source (gisella.tex).
+source_arxiv: "2612.03531"
+source_table: "Table A.1 & Appendix A (gisella.tex)"
+distance_origin: "author_recalculation_gaia_dr4"
+
+fundamentalization:
+  # P_F = P_1O * (c0 + c1 * log10(P_1O))  (Pilecki et al. 2024b; Ripepi et al. 2026)
+  c0: 1.418
+  c1: 0.114
+
+period_color:
+  # (G_BP - G_RP)_0 = a0 + a1 * (log10(P_F) - 1.0)
+  a0: 0.881
+  a0_err: 0.003
+  a1: 0.318
+  a1_err: 0.009
+  intrinsic_scatter_mag: 0.063
+
+pwz_table_a1:
+  q0: 1.970
+  q0_err_up: 0.013
+  q0_err_low: 0.013
+  q1: -0.107
+  q1_err_up: 0.008
+  q1_err_low: 0.008
+  alpha: -5.969
+  alpha_err_up: 0.024
+  alpha_err_low: 0.023
+  beta: -3.251
+  beta_err_up: 0.039
+  beta_err_low: 0.039
+  gamma: -0.268
+  gamma_err_up: 0.062
+  gamma_err_low: 0.061
+  sigma_int: 0.101
+  sigma_int_err_up: 0.013
+  sigma_int_err_low: 0.012
+  # Residual parallax offset (validation only; NOT applied to photometric distances!)
+  epsilon_mas: -0.014
+  epsilon_err_up: 0.002
+  epsilon_err_low: 0.002
+
+metallicity_sos:
+  # [Fe/H]_cal = slope * [Fe/H]_SOS + intercept
+  slope: 1.367
+  intercept: 0.025
+  calibration_scatter_dex: 0.29
+
+metallicity_gradient:
+  # [Fe/H](R_GC) = slope * R_GC + intercept  (Trentin et al. 2024a)
+  slope_dex_per_kpc: -0.064
+  intercept_dex: 0.530
+  intrinsic_scatter_dex: 0.11
+  solar_radius_kpc: 8.12
+  solar_radius_err_kpc: 0.01
+  n_iterations: 15
+
+quality_flags:
+  g_bp_max_mag: 21.0
+  feh_min_dex: -1.2
+  feh_max_dex: 1.0
+  r_gc_max_kpc: 30.0
+  color_excess_warn_mag: 2.5
+  color_excess_high_mag: 3.0
+

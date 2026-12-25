@@ -1,0 +1,11 @@
+stage,n,notes
+S25_full,3424,All Skowron et al. (2025) Cepheids
+S25_young,983,"Age<100 Myr, Q<5, Skowron d<=25 kpc"
+young_match:unique_probable_match,880,DR3->DR4 dr3_neighbourhood status
+young_match:classification_disagreement,86,DR3->DR4 dr3_neighbourhood status
+young_match:dr4_counterpart_not_in_cepheid_table,11,DR3->DR4 dr3_neighbourhood status
+young_match:unique_validated_match,6,DR3->DR4 dr3_neighbourhood status
+B6_matched,886,unique_probable_match + unique_validated_match
+B6_valid,886,Valid period & G/BP/RP int_average photometry
+B6_primary,789,"Converged, BP<=21, R_GC<=30 kpc (no new 25 kpc cut)"
+B6_age20_60,221,Primary restricted to 20<=Age<=60 Myr

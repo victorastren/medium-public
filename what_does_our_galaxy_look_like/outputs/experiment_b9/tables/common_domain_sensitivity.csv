@@ -1,0 +1,8 @@
+common_domain,n_existing,n_reproduced,exact_match,notes
+ALL_GAIA_5 (B7 validated domains),29,29,True,"Strict intersection of published fitting intervals across L06, HH14_HII, HH14_MULTI, S24, D25."
+ALL_GAIA_5_10_20 (B7 validated domains),18,18,True,Outer-disk 10-20 kpc (S25) subset of 29-star intersection.
+ALL_EXTENDED_7 (B7 validated domains),23,23,True,All seven B7 models (Gaia 5 + R19 + X23).
+ALL_EXTENDED_7_10_20 (B7 validated domains),14,14,True,Outer-disk 10-20 kpc (S25) subset of 23-star intersection.
+D25_HH14_10_20 (Article Fig. 5C),53,53,True,Common outer-disk sample for Drimmel vs. Hou & Han.
+R19_X23_COMMON (Article Fig. 5D),515,515,True,Unchanged; neither model appears in Gaia Fig. 22.
+PURELY_RADIAL_R_LE_20 (S25 & DR4),29,784,False,"Purely radial selection (R_GC <= 20 kpc for both S25 & DR4; N=784), NOT guaranteed observational coverage by all five models; contrasts with 29 stars inside all five published fitting domains."

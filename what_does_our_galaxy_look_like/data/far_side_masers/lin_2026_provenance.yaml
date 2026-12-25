@@ -1,0 +1,59 @@
+experiment: B5_far_side_maser_constraints
+primary_reference:
+  citation: Lin, Z. H., Xu, Y., Reid, M., Li, J. J., & Bian, S. B. (2026). ApJS, 287,
+    31.
+  doi: 10.3847/1538-4365/aead92
+  arxiv_id: '2609.34219'
+  source_file: data/far_side_masers/raw/lin_2026/lin_2026_2609.34219.pdf (tables extracted
+    verbatim from arXiv e-print draft_en_vr2.tex)
+  native_solar_radius_kpc: 8.15
+harmonized_solar_radius_kpc: 8.122
+mc_seed: 20260929
+mc_n_draws: 10000
+xu2023_nominal_junction:
+  beta_deg: 157.7641385134168
+  radius_native_kpc: 5.928537118581091
+  x_harmonized_kpc: 2.243478297629394
+  y_harmonized_kpc: -5.5156550086954
+  heliocentric_distance_kpc: 13.82095615390371
+  galactic_longitude_deg: 9.341838045923335
+counts:
+  table_1_new_total: 8
+  table_1_far_side: 7
+  table_b1_total: 41
+  table_b1_sagittarius: 20
+  table_b1_perseus: 21
+  baseline_xu2023: 204
+  updated_xu_plus_lin: 212
+  expanded_plus_b1: 219
+methodological_precautions:
+- Adopted distances (S1) combine VLBI parallax with 3DKD kinematic constraints (V_LSR,
+  mu_l*, mu_b, w_kin=0.85, sigma_disp=10 km/s); they are not purely geometric.
+- S3 parallax-only analysis evaluates the exact measurement likelihood L(d) without
+  inverting noisy parallaxes, reporting sensitivity to both EDSD (L=2 kpc) and uniform
+  distance priors.
+- Lin Table 2 association probabilities use Reid et al. (2019) arm prescriptions as
+  priors and cannot serve as independent Bayesian evidence comparing Reid vs. Xu.
+- Shorter distances to extended spiral arms naturally occur for longer/denser networks;
+  Table 2 fitting domains and extended networks are reported separately.
+table_3_secondary_diagnostic:
+  common_azimuth_deg:
+  - 22.0
+  - 70.0
+  radial_sep_at_22deg_kpc: 3.8740588009797428
+  radial_sep_at_40deg_kpc: 3.372126234263974
+  radial_sep_at_70deg_kpc: 2.601169115402155
+  extrapolated_intersection_nominal:
+    beta_deg: 203.13152727685898
+    radius_native_kpc: 5.519478260216815
+    x_harmonized_kpc: -2.168289465439214
+    y_harmonized_kpc: -5.103742414570638
+    heliocentric_distance_kpc: 13.402303593879203
+    galactic_longitude_deg: 350.68949041413754
+  mc_sensitivity_illustrative_independent_params:
+    n_draws_total: 10000
+    n_plausible_60_270deg: 8226
+    beta_median_deg: 192.94855051786357
+    beta_p16_deg: 159.9475073766981
+    beta_p84_deg: 233.97756171512512
+    caveat: 'Illustrative only: published Table 3 parameter covariance matrix is unavailable.'

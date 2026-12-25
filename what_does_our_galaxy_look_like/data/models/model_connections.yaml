@@ -1,0 +1,151 @@
+# Qualitative & structural provenance of morphological connections, bifurcations,
+# and non-tabulated extensions across R19, X23, and D25.
+# No fabricated analytical parameters are introduced for missing segments.
+
+models:
+  R19:
+    citation: "Reid et al. (2019), ApJ, 885, 131"
+    doi: "10.3847/1538-4357/ab4a11"
+    global_morphology: "Four major logarithmic spiral arms with kinks plus Local spur and 3-kpc arm"
+    native_solar_radius_kpc: 8.15
+    q4_tangency_priors:
+      - segment_id: R19_3kpc
+        arm_name: "3-kpc"
+        prior_longitude_deg: 337.0
+        prior_sigma_deg: 2.0
+        fitted_longitude_deg: 337.0
+        constraint_category: additional_constraint
+        basis: "Fourth-quadrant gas-emission tangency used as prior constraint in Reid et al. (2019) fit"
+      - segment_id: R19_Norma
+        arm_name: "Norma"
+        prior_longitude_deg: 328.0
+        prior_sigma_deg: 2.0
+        fitted_longitude_deg: 327.5
+        constraint_category: additional_constraint
+        basis: "Fourth-quadrant gas-emission tangency used as prior constraint in Reid et al. (2019) fit"
+      - segment_id: R19_Scutum_Centaurus
+        arm_name: "Scutum-Centaurus"
+        prior_longitude_deg: 308.0
+        prior_sigma_deg: 2.0
+        fitted_longitude_deg: 306.1
+        constraint_category: additional_constraint
+        basis: "Fourth-quadrant gas-emission tangency used as prior constraint in Reid et al. (2019) fit"
+      - segment_id: R19_Sagittarius_Carina
+        arm_name: "Sagittarius-Carina"
+        prior_longitude_deg: 283.0
+        prior_sigma_deg: 2.0
+        fitted_longitude_deg: 285.6
+        constraint_category: additional_constraint
+        basis: "Fourth-quadrant gas-emission tangency used as prior constraint in Reid et al. (2019) fit"
+    connections:
+      - connection_id: R19_norma_to_outer
+        source_segment: R19_Norma
+        target_segment: R19_Outer
+        parent_arm: Norma-Outer
+        connection_type: proposed_continuation
+        constraint_category: hypothetical_connection
+        basis: "Global four-arm continuity beyond Q1/Q2 maser parallax coverage; adjusted pitch angles outside Table 2 ranges"
+        tabulated_parameters: false
+        source_figure: "Figure 1"
+      - connection_id: R19_scutum_to_osc
+        source_segment: R19_Scutum_Centaurus
+        target_segment: OSC_extension
+        parent_arm: Scutum-Centaurus-OSC
+        connection_type: outer_extension
+        constraint_category: additional_constraint
+        basis: "Outer-Scutum-Centaurus (OSC) extension traced by CO/HI emission beyond maser parallax range"
+        tabulated_parameters: false
+        source_figure: "Figure 1"
+      - connection_id: R19_q4_tangencies
+        source_segment: R19_Scutum_Centaurus
+        target_segment: Q4_tangency_region
+        parent_arm: Scutum-Centaurus-OSC
+        connection_type: tangency_constrained_extension
+        constraint_category: additional_constraint
+        basis: "Gas-emission tangencies constrain inner spiral geometry in Q4 where maser parallaxes are sparse"
+        tabulated_parameters: false
+        source_figure: "Figure 1"
+      - connection_id: R19_inner_sgr_car
+        source_segment: R19_Sagittarius_Carina
+        target_segment: Carina_Q4_region
+        parent_arm: Sagittarius-Carina
+        connection_type: continuity_across_q4
+        constraint_category: extrapolation
+        basis: "Assumed single major arm linking Sagittarius in Q1 to Carina in Q4"
+        tabulated_parameters: false
+        source_figure: "Figure 1"
+
+  X23:
+    citation: "Xu et al. (2023), ApJ, 947, 54"
+    doi: "10.3847/1538-4357/acc45c"
+    global_morphology: "Two dominant inner arms (Norma and Perseus) branching into multiple outer arms and segments"
+    native_solar_radius_kpc: 8.15
+    maser_sample_note: "X23 compiles 204 HMSFR masers, 199 of which were already compiled in R19; agreement on segment geometry is therefore not an independent observational confirmation."
+    connections:
+      - connection_id: X23_perseus_sagittarius_bifurcation
+        source_segment: X23_maser_Perseus
+        target_segment: X23_maser_Sagittarius
+        parent_arm: Perseus_primary
+        connection_type: bifurcation
+        constraint_category: extrapolation
+        basis: "Analytical intersection of X23 maser Perseus and Sagittarius curves occurs at beta=157.76 deg, R=5.93 kpc, d=13.82 kpc (beyond Sagittarius fit upper limit of 150 deg)"
+        tabulated_parameters: true
+        analytical_intersection:
+          beta_deg: 157.76
+          radius_kpc: 5.9285
+          heliocentric_distance_kpc: 13.8210
+          galactic_longitude_deg: 9.34
+        source_figure: "Figure 5"
+      - connection_id: X23_norma_centaurus_branch
+        source_segment: X23_maser_Norma
+        target_segment: Centaurus_branch
+        parent_arm: Norma_primary
+        connection_type: bifurcation
+        constraint_category: additional_constraint
+        basis: "Inferred partly from gas-emission tangency rather than a separately tabulated logarithmic spiral fit"
+        tabulated_parameters: false
+        source_figure: "Figure 5"
+      - connection_id: X23_inner_bar_connections
+        source_segment: X23_maser_Norma
+        target_segment: Galactic_bar_near_end
+        parent_arm: Norma_primary
+        connection_type: bar_junction
+        constraint_category: hypothetical_connection
+        basis: "Proposed connection of the two dominant inner arms (Norma and Perseus) to opposite ends of the Galactic bar"
+        tabulated_parameters: false
+        source_figure: "Figure 5"
+      - connection_id: X23_outer_unresolved
+        source_segment: X23_maser_Outer
+        target_segment: unresolved
+        parent_arm: unknown
+        connection_type: unresolved_connectivity
+        constraint_category: hypothetical_connection
+        basis: "Xu et al. (2023) Section 4.1 explicitly leaves the global connectivity of the Outer arm unresolved."
+        tabulated_parameters: false
+        source_figure: "Figure 5"
+      - connection_id: X23_carina_sagittarius_split
+        source_segment: X23_maser_Carina
+        target_segment: X23_maser_Sagittarius
+        parent_arm: unknown
+        connection_type: distinct_segment_interpretation
+        constraint_category: hypothetical_connection
+        basis: "Carina (-5 to 20 deg, psi=21.4 deg) and Sagittarius (26 to 150 deg, psi=1.3 deg) are fitted as separate segments; X23 Section 4.1 questions whether they form a single arm."
+        tabulated_parameters: false
+        source_figure: "Figure 5"
+
+  D25:
+    citation: "Drimmel et al. (2025), A&A, 698, A230"
+    doi: "10.1051/0004-6361/202451100"
+    global_morphology: "Four empirical Cepheid density ridges over -90 <= beta <= 0 deg without prescribed far-side global connectivity"
+    native_solar_radius_kpc: 8.277
+    connections:
+      - connection_id: D25_no_far_side_connectivity
+        source_segment: D25_fitted_ridges
+        target_segment: far_side_galaxy
+        parent_arm: none_prescribed
+        connection_type: unspecified_connectivity
+        constraint_category: extrapolation
+        basis: "D25 recommends logarithmic spiral fits strictly over -90 <= beta <= 0 deg and does not prescribe unique far-side connections across Q1/Q2"
+        tabulated_parameters: false
+        source_figure: "Figures 7-9"
+
