@@ -1,0 +1,147 @@
+{
+  "mesh_common_n": 280,
+  "clearances": {
+    "d=0m": {
+      "grid_masses_kg": [
+        80.0,
+        90.0,
+        100.0,
+        110.0,
+        120.0,
+        140.0
+      ],
+      "min_mass_kg": 110.0,
+      "min_time_s": 92.02128009179172,
+      "min_relative_delta_pct": -0.6909031377486382,
+      "is_interior_minimum": true,
+      "delta_above_min_left_s": 0.004604588137368637,
+      "delta_above_min_right_s": 0.006004809883648932,
+      "bracket_left_kg": 100.0,
+      "bracket_right_kg": 120.0,
+      "n360_check": {
+        "masses_kg": [
+          100.0,
+          110.0,
+          120.0
+        ],
+        "times_s": [
+          92.02549041043126,
+          92.02062547760275,
+          92.02687070414031
+        ],
+        "min_mass_kg": 110.0,
+        "min_time_s": 92.02062547760275,
+        "matches_n280_min_mass": true,
+        "max_abs_diff_vs_n280_s": 0.0006546141889742785,
+        "diff_at_min_vs_n280_s": -0.0006546141889742785
+      }
+    },
+    "d=2m": {
+      "grid_masses_kg": [
+        200.0,
+        250.0,
+        300.0,
+        350.0,
+        400.0,
+        450.0,
+        500.0,
+        800.0
+      ],
+      "min_mass_kg": 350.0,
+      "min_time_s": 127.62133220962374,
+      "min_relative_delta_pct": -4.455662413929933,
+      "is_interior_minimum": true,
+      "delta_above_min_left_s": 0.1178481194344414,
+      "delta_above_min_right_s": 0.006797144903671892,
+      "bracket_left_kg": 300.0,
+      "bracket_right_kg": 400.0,
+      "n360_check": {
+        "masses_kg": [
+          300.0,
+          350.0,
+          400.0
+        ],
+        "times_s": [
+          127.73783138854346,
+          127.6215023281866,
+          127.62923433592078
+        ],
+        "min_mass_kg": 350.0,
+        "min_time_s": 127.6215023281866,
+        "matches_n280_min_mass": true,
+        "max_abs_diff_vs_n280_s": 0.0013489405147311118,
+        "diff_at_min_vs_n280_s": 0.00017011856284909754
+      }
+    },
+    "d=4m": {
+      "grid_masses_kg": [
+        200.0,
+        300.0,
+        400.0,
+        500.0,
+        600.0,
+        700.0,
+        800.0
+      ],
+      "min_mass_kg": 600.0,
+      "min_time_s": 157.35476136869949,
+      "min_relative_delta_pct": -6.861920827699706,
+      "is_interior_minimum": true,
+      "delta_above_min_left_s": 0.010537578460883879,
+      "delta_above_min_right_s": 0.1660100106715845,
+      "bracket_left_kg": 500.0,
+      "bracket_right_kg": 700.0,
+      "n360_check": {
+        "masses_kg": [
+          500.0,
+          600.0,
+          700.0
+        ],
+        "times_s": [
+          157.3699046258294,
+          157.35094764165694,
+          157.51884279177992
+        ],
+        "min_mass_kg": 600.0,
+        "min_time_s": 157.35094764165694,
+        "matches_n280_min_mass": true,
+        "max_abs_diff_vs_n280_s": 0.004605678669037161,
+        "diff_at_min_vs_n280_s": -0.0038137270425409042
+      }
+    },
+    "d=8m": {
+      "grid_masses_kg": [
+        400.0,
+        800.0,
+        1000.0,
+        1200.0,
+        1600.0
+      ],
+      "min_mass_kg": 800.0,
+      "min_time_s": 237.25831557002496,
+      "min_relative_delta_pct": -8.95827792081143,
+      "is_interior_minimum": true,
+      "delta_above_min_left_s": 1.6599214831533402,
+      "delta_above_min_right_s": 0.4315843670961783,
+      "bracket_left_kg": 400.0,
+      "bracket_right_kg": 1000.0,
+      "n360_check": {
+        "masses_kg": [
+          400.0,
+          800.0,
+          1000.0
+        ],
+        "times_s": [
+          238.9143504956405,
+          237.25608171973022,
+          237.69157728152283
+        ],
+        "min_mass_kg": 800.0,
+        "min_time_s": 237.25608171973022,
+        "matches_n280_min_mass": true,
+        "max_abs_diff_vs_n280_s": 0.003886557537811086,
+        "diff_at_min_vs_n280_s": -0.0022338502947434336
+      }
+    }
+  }
+}
